@@ -53,3 +53,7 @@ Checkout + discount codes
 Order history
 
 3. API Routes (built alongside admin & store)
+
+http://localhost:3000/products — product listing with filters
+http://localhost:3000/products/[slug] — product detail
+http://localhost:3000/cart — cart page
