@@ -4,12 +4,18 @@ import Link from "next/link"
 import { useCartStore } from "@/store/cart"
 import { ShoppingCart, User } from "lucide-react"
 import { useSession, signOut } from "next-auth/react"
-import { useState } from "react"
+import { useState, useEffect } from "react"
 
 export default function Navbar() {
   const { data: session } = useSession()
   const totalItems = useCartStore((s) => s.getTotalItems())
   const [menuOpen, setMenuOpen] = useState(false)
+  const [mounted, setMounted] = useState(false)
+
+  // Wait until client is mounted before showing cart count
+  useEffect(() => {
+    setMounted(true)
+  }, [])
 
   return (
     <header className="border-b bg-white sticky top-0 z-50">
@@ -30,7 +36,8 @@ export default function Navbar() {
         <div className="flex items-center gap-4">
           <Link href="/cart" className="relative">
             <ShoppingCart size={22} />
-            {totalItems > 0 && (
+            {/* Only render badge after client mount to avoid hydration mismatch */}
+            {mounted && totalItems > 0 && (
               <span className="absolute -top-2 -right-2 bg-black text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
                 {totalItems}
               </span>

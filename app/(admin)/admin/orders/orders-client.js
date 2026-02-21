@@ -3,7 +3,6 @@
 import { useState } from "react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Badge } from "@/components/ui/badge"
 import {
   Dialog,
   DialogContent,
@@ -34,6 +33,7 @@ export default function OrdersClient({ initialOrders }) {
   const [selectedOrder, setSelectedOrder] = useState(null)
   const [filterStatus, setFilterStatus] = useState("ALL")
   const [loading, setLoading] = useState(false)
+  const [deliveryDate, setDeliveryDate] = useState("")
 
   const filtered =
     filterStatus === "ALL"
@@ -61,11 +61,40 @@ export default function OrdersClient({ initialOrders }) {
     setLoading(false)
   }
 
+  async function handleSetDelivery(orderId) {
+    setLoading(true)
+
+    const res = await fetch(`/api/orders/${orderId}`, {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ estimatedDelivery: deliveryDate }),
+    })
+
+    const data = await res.json()
+
+    if (res.ok) {
+      setOrders((prev) => prev.map((o) => (o.id === orderId ? data : o)))
+      setSelectedOrder(data)
+    } else {
+      alert(data.error)
+    }
+
+    setLoading(false)
+  }
+
+  function openOrder(order) {
+    setSelectedOrder(order)
+    setDeliveryDate(
+      order.estimatedDelivery
+        ? new Date(order.estimatedDelivery).toISOString().split("T")[0]
+        : ""
+    )
+  }
+
   return (
     <div>
       <div className="flex items-center justify-between mb-8">
         <h1 className="text-3xl font-bold">Orders</h1>
-        {/* Filter */}
         <Select value={filterStatus} onValueChange={setFilterStatus}>
           <SelectTrigger className="w-48">
             <SelectValue />
@@ -86,9 +115,12 @@ export default function OrdersClient({ initialOrders }) {
         {selectedOrder && (
           <DialogContent className="max-w-2xl max-h-[90vh] overflow-y-auto">
             <DialogHeader>
-              <DialogTitle>Order #{selectedOrder.id.slice(-8).toUpperCase()}</DialogTitle>
+              <DialogTitle>
+                Order #{selectedOrder.id.slice(-8).toUpperCase()}
+              </DialogTitle>
             </DialogHeader>
             <div className="space-y-4">
+
               {/* Customer */}
               <div className="p-4 bg-gray-50 rounded-lg">
                 <p className="text-sm font-medium text-gray-500">Customer</p>
@@ -98,12 +130,19 @@ export default function OrdersClient({ initialOrders }) {
 
               {/* Shipping Address */}
               <div className="p-4 bg-gray-50 rounded-lg">
-                <p className="text-sm font-medium text-gray-500 mb-1">Shipping Address</p>
+                <p className="text-sm font-medium text-gray-500 mb-1">
+                  Shipping Address
+                </p>
                 {selectedOrder.address && (
                   <div className="text-sm">
+                    <p>{selectedOrder.address.name}</p>
                     <p>{selectedOrder.address.line1}</p>
-                    <p>{selectedOrder.address.city}, {selectedOrder.address.state}</p>
+                    <p>
+                      {selectedOrder.address.city},{" "}
+                      {selectedOrder.address.state}
+                    </p>
                     <p>{selectedOrder.address.pincode}</p>
+                    <p>📞 {selectedOrder.address.phone}</p>
                   </div>
                 )}
               </div>
@@ -126,7 +165,9 @@ export default function OrdersClient({ initialOrders }) {
                         <td className="py-2">{item.product.name}</td>
                         <td className="py-2">{item.quantity}</td>
                         <td className="py-2">₹{item.price}</td>
-                        <td className="py-2">₹{item.price * item.quantity}</td>
+                        <td className="py-2">
+                          ₹{item.price * item.quantity}
+                        </td>
                       </tr>
                     ))}
                   </tbody>
@@ -148,7 +189,9 @@ export default function OrdersClient({ initialOrders }) {
 
               {/* Update Status */}
               <div>
-                <p className="text-sm font-medium text-gray-500 mb-2">Update Status</p>
+                <p className="text-sm font-medium text-gray-500 mb-2">
+                  Update Status
+                </p>
                 <div className="flex gap-2 flex-wrap">
                   {STATUSES.map((s) => (
                     <Button
@@ -163,6 +206,43 @@ export default function OrdersClient({ initialOrders }) {
                   ))}
                 </div>
               </div>
+
+              {/* Estimated Delivery */}
+              <div>
+                <p className="text-sm font-medium text-gray-500 mb-2">
+                  Set Estimated Delivery Date
+                </p>
+                <div className="flex gap-2">
+                  <input
+                    type="date"
+                    min={new Date().toISOString().split("T")[0]}
+                    value={deliveryDate}
+                    onChange={(e) => setDeliveryDate(e.target.value)}
+                    className="border rounded-lg p-2 text-sm flex-1"
+                  />
+                  <Button
+                    size="sm"
+                    disabled={loading || !deliveryDate}
+                    onClick={() => handleSetDelivery(selectedOrder.id)}
+                  >
+                    Save Date
+                  </Button>
+                </div>
+                {selectedOrder.estimatedDelivery && (
+                  <p className="text-xs text-green-600 mt-1">
+                    ✅ Currently set to:{" "}
+                    {new Date(selectedOrder.estimatedDelivery).toLocaleDateString(
+                      "en-IN",
+                      {
+                        day: "numeric",
+                        month: "long",
+                        year: "numeric",
+                      }
+                    )}
+                  </p>
+                )}
+              </div>
+
             </div>
           </DialogContent>
         )}
@@ -172,7 +252,8 @@ export default function OrdersClient({ initialOrders }) {
       <Card>
         <CardHeader>
           <CardTitle>
-            {filterStatus === "ALL" ? "All" : filterStatus} Orders ({filtered.length})
+            {filterStatus === "ALL" ? "All" : filterStatus} Orders (
+            {filtered.length})
           </CardTitle>
         </CardHeader>
         <CardContent>
@@ -187,6 +268,7 @@ export default function OrdersClient({ initialOrders }) {
                   <th className="pb-3">Items</th>
                   <th className="pb-3">Total</th>
                   <th className="pb-3">Status</th>
+                  <th className="pb-3">Est. Delivery</th>
                   <th className="pb-3">Date</th>
                   <th className="pb-3 text-right">Actions</th>
                 </tr>
@@ -199,7 +281,9 @@ export default function OrdersClient({ initialOrders }) {
                     </td>
                     <td className="py-3">
                       <p className="font-medium">{order.user.name || "—"}</p>
-                      <p className="text-xs text-gray-500">{order.user.email}</p>
+                      <p className="text-xs text-gray-500">
+                        {order.user.email}
+                      </p>
                     </td>
                     <td className="py-3">{order.items.length} item(s)</td>
                     <td className="py-3 font-medium">₹{order.total}</td>
@@ -210,6 +294,18 @@ export default function OrdersClient({ initialOrders }) {
                         {order.status}
                       </span>
                     </td>
+                    <td className="py-3 text-xs text-gray-500">
+                      {order.estimatedDelivery
+                        ? new Date(order.estimatedDelivery).toLocaleDateString(
+                            "en-IN",
+                            {
+                              day: "numeric",
+                              month: "short",
+                              year: "numeric",
+                            }
+                          )
+                        : "—"}
+                    </td>
                     <td className="py-3 text-gray-500">
                       {new Date(order.createdAt).toLocaleDateString("en-IN")}
                     </td>
@@ -217,7 +313,7 @@ export default function OrdersClient({ initialOrders }) {
                       <Button
                         size="sm"
                         variant="outline"
-                        onClick={() => setSelectedOrder(order)}
+                        onClick={() => openOrder(order)}
                       >
                         <Eye size={14} />
                       </Button>

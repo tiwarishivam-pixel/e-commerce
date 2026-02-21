@@ -38,21 +38,22 @@ export async function PATCH(req, { params }) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
     }
 
-    const { status } = await req.json()
+    const { status, estimatedDelivery } = await req.json()
 
     const validStatuses = ["PENDING", "PROCESSING", "SHIPPED", "DELIVERED", "CANCELLED"]
-    if (!validStatuses.includes(status)) {
+    if (status && !validStatuses.includes(status)) {
       return NextResponse.json({ error: "Invalid status" }, { status: 400 })
     }
 
     const order = await prisma.order.update({
       where: { id: params.id },
-      data: { status },
+      data: {
+        ...(status && { status }),
+        ...(estimatedDelivery && { estimatedDelivery: new Date(estimatedDelivery) }),
+      },
       include: {
         user: { select: { name: true, email: true } },
-        items: {
-          include: { product: { select: { name: true } } },
-        },
+        items: { include: { product: { select: { name: true } } } },
         discount: { select: { code: true } },
       },
     })
