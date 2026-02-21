@@ -1,0 +1,28 @@
+model Discount {
+  id        String            @id @default(cuid())
+  code      String            @unique
+  type      DiscountType
+  value     Float
+  minOrder  Float?
+  maxUses   Int?
+  usedCount Int               @default(0)
+  expiresAt DateTime?
+  isActive  Boolean           @default(true)
+  products  ProductDiscount[]
+  orders    Order[]
+  createdAt DateTime          @default(now())
+}
+
+enum DiscountType {
+  PERCENTAGE
+  FLAT
+}
+
+model ProductDiscount {
+  productId  String
+  discountId String
+  product    Product  @relation(fields: [productId], references: [id])
+  discount   Discount @relation(fields: [discountId], references: [id])
+
+  @@id([productId, discountId])
+}

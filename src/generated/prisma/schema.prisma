@@ -1,0 +1,149 @@
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  user              User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Category {
+  id          String    @id @default(cuid())
+  name        String    @unique
+  slug        String    @unique
+  description String?
+  image       String?
+  products    Product[]
+  createdAt   DateTime  @default(now())
+}
+
+model Discount {
+  id        String            @id @default(cuid())
+  code      String            @unique
+  type      DiscountType
+  value     Float
+  minOrder  Float?
+  maxUses   Int?
+  usedCount Int               @default(0)
+  expiresAt DateTime?
+  isActive  Boolean           @default(true)
+  products  ProductDiscount[]
+  orders    Order[]
+  createdAt DateTime          @default(now())
+}
+
+enum DiscountType {
+  PERCENTAGE
+  FLAT
+}
+
+model ProductDiscount {
+  productId  String
+  discountId String
+  product    Product  @relation(fields: [productId], references: [id])
+  discount   Discount @relation(fields: [discountId], references: [id])
+
+  @@id([productId, discountId])
+}
+
+model Order {
+  id         String      @id @default(cuid())
+  userId     String
+  user       User        @relation(fields: [userId], references: [id])
+  items      OrderItem[]
+  total      Float
+  status     OrderStatus @default(PENDING)
+  discountId String?
+  discount   Discount?   @relation(fields: [discountId], references: [id])
+  address    Json
+  createdAt  DateTime    @default(now())
+  updatedAt  DateTime    @updatedAt
+}
+
+enum OrderStatus {
+  PENDING
+  PROCESSING
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+model OrderItem {
+  id        String  @id @default(cuid())
+  orderId   String
+  order     Order   @relation(fields: [orderId], references: [id])
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  quantity  Int
+  price     Float
+}
+
+model Product {
+  id          String            @id @default(cuid())
+  name        String
+  slug        String            @unique
+  description String
+  price       Float
+  stock       Int               @default(0)
+  images      String[]
+  metadata    Json?
+  isFeatured  Boolean           @default(false)
+  isArchived  Boolean           @default(false)
+  categoryId  String
+  category    Category          @relation(fields: [categoryId], references: [id])
+  orderItems  OrderItem[]
+  discounts   ProductDiscount[]
+  createdAt   DateTime          @default(now())
+  updatedAt   DateTime          @updatedAt
+}
+
+model User {
+  id        String    @id @default(cuid())
+  name      String?
+  email     String    @unique
+  password  String?
+  role      Role      @default(CUSTOMER)
+  image     String?
+  createdAt DateTime  @default(now())
+  orders    Order[]
+  accounts  Account[]
+  sessions  Session[]
+}
+
+enum Role {
+  CUSTOMER
+  ADMIN
+}
