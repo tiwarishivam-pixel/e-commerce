@@ -8,9 +8,19 @@ Nivaan is an original Indian marketplace. It borrows proven shopping patterns fr
 - Secure auth: Argon2id, email verification, reset, OTP sandbox, optional 2FA
 - JSON-first catalog with a versioned `/api/v1` API
 - Search, product pages, cart, sandbox checkout, orders
-- Shopping assistant, compare, live shopping, visual search, rewards
+- Shopping assistant, compare, live shopping, visual search, voice search, rewards
+- 360 product viewer, group deals, order tracking map, delivery slots
+- Reviews, Q&A, returns, Plus, gift cards, seller and admin consoles
 - Command-K, guided tour, one-click demo logins, PWA shell
 - Sandbox payments and mailbox so the app runs with no paid keys
+
+## Screenshots
+
+Run `pnpm dev` and open `/`, `/search`, `/p/...`, `/assistant`, and `/login` for the demo tour. Static screenshot files are not committed; the live pages are the demo.
+
+## Dependency audit
+
+`pnpm audit --prod` currently reports transitive advisories in Next.js, Auth.js, and Prisma tooling. Direct app code does not add those packages. Recheck after upgrading Next and Prisma.
 
 ## Stack
 

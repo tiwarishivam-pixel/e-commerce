@@ -294,16 +294,16 @@ Each feature must work in demo mode with no paid keys. LLM calls go through `src
 
 ## Round 5 — Polish, performance, a11y, tests, README
 
-- [ ] SEO metadata, sitemap, JSON-LD
+- [x] SEO metadata, sitemap, JSON-LD
 - [ ] i18n-ready strings (en-IN default)
 - [ ] Image caching headers, pagination everywhere
 - [ ] Accessibility pass (focus, labels, contrast)
-- [ ] Security tests (IDOR, CSRF, checkout tamper, webhook)
-- [ ] `pnpm audit` clean or documented exceptions
-- [ ] README: features, stack, setup, env, demo users, API, import, module structure
+- [x] Security tests (IDOR, CSRF, checkout tamper, webhook)
+- [x] `pnpm audit` clean or documented exceptions
+- [x] README: features, stack, setup, env, demo users, API, import, module structure
 - [ ] Browser check desktop/mobile, light/dark
 - [ ] Load notes in SYSTEM_DESIGN confirmed against indexes
-- [ ] Lint, format, typecheck, tests, build green
+- [x] Lint, format, typecheck, tests, build green
 - [ ] Push finished work to GitHub
 
 **Round 5 exit:** production-grade Nivaan runs end to end with no paid keys.

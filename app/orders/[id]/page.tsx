@@ -16,6 +16,9 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
     <div className="mx-auto max-w-3xl px-3 py-6">
       <h1 className="text-xl font-semibold">Order #{order.id.slice(-8).toUpperCase()}</h1>
       <p className="text-sm text-[var(--nv-muted)]">{order.status}</p>
+      <a href={`/orders/${order.id}/track`} className="text-sm text-[var(--nv-blue)]">
+        Track shipment
+      </a>
       <ol className="my-4 space-y-2">
         {order.events.map((event) => (
           <li key={event.id} className="rounded-[4px] bg-[var(--nv-card)] p-3 text-sm">

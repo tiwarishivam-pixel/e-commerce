@@ -52,6 +52,14 @@ export default function CheckoutPage() {
         <Input name="pincode" placeholder="Pincode" required />
         <Input name="couponCode" placeholder="Coupon (optional)" />
         <select
+          name="slot"
+          className="h-10 w-full rounded-[2px] border border-[var(--nv-line)] px-3"
+        >
+          <option>Standard delivery</option>
+          <option>Tomorrow morning</option>
+          <option>Tomorrow evening</option>
+        </select>
+        <select
           name="paymentMethod"
           className="h-10 w-full rounded-[2px] border border-[var(--nv-line)] px-3"
         >

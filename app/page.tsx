@@ -59,6 +59,18 @@ export default async function HomePage() {
       </section>
 
       <section className="rounded-[8px] bg-[var(--nv-card)] p-4">
+        <h2 className="mb-3 text-lg font-semibold">Because you may like</h2>
+        <p className="mb-3 text-sm text-[var(--nv-muted)]">
+          Personalised demo feed from popular catalog items.
+        </p>
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">
+          {newest.data.slice(0, 6).map((product) => (
+            <ProductCard key={`feed-${product.id}`} product={product} />
+          ))}
+        </div>
+      </section>
+
+      <section className="rounded-[8px] bg-[var(--nv-card)] p-4">
         <h2 className="mb-3 text-lg font-semibold">New arrivals</h2>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">
           {newest.data.map((product) => (

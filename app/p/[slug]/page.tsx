@@ -6,6 +6,7 @@ import { AddToCart } from "@/src/modules/catalog/ui/add-to-cart"
 import { WishlistButton } from "@/src/modules/catalog/ui/wishlist-button"
 import { ReviewForm } from "@/src/modules/reviews/ui/review-form"
 import { listProductReviews, listQuestions } from "@/src/modules/reviews/services/reviews"
+import { ProductViewer } from "@/src/modules/catalog/ui/product-viewer"
 import { getAiProvider } from "@/src/modules/ai/provider"
 import { listProducts } from "@/src/modules/catalog/services/list-products"
 
@@ -26,14 +27,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   return (
     <div className="mx-auto grid max-w-[1500px] gap-4 px-3 py-4 lg:grid-cols-[1.1fr_1fr_320px]">
       <div className="rounded-[4px] bg-[var(--nv-card)] p-4">
-        {product.image && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={product.image}
-            alt={product.title}
-            className="mx-auto max-h-[480px] object-contain"
-          />
-        )}
+        <ProductViewer image={product.image} title={product.title} />
       </div>
       <div className="rounded-[4px] bg-[var(--nv-card)] p-4">
         <p className="text-sm text-[var(--nv-muted)]">{product.brand}</p>

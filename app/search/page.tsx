@@ -2,6 +2,7 @@ import { listQuerySchema } from "@/src/modules/catalog/validation/list-query"
 import { listProducts } from "@/src/modules/catalog/services/list-products"
 import { ProductCard } from "@/src/modules/catalog/ui/product-card"
 import Link from "next/link"
+import { VoiceSearch } from "@/src/modules/catalog/ui/voice-search"
 
 export default async function SearchPage({
   searchParams,
@@ -43,6 +44,9 @@ export default async function SearchPage({
         ))}
       </aside>
       <section>
+        <div className="mb-2">
+          <VoiceSearch />
+        </div>
         <p className="mb-3 text-sm text-[var(--nv-muted)]">
           {result.total} results
           {query.q ? ` for “${query.q}”` : ""}
