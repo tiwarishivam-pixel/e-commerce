@@ -7,7 +7,9 @@ Nivaan is an original Indian marketplace. It borrows proven shopping patterns fr
 - Customer, seller, and admin roles
 - Secure auth: Argon2id, email verification, reset, OTP sandbox, optional 2FA
 - JSON-first catalog with a versioned `/api/v1` API
-- Search, product pages, cart, checkout, orders (built round by round)
+- Search, product pages, cart, sandbox checkout, orders
+- Shopping assistant, compare, live shopping, visual search, rewards
+- Command-K, guided tour, one-click demo logins, PWA shell
 - Sandbox payments and mailbox so the app runs with no paid keys
 
 ## Stack
@@ -40,15 +42,17 @@ Optional full stack: `docker compose up -d` for Postgres and Redis.
 
 ## Demo accounts
 
-| Role  | Email              | Password    |
-| ----- | ------------------ | ----------- |
-| Admin | admin@nivaan.local | Market#2026 |
+One-click demo buttons are on `/login`.
 
-Seller and shopper accounts are added when the catalog seed lands.
+| Role     | Email                | Password    |
+| -------- | -------------------- | ----------- |
+| Admin    | admin@nivaan.local   | Market#2026 |
+| Seller   | seller@nivaan.local  | Market#2026 |
+| Customer | shopper@nivaan.local | Market#2026 |
 
 ## Environment
 
-See `.env.example`. Real Razorpay, Stripe, SMTP, Google OAuth, and Meilisearch keys are optional. Sandbox defaults need no keys.
+See `.env.example`. Real Razorpay, Stripe, SMTP, Google OAuth, Meilisearch, and OpenAI keys are optional. Sandbox and mock AI defaults need no keys.
 
 ## Catalog API
 

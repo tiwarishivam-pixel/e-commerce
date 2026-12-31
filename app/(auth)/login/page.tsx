@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation"
 import Link from "next/link"
 import { Button } from "@/src/ui/button"
 import { Input } from "@/src/ui/input"
+import { DemoLogins } from "@/src/ui/demo-logins"
 
 export default function LoginPage() {
   const router = useRouter()
@@ -57,6 +58,7 @@ export default function LoginPage() {
         <Link href="/forgot-password" className="block text-sm text-[var(--nv-blue)]">
           Forgot password?
         </Link>
+        <DemoLogins />
       </form>
     </div>
   )

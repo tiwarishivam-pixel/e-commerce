@@ -215,14 +215,17 @@ Header: blue bar, Nivaan mark, pincode, search with yellow submit, account/wishl
 Each feature must work in demo mode with no paid keys. LLM calls go through `src/modules/ai` with a deterministic mock.
 
 ### 6.1 AI shopping assistant
+
 - Chat that searches the catalog, compares products, and adds to cart.
 - Files: `src/modules/ai/*`, `app/assistant`, `app/api/ai/chat`
 
 ### 6.2 Search upgrades
+
 - Natural-language search, voice search (Web Speech API), visual search by photo upload (mock vision labels → catalog query).
 - Command-K palette.
 
 ### 6.3 Product intelligence
+
 - AI review summary with pros/cons.
 - Smart size/fit advisor.
 - Price history chart, price-drop alert, best-time-to-buy hint.
@@ -232,6 +235,7 @@ Each feature must work in demo mode with no paid keys. LLM calls go through `src
 - Eco score.
 
 ### 6.4 Commerce extras
+
 - Personalised home feed and “because you viewed”.
 - Live shopping / video commerce page.
 - Group buy / share-to-unlock deals.
@@ -243,10 +247,12 @@ Each feature must work in demo mode with no paid keys. LLM calls go through `src
 - Gamified rewards and streaks.
 
 ### 6.5 Seller and admin intelligence
+
 - Seller: generate listing from a photo, pricing suggestion, demand forecast.
 - Admin: real-time analytics and live sales map.
 
 ### 6.6 Modern finish
+
 - Micro-interactions, skeletons, optimistic cart UI, PWA manifest + offline catalog shell.
 - One-click demo logins for customer, seller, admin.
 - Guided tour of highlights.

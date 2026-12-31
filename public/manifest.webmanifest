@@ -1,0 +1,9 @@
+{
+  "name": "Nivaan",
+  "short_name": "Nivaan",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F1F3F6",
+  "theme_color": "#2874F0",
+  "description": "Nivaan marketplace demo"
+}

@@ -4,6 +4,7 @@ export type ProductCardModel = {
   title: string
   brand: string
   category: string
+  categorySlug: string
   image: string | null
   ratingAvg: number
   ratingCount: number

@@ -4,6 +4,9 @@ import "./globals.css"
 import { Providers } from "@/src/ui/providers"
 import { StoreHeader } from "@/src/modules/catalog/ui/store-header"
 import { StoreFooter } from "@/src/modules/catalog/ui/store-footer"
+import { CommandPalette } from "@/src/ui/command-palette"
+import { GuidedTour } from "@/src/ui/guided-tour"
+import { PwaRegister } from "@/src/ui/pwa-register"
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" })
 const noto = Noto_Sans_Devanagari({ subsets: ["devanagari"], variable: "--font-noto" })
@@ -11,6 +14,7 @@ const noto = Noto_Sans_Devanagari({ subsets: ["devanagari"], variable: "--font-n
 export const metadata: Metadata = {
   title: "Nivaan — India's marketplace",
   description: "Shop electronics, fashion, home and more on Nivaan.",
+  manifest: "/manifest.webmanifest",
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -29,6 +33,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <StoreHeader />
           <main id="main">{children}</main>
           <StoreFooter />
+          <CommandPalette />
+          <GuidedTour />
+          <PwaRegister />
         </Providers>
       </body>
     </html>

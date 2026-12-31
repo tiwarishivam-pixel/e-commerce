@@ -20,6 +20,7 @@ export async function getProductBySlug(slug: string): Promise<ProductDetailModel
     title: product.title,
     brand: product.brand.name,
     category: product.category.name,
+    categorySlug: product.category.slug,
     image: product.images[0]?.url ?? null,
     images: product.images.map((img) => img.url),
     ratingAvg: product.ratingAvg,

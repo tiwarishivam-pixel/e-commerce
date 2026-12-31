@@ -50,6 +50,8 @@ export function StoreHeader() {
         </form>
         <nav className="hidden items-center gap-4 text-sm md:flex">
           <ThemeToggle />
+          <Link href="/assistant">Assistant</Link>
+          <Link href="/live">Live</Link>
           <Link href="/seller">Seller</Link>
           {session ? (
             <>

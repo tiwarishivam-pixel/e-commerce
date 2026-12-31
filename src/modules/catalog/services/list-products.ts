@@ -9,7 +9,7 @@ function toCard(product: {
   ratingAvg: number
   ratingCount: number
   brand: { name: string }
-  category: { name: string }
+  category: { name: string; slug: string }
   images: { url: string }[]
   variants: { mrpPaise: number; pricePaise: number; stock: number }[]
 }): ProductCardModel {
@@ -20,6 +20,7 @@ function toCard(product: {
     title: product.title,
     brand: product.brand.name,
     category: product.category.name,
+    categorySlug: product.category.slug,
     image: product.images[0]?.url ?? null,
     ratingAvg: product.ratingAvg,
     ratingCount: product.ratingCount,
@@ -72,7 +73,7 @@ export async function listProducts(query: ListQuery) {
       take: query.pageSize,
       include: {
         brand: { select: { name: true } },
-        category: { select: { name: true } },
+        category: { select: { name: true, slug: true } },
         images: { orderBy: { sortOrder: "asc" }, take: 1 },
         variants: { select: { mrpPaise: true, pricePaise: true, stock: true } },
       },
