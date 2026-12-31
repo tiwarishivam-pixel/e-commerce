@@ -184,25 +184,25 @@ Header: blue bar, Nivaan mark, pincode, search with yellow submit, account/wishl
 
 ### 3.1 Server cart + wishlist + save for later + compare
 
-- Approach: persist cart for logged-in users; guest cart merges on login. Prices always from DB.
+- [x] Approach: persist cart for logged-in users; guest cart merges on login. Prices always from DB.
 - Files: `src/modules/cart/*`, `app/cart`
 - Tests: client price ignored
 
 ### 3.2 Checkout
 
-- Approach: addresses, delivery promise, payment method, review. Idempotency key. Inventory reservation.
+- [x] Approach: addresses, delivery promise, payment method, review. Idempotency key. Inventory reservation.
 - Files: `src/modules/checkout/*`, `src/modules/inventory/*`, `app/checkout`
 - Tests: concurrent reservation, expired reservation release, total mismatch ignored
 
 ### 3.3 Payments sandbox
 
-- Approach: UPI/card/netbanking/COD; webhook HMAC; gift card and points.
+- [x] Approach: UPI/card/netbanking/COD; webhook HMAC; gift card and points.
 - Files: `src/modules/payments/*`, `app/api/payments/webhook`
 - Tests: duplicate webhook no double order; bad signature rejected
 
 ### 3.4 Orders, tracking, invoice, cancel
 
-- Approach: timeline, mock AWB, PDF invoice, cancel before ship, confirmation email to mailbox.
+- [x] Approach: timeline, mock AWB, PDF invoice, cancel before ship, confirmation email to mailbox.
 - Files: `src/modules/orders/*`, `app/orders`
 - Tests: customer cannot read another user's order
 

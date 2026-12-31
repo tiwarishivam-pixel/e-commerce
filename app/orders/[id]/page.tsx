@@ -3,6 +3,7 @@ import { notFound, redirect } from "next/navigation"
 import { authOptions } from "@/src/modules/identity/services/auth-options"
 import { getOrderForUser } from "@/src/modules/orders/services/orders"
 import { formatInr } from "@/src/server/money"
+import { OrderActions } from "@/src/modules/orders/ui/order-actions"
 
 export default async function OrderDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const session = await getServerSession(authOptions)
@@ -27,6 +28,10 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
         </p>
       ))}
       <p className="mt-4 font-semibold">Total {formatInr(order.totalPaise)}</p>
+      <OrderActions
+        orderId={order.id}
+        canCancel={["PENDING_PAYMENT", "CONFIRMED", "PACKED"].includes(order.status)}
+      />
     </div>
   )
 }

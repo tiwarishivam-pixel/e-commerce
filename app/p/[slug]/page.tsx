@@ -3,6 +3,7 @@ import { getProductBySlug } from "@/src/modules/catalog/services/get-product"
 import { Price } from "@/src/ui/price"
 import { RatingChip } from "@/src/ui/rating-chip"
 import { AddToCart } from "@/src/modules/catalog/ui/add-to-cart"
+import { WishlistButton } from "@/src/modules/catalog/ui/wishlist-button"
 import { getAiProvider } from "@/src/modules/ai/provider"
 import { listProducts } from "@/src/modules/catalog/services/list-products"
 
@@ -91,6 +92,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
         <p className="mt-1 text-sm">Delivery by a named date after you enter a pincode.</p>
         <div className="mt-4">
           <AddToCart variantId={product.variants[0]?.id ?? ""} />
+          <WishlistButton variantId={product.variants[0]?.id ?? ""} />
         </div>
         <p className="mt-4 text-xs text-[var(--nv-muted)]">
           Sold by {product.seller.name}
