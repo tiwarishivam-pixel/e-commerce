@@ -18,7 +18,12 @@ export default async function AdminPage() {
   ])
   return (
     <div className="mx-auto max-w-[1200px] px-3 py-6">
-      <h1 className="mb-4 text-2xl font-semibold">Admin analytics</h1>
+      <div className="mb-4 flex items-center justify-between">
+        <h1 className="text-2xl font-semibold">Admin analytics</h1>
+        <a href="/admin/import" className="text-sm text-[var(--nv-blue)]">
+          Import catalog JSON
+        </a>
+      </div>
       <div className="grid gap-3 md:grid-cols-3 lg:grid-cols-6">
         {[
           ["Products", products],

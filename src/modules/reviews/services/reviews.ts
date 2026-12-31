@@ -22,10 +22,11 @@ export async function createReview(input: {
       order: { userId: input.userId, status: "DELIVERED" },
     },
   })
+  if (!delivered) throw new Error("REVIEW_REQUIRES_DELIVERY")
   const review = await prisma.review.create({
     data: {
       ...input,
-      verified: Boolean(delivered),
+      verified: true,
     },
   })
   const agg = await prisma.review.aggregate({

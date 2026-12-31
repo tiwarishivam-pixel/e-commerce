@@ -15,10 +15,22 @@ export async function POST(req: Request) {
       body: z.string().min(4),
     })
     .parse(await req.json())
-  const review = await createReview({
-    ...body,
-    userId: session.user.id,
-    authorName: session.user.name ?? "Shopper",
-  })
-  return jsonOk(review, { status: 201, requestId: getRequestId(req) })
+  try {
+    const review = await createReview({
+      ...body,
+      userId: session.user.id,
+      authorName: session.user.name ?? "Shopper",
+    })
+    return jsonOk(review, { status: 201, requestId: getRequestId(req) })
+  } catch (error) {
+    if (error instanceof Error && error.message === "REVIEW_REQUIRES_DELIVERY") {
+      return jsonError(
+        "REVIEW_REQUIRES_DELIVERY",
+        "Reviews open after the order is delivered",
+        403,
+        getRequestId(req),
+      )
+    }
+    return jsonError("INTERNAL", "Could not save review", 500, getRequestId(req))
+  }
 }

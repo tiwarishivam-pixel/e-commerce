@@ -19,7 +19,8 @@ export function ReviewForm({ productId }: { productId: string }) {
         body: form.get("body"),
       }),
     })
-    setMsg(res.ok ? "Review published" : "Login to review")
+    const data = await res.json()
+    setMsg(res.ok ? "Review published" : (data.error?.message ?? "Login to review"))
   }
   return (
     <form onSubmit={onSubmit} className="mt-4 space-y-2">

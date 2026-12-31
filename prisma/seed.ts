@@ -16,6 +16,13 @@ async function main() {
   await upsertUser("seller@nivaan.local", "Nivaan Seller", "SELLER")
   await upsertUser("shopper@nivaan.local", "Nivaan Shopper", "CUSTOMER")
   const reports = await importCatalogFromDisk()
+  const demoSeller = await prisma.user.findUnique({ where: { email: "seller@nivaan.local" } })
+  if (demoSeller) {
+    await prisma.seller.updateMany({
+      where: { slug: "nivaan-retail" },
+      data: { userId: demoSeller.id },
+    })
+  }
   const variants = await prisma.productVariant.count()
   console.log(
     "Import reports",
