@@ -2,7 +2,7 @@ import { notFound } from "next/navigation"
 import { getProductBySlug } from "@/src/modules/catalog/services/get-product"
 import { Price } from "@/src/ui/price"
 import { RatingChip } from "@/src/ui/rating-chip"
-import { Button } from "@/src/ui/button"
+import { AddToCart } from "@/src/modules/catalog/ui/add-to-cart"
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
@@ -59,13 +59,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           {product.stock > 0 ? "In stock" : "Out of stock"}
         </p>
         <p className="mt-1 text-sm">Delivery by a named date after you enter a pincode.</p>
-        <div className="mt-4 space-y-2">
-          <Button variant="cart" className="w-full">
-            Add to Cart
-          </Button>
-          <Button variant="buy" className="w-full">
-            Buy Now
-          </Button>
+        <div className="mt-4">
+          <AddToCart variantId={product.variants[0]?.id ?? ""} />
         </div>
         <p className="mt-4 text-xs text-[var(--nv-muted)]">
           Sold by {product.seller.name}

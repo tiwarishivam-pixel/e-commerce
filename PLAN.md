@@ -13,6 +13,9 @@ This plan is the single checklist for every owner instruction:
 - Flipkart + Amazon blended UI/UX, typography, colours, density; own name and logo
 - Modular, beginner-friendly codebase (`docs/ARCHITECTURE.md`, `CONTRIBUTING.md`)
 - High security (OWASP, Argon2id, Zod, IDOR checks, CSRF, CSP, server-side checkout)
+- Flagship demo polish: next-gen features that go beyond Amazon/Flipkart, all working without paid keys
+- LLM features behind a provider interface with a deterministic mock; real keys via env
+- Demo experience: one-click logins, rich seed data, guided tour, README screenshots
 - Round-by-round build, green lint/typecheck/test/build, GitHub pushes
 
 Work proceeds one round at a time. Each item is checked off when implemented and tested.
@@ -33,6 +36,8 @@ Work proceeds one round at a time. Each item is checked off when implemented and
 | Code layout    | `src/modules/<domain>` owns ui, api, services, validation, types, tests. Shared kit in `src/ui`. Thin `app/` routes |
 | Money          | Integer paise. Server recomputes every checkout total                                                               |
 | Local run      | Postgres required. Redis/Meilisearch/Razorpay/SMTP/Google optional with sandbox fallbacks                           |
+| AI             | `AiProvider` interface. Default deterministic mock. `OPENAI_API_KEY` optional                                       |
+| Demo           | One-click customer/seller/admin login, guided tour, seeded catalog and orders                                       |
 
 Docs: `docs/RESEARCH.md`, `docs/SYSTEM_DESIGN.md`, `docs/ARCHITECTURE.md`, `CONTRIBUTING.md`.
 
@@ -202,6 +207,52 @@ Header: blue bar, Nivaan mark, pincode, search with yellow submit, account/wishl
 - Tests: customer cannot read another user's order
 
 **Round 3 exit:** browse → cart → sandbox pay → order → invoice works with no keys. Push to GitHub.
+
+---
+
+## Round 6 — Next-gen flagship demo (after core commerce)
+
+Each feature must work in demo mode with no paid keys. LLM calls go through `src/modules/ai` with a deterministic mock.
+
+### 6.1 AI shopping assistant
+- Chat that searches the catalog, compares products, and adds to cart.
+- Files: `src/modules/ai/*`, `app/assistant`, `app/api/ai/chat`
+
+### 6.2 Search upgrades
+- Natural-language search, voice search (Web Speech API), visual search by photo upload (mock vision labels → catalog query).
+- Command-K palette.
+
+### 6.3 Product intelligence
+- AI review summary with pros/cons.
+- Smart size/fit advisor.
+- Price history chart, price-drop alert, best-time-to-buy hint.
+- Frequently bought together and smart bundles.
+- Side-by-side compare with AI verdict.
+- 360 viewer and AR-style try-on preview.
+- Eco score.
+
+### 6.4 Commerce extras
+- Personalised home feed and “because you viewed”.
+- Live shopping / video commerce page.
+- Group buy / share-to-unlock deals.
+- Wishlist sharing and gift registry.
+- One-tap reorder and subscriptions.
+- Real-time order tracking map (mock courier path).
+- Delivery-slot picker.
+- Instant UPI-style checkout.
+- Gamified rewards and streaks.
+
+### 6.5 Seller and admin intelligence
+- Seller: generate listing from a photo, pricing suggestion, demand forecast.
+- Admin: real-time analytics and live sales map.
+
+### 6.6 Modern finish
+- Micro-interactions, skeletons, optimistic cart UI, PWA manifest + offline catalog shell.
+- One-click demo logins for customer, seller, admin.
+- Guided tour of highlights.
+- README feature list with screenshots.
+
+**Round 6 exit:** a client can log in with one click and tour the next-gen features without any API keys.
 
 ---
 
