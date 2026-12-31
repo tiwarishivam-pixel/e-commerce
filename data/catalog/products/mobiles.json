@@ -1,0 +1,5766 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "mobiles-001",
+      "title": "Harvest Budget Phone 1",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-001-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 59900,
+          "pricePaise": 37737,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-001-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 259900,
+          "pricePaise": 187737,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-002",
+      "title": "Playnest Camera Phone 2",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-002-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 63600,
+          "pricePaise": 40704,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-002-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 263600,
+          "pricePaise": 190704,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-003",
+      "title": "Nivaan Basics Gaming Phone 3",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-003-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 67300,
+          "pricePaise": 43745,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-003-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 267300,
+          "pricePaise": 193745,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-004",
+      "title": "Aaroh 5G Phone 4",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-004-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 71000,
+          "pricePaise": 46860,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-004-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 271000,
+          "pricePaise": 196860,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-005",
+      "title": "Kite Budget Phone 5",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-005-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 74700,
+          "pricePaise": 50049,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-005-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 274700,
+          "pricePaise": 200049,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-006",
+      "title": "Saffron Camera Phone 6",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-006-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 78400,
+          "pricePaise": 53312,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-006-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 278400,
+          "pricePaise": 203312,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-007",
+      "title": "Deccan Gaming Phone 7",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-007-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 82100,
+          "pricePaise": 56649,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-007-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 282100,
+          "pricePaise": 206649,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-008",
+      "title": "Northline 5G Phone 8",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-008-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 85800,
+          "pricePaise": 60060,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-008-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 285800,
+          "pricePaise": 210060,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-009",
+      "title": "Pixelbay Budget Phone 9",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-009-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 89500,
+          "pricePaise": 63545,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-009-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 289500,
+          "pricePaise": 213545,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-010",
+      "title": "Urbanloom Camera Phone 10",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-010-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 93200,
+          "pricePaise": 67104,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-010-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 293200,
+          "pricePaise": 217104,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-011",
+      "title": "Harvest Gaming Phone 11",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-011-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 96900,
+          "pricePaise": 70737,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-011-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 296900,
+          "pricePaise": 220737,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-012",
+      "title": "Playnest 5G Phone 12",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-012-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 100600,
+          "pricePaise": 74444,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-012-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 300600,
+          "pricePaise": 224444,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-013",
+      "title": "Nivaan Basics Budget Phone 13",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-013-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 104300,
+          "pricePaise": 78225,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-013-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 304300,
+          "pricePaise": 228225,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-014",
+      "title": "Aaroh Camera Phone 14",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-014-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 108000,
+          "pricePaise": 82080,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-014-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 308000,
+          "pricePaise": 232080,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-015",
+      "title": "Kite Gaming Phone 15",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-015-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 111700,
+          "pricePaise": 86009,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-015-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 311700,
+          "pricePaise": 236009,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-016",
+      "title": "Saffron 5G Phone 16",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-016-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 115400,
+          "pricePaise": 90012,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-016-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 315400,
+          "pricePaise": 240012,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-017",
+      "title": "Deccan Budget Phone 17",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-017-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 119100,
+          "pricePaise": 94089,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-017-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 319100,
+          "pricePaise": 244089,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-018",
+      "title": "Northline Camera Phone 18",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-018-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 122800,
+          "pricePaise": 98240,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-018-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 322800,
+          "pricePaise": 248240,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-019",
+      "title": "Pixelbay Gaming Phone 19",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-019-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 126500,
+          "pricePaise": 102465,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-019-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 326500,
+          "pricePaise": 252465,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-020",
+      "title": "Urbanloom 5G Phone 20",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-020-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 130200,
+          "pricePaise": 80724,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-020-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 330200,
+          "pricePaise": 230724,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-021",
+      "title": "Harvest Budget Phone 21",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-021-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 133900,
+          "pricePaise": 84357,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-021-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 333900,
+          "pricePaise": 234357,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-022",
+      "title": "Playnest Camera Phone 22",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-022-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 137600,
+          "pricePaise": 88064,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-022-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 337600,
+          "pricePaise": 238064,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-023",
+      "title": "Nivaan Basics Gaming Phone 23",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-023-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 141300,
+          "pricePaise": 91845,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-023-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 341300,
+          "pricePaise": 241845,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-024",
+      "title": "Aaroh 5G Phone 24",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-024-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 145000,
+          "pricePaise": 95700,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-024-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 345000,
+          "pricePaise": 245700,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-025",
+      "title": "Kite Budget Phone 25",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-025-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 148700,
+          "pricePaise": 99629,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-025-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 348700,
+          "pricePaise": 249629,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-026",
+      "title": "Saffron Camera Phone 26",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-026-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 152400,
+          "pricePaise": 103632,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-026-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 352400,
+          "pricePaise": 253632,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-027",
+      "title": "Deccan Gaming Phone 27",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-027-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 156100,
+          "pricePaise": 107709,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-027-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 356100,
+          "pricePaise": 257709,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-028",
+      "title": "Northline 5G Phone 28",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-028-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 159800,
+          "pricePaise": 111860,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-028-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 359800,
+          "pricePaise": 261860,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-029",
+      "title": "Pixelbay Budget Phone 29",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-029-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 163500,
+          "pricePaise": 116085,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-029-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 363500,
+          "pricePaise": 266085,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-030",
+      "title": "Urbanloom Camera Phone 30",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-030-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 167200,
+          "pricePaise": 120384,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-030-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 367200,
+          "pricePaise": 270384,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-031",
+      "title": "Harvest Gaming Phone 31",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-031-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 170900,
+          "pricePaise": 124757,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-031-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 370900,
+          "pricePaise": 274757,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-032",
+      "title": "Playnest 5G Phone 32",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-032-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 174600,
+          "pricePaise": 129204,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-032-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 374600,
+          "pricePaise": 279204,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-033",
+      "title": "Nivaan Basics Budget Phone 33",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-033-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 178300,
+          "pricePaise": 133725,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-033-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 378300,
+          "pricePaise": 283725,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-034",
+      "title": "Aaroh Camera Phone 34",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-034-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 182000,
+          "pricePaise": 138320,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-034-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 382000,
+          "pricePaise": 288320,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-035",
+      "title": "Kite Gaming Phone 35",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-035-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 185700,
+          "pricePaise": 142989,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-035-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 385700,
+          "pricePaise": 292989,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-036",
+      "title": "Saffron 5G Phone 36",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-036-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 189400,
+          "pricePaise": 147732,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-036-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 389400,
+          "pricePaise": 297732,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-037",
+      "title": "Deccan Budget Phone 37",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-037-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 193100,
+          "pricePaise": 152549,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-037-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 393100,
+          "pricePaise": 302549,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-038",
+      "title": "Northline Camera Phone 38",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-038-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 196800,
+          "pricePaise": 157440,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-038-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 396800,
+          "pricePaise": 307440,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-039",
+      "title": "Pixelbay Gaming Phone 39",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-039-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 200500,
+          "pricePaise": 162405,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-039-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 400500,
+          "pricePaise": 312405,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-040",
+      "title": "Urbanloom 5G Phone 40",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-040-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 204200,
+          "pricePaise": 126604,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-040-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 404200,
+          "pricePaise": 276604,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-041",
+      "title": "Harvest Budget Phone 41",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-041-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 207900,
+          "pricePaise": 130977,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-041-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 407900,
+          "pricePaise": 280977,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-042",
+      "title": "Playnest Camera Phone 42",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-042-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 211600,
+          "pricePaise": 135424,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-042-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 411600,
+          "pricePaise": 285424,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-043",
+      "title": "Nivaan Basics Gaming Phone 43",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-043-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 215300,
+          "pricePaise": 139945,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-043-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 415300,
+          "pricePaise": 289945,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-044",
+      "title": "Aaroh 5G Phone 44",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-044-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 219000,
+          "pricePaise": 144540,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-044-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 419000,
+          "pricePaise": 294540,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-045",
+      "title": "Kite Budget Phone 45",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-045-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 222700,
+          "pricePaise": 149209,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-045-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 422700,
+          "pricePaise": 299209,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-046",
+      "title": "Saffron Camera Phone 46",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-046-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 226400,
+          "pricePaise": 153952,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-046-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 426400,
+          "pricePaise": 303952,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-047",
+      "title": "Deccan Gaming Phone 47",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-047-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 230100,
+          "pricePaise": 158769,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-047-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 430100,
+          "pricePaise": 308769,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-048",
+      "title": "Northline 5G Phone 48",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-048-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 233800,
+          "pricePaise": 163660,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-048-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 433800,
+          "pricePaise": 313660,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-049",
+      "title": "Pixelbay Budget Phone 49",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-049-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 237500,
+          "pricePaise": 168625,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-049-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 437500,
+          "pricePaise": 318625,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-050",
+      "title": "Urbanloom Camera Phone 50",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-050-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 241200,
+          "pricePaise": 173664,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-050-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 441200,
+          "pricePaise": 323664,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-051",
+      "title": "Harvest Gaming Phone 51",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-051-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 244900,
+          "pricePaise": 178777,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-051-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 444900,
+          "pricePaise": 328777,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-052",
+      "title": "Playnest 5G Phone 52",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-052-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 248600,
+          "pricePaise": 183964,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-052-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 448600,
+          "pricePaise": 333964,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-053",
+      "title": "Nivaan Basics Budget Phone 53",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-053-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 252300,
+          "pricePaise": 189225,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-053-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 452300,
+          "pricePaise": 339225,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-054",
+      "title": "Aaroh Camera Phone 54",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-054-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 256000,
+          "pricePaise": 194560,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-054-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 456000,
+          "pricePaise": 344560,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-055",
+      "title": "Kite Gaming Phone 55",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-055-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 259700,
+          "pricePaise": 199969,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-055-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 459700,
+          "pricePaise": 349969,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-056",
+      "title": "Saffron 5G Phone 56",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-056-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 263400,
+          "pricePaise": 205452,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-056-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 463400,
+          "pricePaise": 355452,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-057",
+      "title": "Deccan Budget Phone 57",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-057-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 267100,
+          "pricePaise": 211009,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-057-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 467100,
+          "pricePaise": 361009,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-058",
+      "title": "Northline Camera Phone 58",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-058-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 270800,
+          "pricePaise": 216640,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-058-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 470800,
+          "pricePaise": 366640,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-059",
+      "title": "Pixelbay Gaming Phone 59",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-059-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 274500,
+          "pricePaise": 222345,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-059-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 474500,
+          "pricePaise": 372345,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-060",
+      "title": "Urbanloom 5G Phone 60",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-060-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 278200,
+          "pricePaise": 172484,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-060-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 478200,
+          "pricePaise": 322484,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-061",
+      "title": "Harvest Budget Phone 61",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-061-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 281900,
+          "pricePaise": 177597,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-061-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 481900,
+          "pricePaise": 327597,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-062",
+      "title": "Playnest Camera Phone 62",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-062-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 285600,
+          "pricePaise": 182784,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-062-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 485600,
+          "pricePaise": 332784,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-063",
+      "title": "Nivaan Basics Gaming Phone 63",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-063-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 289300,
+          "pricePaise": 188045,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-063-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 489300,
+          "pricePaise": 338045,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-064",
+      "title": "Aaroh 5G Phone 64",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-064-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 293000,
+          "pricePaise": 193380,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-064-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 493000,
+          "pricePaise": 343380,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-065",
+      "title": "Kite Budget Phone 65",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-065-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 296700,
+          "pricePaise": 198789,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-065-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 496700,
+          "pricePaise": 348789,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-066",
+      "title": "Saffron Camera Phone 66",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-066-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 300400,
+          "pricePaise": 204272,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-066-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 500400,
+          "pricePaise": 354272,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-067",
+      "title": "Deccan Gaming Phone 67",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-067-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 304100,
+          "pricePaise": 209829,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-067-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 504100,
+          "pricePaise": 359829,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-068",
+      "title": "Northline 5G Phone 68",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-068-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 307800,
+          "pricePaise": 215460,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-068-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 507800,
+          "pricePaise": 365460,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-069",
+      "title": "Pixelbay Budget Phone 69",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-069-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 311500,
+          "pricePaise": 221165,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-069-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 511500,
+          "pricePaise": 371165,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-070",
+      "title": "Urbanloom Camera Phone 70",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-070-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 315200,
+          "pricePaise": 226944,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-070-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 515200,
+          "pricePaise": 376944,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-071",
+      "title": "Harvest Gaming Phone 71",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-071-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 318900,
+          "pricePaise": 232797,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-071-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 518900,
+          "pricePaise": 382797,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-072",
+      "title": "Playnest 5G Phone 72",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-072-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 322600,
+          "pricePaise": 238724,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-072-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 522600,
+          "pricePaise": 388724,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-073",
+      "title": "Nivaan Basics Budget Phone 73",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-073-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 326300,
+          "pricePaise": 244725,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-073-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 526300,
+          "pricePaise": 394725,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-074",
+      "title": "Aaroh Camera Phone 74",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-074-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 330000,
+          "pricePaise": 250800,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-074-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 530000,
+          "pricePaise": 400800,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-075",
+      "title": "Kite Gaming Phone 75",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-075-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 333700,
+          "pricePaise": 256949,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-075-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 533700,
+          "pricePaise": 406949,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-076",
+      "title": "Saffron 5G Phone 76",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-076-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 337400,
+          "pricePaise": 263172,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-076-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 537400,
+          "pricePaise": 413172,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-077",
+      "title": "Deccan Budget Phone 77",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-077-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 341100,
+          "pricePaise": 269469,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-077-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 541100,
+          "pricePaise": 419469,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-078",
+      "title": "Northline Camera Phone 78",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-078-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 344800,
+          "pricePaise": 275840,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-078-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 544800,
+          "pricePaise": 425840,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-079",
+      "title": "Pixelbay Gaming Phone 79",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-079-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 348500,
+          "pricePaise": 282285,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-079-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 548500,
+          "pricePaise": 432285,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-080",
+      "title": "Urbanloom 5G Phone 80",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-080-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 352200,
+          "pricePaise": 218364,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-080-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 552200,
+          "pricePaise": 368364,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-081",
+      "title": "Harvest Budget Phone 81",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-081-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 355900,
+          "pricePaise": 224217,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-081-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 555900,
+          "pricePaise": 374217,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-082",
+      "title": "Playnest Camera Phone 82",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-082-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 359600,
+          "pricePaise": 230144,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-082-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 559600,
+          "pricePaise": 380144,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-083",
+      "title": "Nivaan Basics Gaming Phone 83",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-083-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 363300,
+          "pricePaise": 236145,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-083-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 563300,
+          "pricePaise": 386145,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-084",
+      "title": "Aaroh 5G Phone 84",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-084-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 367000,
+          "pricePaise": 242220,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-084-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 567000,
+          "pricePaise": 392220,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-085",
+      "title": "Kite Budget Phone 85",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-085-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 370700,
+          "pricePaise": 248369,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-085-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 570700,
+          "pricePaise": 398369,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-086",
+      "title": "Saffron Camera Phone 86",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-086-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 374400,
+          "pricePaise": 254592,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-086-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 574400,
+          "pricePaise": 404592,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-087",
+      "title": "Deccan Gaming Phone 87",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-087-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 378100,
+          "pricePaise": 260889,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-087-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 578100,
+          "pricePaise": 410889,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-088",
+      "title": "Northline 5G Phone 88",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-088-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 381800,
+          "pricePaise": 267260,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-088-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 581800,
+          "pricePaise": 417260,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-089",
+      "title": "Pixelbay Budget Phone 89",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-089-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 385500,
+          "pricePaise": 273705,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-089-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 585500,
+          "pricePaise": 423705,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-090",
+      "title": "Urbanloom Camera Phone 90",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-090-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 389200,
+          "pricePaise": 280224,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-090-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 589200,
+          "pricePaise": 430224,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-091",
+      "title": "Harvest Gaming Phone 91",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-091-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 392900,
+          "pricePaise": 286817,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-091-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 592900,
+          "pricePaise": 436817,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-092",
+      "title": "Playnest 5G Phone 92",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-092-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 396600,
+          "pricePaise": 293484,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-092-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 596600,
+          "pricePaise": 443484,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-093",
+      "title": "Nivaan Basics Budget Phone 93",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-093-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 400300,
+          "pricePaise": 300225,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-093-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 600300,
+          "pricePaise": 450225,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-094",
+      "title": "Aaroh Camera Phone 94",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-094-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 404000,
+          "pricePaise": 307040,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-094-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 604000,
+          "pricePaise": 457040,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-095",
+      "title": "Kite Gaming Phone 95",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-095-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 407700,
+          "pricePaise": 313929,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-095-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 607700,
+          "pricePaise": 463929,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-096",
+      "title": "Saffron 5G Phone 96",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-096-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 411400,
+          "pricePaise": 320892,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-096-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 611400,
+          "pricePaise": 470892,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-097",
+      "title": "Deccan Budget Phone 97",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-097-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 415100,
+          "pricePaise": 327929,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-097-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 615100,
+          "pricePaise": 477929,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-098",
+      "title": "Northline Camera Phone 98",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-098-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 418800,
+          "pricePaise": 335040,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-098-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 618800,
+          "pricePaise": 485040,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-099",
+      "title": "Pixelbay Gaming Phone 99",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-099-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 422500,
+          "pricePaise": 342225,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-099-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 622500,
+          "pricePaise": 492225,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-100",
+      "title": "Urbanloom 5G Phone 100",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-100-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 426200,
+          "pricePaise": 264244,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-100-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 626200,
+          "pricePaise": 414244,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-101",
+      "title": "Harvest Budget Phone 101",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-101-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 429900,
+          "pricePaise": 270837,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-101-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 629900,
+          "pricePaise": 420837,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-102",
+      "title": "Playnest Camera Phone 102",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-102-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 433600,
+          "pricePaise": 277504,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-102-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 633600,
+          "pricePaise": 427504,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-103",
+      "title": "Nivaan Basics Gaming Phone 103",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-103-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 437300,
+          "pricePaise": 284245,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-103-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 637300,
+          "pricePaise": 434245,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-104",
+      "title": "Aaroh 5G Phone 104",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-104-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 441000,
+          "pricePaise": 291060,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-104-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 641000,
+          "pricePaise": 441060,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-105",
+      "title": "Kite Budget Phone 105",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-105-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 444700,
+          "pricePaise": 297949,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-105-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 644700,
+          "pricePaise": 447949,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-106",
+      "title": "Saffron Camera Phone 106",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-106-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 448400,
+          "pricePaise": 304912,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-106-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 648400,
+          "pricePaise": 454912,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-107",
+      "title": "Deccan Gaming Phone 107",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-107-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 452100,
+          "pricePaise": 311949,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-107-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 652100,
+          "pricePaise": 461949,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-108",
+      "title": "Northline 5G Phone 108",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-108-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 455800,
+          "pricePaise": 319060,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-108-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 655800,
+          "pricePaise": 469060,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-109",
+      "title": "Pixelbay Budget Phone 109",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-109-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 459500,
+          "pricePaise": 326245,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-109-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 659500,
+          "pricePaise": 476245,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-110",
+      "title": "Urbanloom Camera Phone 110",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-110-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 463200,
+          "pricePaise": 333504,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-110-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 663200,
+          "pricePaise": 483504,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-111",
+      "title": "Harvest Gaming Phone 111",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-111-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 466900,
+          "pricePaise": 340837,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-111-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 666900,
+          "pricePaise": 490837,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-112",
+      "title": "Playnest 5G Phone 112",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-112-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 470600,
+          "pricePaise": 348244,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-112-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 670600,
+          "pricePaise": 498244,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-113",
+      "title": "Nivaan Basics Budget Phone 113",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-113-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 474300,
+          "pricePaise": 355725,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-113-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 674300,
+          "pricePaise": 505725,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-114",
+      "title": "Aaroh Camera Phone 114",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-114-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 478000,
+          "pricePaise": 363280,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-114-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 678000,
+          "pricePaise": 513280,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-115",
+      "title": "Kite Gaming Phone 115",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-115-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 481700,
+          "pricePaise": 370909,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-115-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 681700,
+          "pricePaise": 520909,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-116",
+      "title": "Saffron 5G Phone 116",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-116-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 485400,
+          "pricePaise": 378612,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-116-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 685400,
+          "pricePaise": 528612,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-117",
+      "title": "Deccan Budget Phone 117",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-117-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 489100,
+          "pricePaise": 386389,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-117-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 689100,
+          "pricePaise": 536389,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-118",
+      "title": "Northline Camera Phone 118",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-118-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 492800,
+          "pricePaise": 394240,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-118-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 692800,
+          "pricePaise": 544240,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-119",
+      "title": "Pixelbay Gaming Phone 119",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-119-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 496500,
+          "pricePaise": 402165,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-119-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 696500,
+          "pricePaise": 552165,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-120",
+      "title": "Urbanloom 5G Phone 120",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-120-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 500200,
+          "pricePaise": 310124,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-120-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 700200,
+          "pricePaise": 460124,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-121",
+      "title": "Harvest Budget Phone 121",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-121-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 503900,
+          "pricePaise": 317457,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-121-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 703900,
+          "pricePaise": 467457,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-122",
+      "title": "Playnest Camera Phone 122",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-122-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 507600,
+          "pricePaise": 324864,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-122-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 707600,
+          "pricePaise": 474864,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-123",
+      "title": "Nivaan Basics Gaming Phone 123",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-123-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 511300,
+          "pricePaise": 332345,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-123-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 711300,
+          "pricePaise": 482345,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-124",
+      "title": "Aaroh 5G Phone 124",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-124-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 515000,
+          "pricePaise": 339900,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-124-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 715000,
+          "pricePaise": 489900,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-125",
+      "title": "Kite Budget Phone 125",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-125-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 518700,
+          "pricePaise": 347529,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-125-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 718700,
+          "pricePaise": 497529,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-126",
+      "title": "Saffron Camera Phone 126",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-126-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 522400,
+          "pricePaise": 355232,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-126-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 722400,
+          "pricePaise": 505232,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-127",
+      "title": "Deccan Gaming Phone 127",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-127-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 526100,
+          "pricePaise": 363009,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-127-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 726100,
+          "pricePaise": 513009,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-128",
+      "title": "Northline 5G Phone 128",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-128-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 529800,
+          "pricePaise": 370860,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-128-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 729800,
+          "pricePaise": 520860,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-129",
+      "title": "Pixelbay Budget Phone 129",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-129-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 533500,
+          "pricePaise": 378785,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-129-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 733500,
+          "pricePaise": 528785,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-130",
+      "title": "Urbanloom Camera Phone 130",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-130-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 537200,
+          "pricePaise": 386784,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-130-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 737200,
+          "pricePaise": 536784,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-131",
+      "title": "Harvest Gaming Phone 131",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-131-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 540900,
+          "pricePaise": 394857,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-131-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 740900,
+          "pricePaise": 544857,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-132",
+      "title": "Playnest 5G Phone 132",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-132-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 544600,
+          "pricePaise": 403004,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-132-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 744600,
+          "pricePaise": 553004,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-133",
+      "title": "Nivaan Basics Budget Phone 133",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-133-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 548300,
+          "pricePaise": 411225,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-133-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 748300,
+          "pricePaise": 561225,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-134",
+      "title": "Aaroh Camera Phone 134",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-134-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 552000,
+          "pricePaise": 419520,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-134-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 752000,
+          "pricePaise": 569520,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-135",
+      "title": "Kite Gaming Phone 135",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-135-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 555700,
+          "pricePaise": 427889,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-135-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 755700,
+          "pricePaise": 577889,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-136",
+      "title": "Saffron 5G Phone 136",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-136-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 559400,
+          "pricePaise": 436332,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-136-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 759400,
+          "pricePaise": 586332,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-137",
+      "title": "Deccan Budget Phone 137",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-137-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 563100,
+          "pricePaise": 444849,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-137-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 763100,
+          "pricePaise": 594849,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-138",
+      "title": "Northline Camera Phone 138",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-138-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 566800,
+          "pricePaise": 453440,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-138-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 766800,
+          "pricePaise": 603440,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-139",
+      "title": "Pixelbay Gaming Phone 139",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-139-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 570500,
+          "pricePaise": 462105,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-139-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 770500,
+          "pricePaise": 612105,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-140",
+      "title": "Urbanloom 5G Phone 140",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-140-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 574200,
+          "pricePaise": 356004,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-140-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 774200,
+          "pricePaise": 506004,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-141",
+      "title": "Harvest Budget Phone 141",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-141-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 577900,
+          "pricePaise": 364077,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-141-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 777900,
+          "pricePaise": 514077,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-142",
+      "title": "Playnest Camera Phone 142",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-142-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 581600,
+          "pricePaise": 372224,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-142-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 781600,
+          "pricePaise": 522224,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-143",
+      "title": "Nivaan Basics Gaming Phone 143",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-143-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 585300,
+          "pricePaise": 380445,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-143-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 785300,
+          "pricePaise": 530445,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-144",
+      "title": "Aaroh 5G Phone 144",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-144-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 589000,
+          "pricePaise": 388740,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-144-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 789000,
+          "pricePaise": 538740,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-145",
+      "title": "Kite Budget Phone 145",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-145-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 592700,
+          "pricePaise": 397109,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-145-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 792700,
+          "pricePaise": 547109,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-146",
+      "title": "Saffron Camera Phone 146",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-146-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 596400,
+          "pricePaise": 405552,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-146-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 796400,
+          "pricePaise": 555552,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-147",
+      "title": "Deccan Gaming Phone 147",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-147-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 600100,
+          "pricePaise": 414069,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-147-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 800100,
+          "pricePaise": 564069,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-148",
+      "title": "Northline 5G Phone 148",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-148-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 603800,
+          "pricePaise": 422660,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-148-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 803800,
+          "pricePaise": 572660,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-149",
+      "title": "Pixelbay Budget Phone 149",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-149-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 607500,
+          "pricePaise": 431325,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-149-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 807500,
+          "pricePaise": 581325,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-150",
+      "title": "Urbanloom Camera Phone 150",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-150-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 611200,
+          "pricePaise": 440064,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-150-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 811200,
+          "pricePaise": 590064,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-151",
+      "title": "Harvest Gaming Phone 151",
+      "brand": "Harvest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-151-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 614900,
+          "pricePaise": 448877,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-151-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 814900,
+          "pricePaise": 598877,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-152",
+      "title": "Playnest 5G Phone 152",
+      "brand": "Playnest",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-152-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 618600,
+          "pricePaise": 457764,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-152-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 818600,
+          "pricePaise": 607764,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-153",
+      "title": "Nivaan Basics Budget Phone 153",
+      "brand": "Nivaan Basics",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-153-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 622300,
+          "pricePaise": 466725,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-153-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 822300,
+          "pricePaise": 616725,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-154",
+      "title": "Aaroh Camera Phone 154",
+      "brand": "Aaroh",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-154-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 626000,
+          "pricePaise": 475760,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-154-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 826000,
+          "pricePaise": 625760,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-155",
+      "title": "Kite Gaming Phone 155",
+      "brand": "Kite",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-155-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 629700,
+          "pricePaise": 484869,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-155-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 829700,
+          "pricePaise": 634869,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-156",
+      "title": "Saffron 5G Phone 156",
+      "brand": "Saffron",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-156-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 633400,
+          "pricePaise": 494052,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-156-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 833400,
+          "pricePaise": 644052,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-157",
+      "title": "Deccan Budget Phone 157",
+      "brand": "Deccan",
+      "categorySlug": "mobiles",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Budget Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-157-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 637100,
+          "pricePaise": 503309,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-157-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 837100,
+          "pricePaise": 653309,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-158",
+      "title": "Northline Camera Phone 158",
+      "brand": "Northline",
+      "categorySlug": "mobiles",
+      "sellerSlug": "northline-store",
+      "description": "Northline Camera Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-158-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 640800,
+          "pricePaise": 512640,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-158-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 840800,
+          "pricePaise": 662640,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-159",
+      "title": "Pixelbay Gaming Phone 159",
+      "brand": "Pixelbay",
+      "categorySlug": "mobiles",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Gaming Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-159-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 644500,
+          "pricePaise": 522045,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-159-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 844500,
+          "pricePaise": 672045,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "mobiles-160",
+      "title": "Urbanloom 5G Phone 160",
+      "brand": "Urbanloom",
+      "categorySlug": "mobiles",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom 5G Phone for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "mobiles",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/mobiles-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "MOBILES-160-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 648200,
+          "pricePaise": 401884,
+          "stock": 5
+        },
+        {
+          "sku": "MOBILES-160-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 848200,
+          "pricePaise": 551884,
+          "stock": 8
+        }
+      ]
+    }
+  ]
+}

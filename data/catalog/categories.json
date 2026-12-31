@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "categories": [
+    { "name": "Mobiles", "slug": "mobiles" },
+    { "name": "Electronics", "slug": "electronics" },
+    { "name": "Fashion", "slug": "fashion" },
+    { "name": "Home", "slug": "home" },
+    { "name": "Appliances", "slug": "appliances" },
+    { "name": "Beauty", "slug": "beauty" },
+    { "name": "Grocery", "slug": "grocery" },
+    { "name": "Books", "slug": "books" },
+    { "name": "Toys", "slug": "toys" },
+    { "name": "Sports", "slug": "sports" }
+  ]
+}

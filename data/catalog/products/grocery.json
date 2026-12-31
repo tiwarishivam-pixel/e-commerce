@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "grocery-001",
+      "title": "Harvest Toor Dal 1",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-001",
+          "size": null,
+          "color": null,
+          "mrpPaise": 59900,
+          "pricePaise": 37737,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-002",
+      "title": "Playnest Green Tea 2",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-002",
+          "size": null,
+          "color": null,
+          "mrpPaise": 63600,
+          "pricePaise": 40704,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-003",
+      "title": "Nivaan Basics Olive Oil 3",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-003",
+          "size": null,
+          "color": null,
+          "mrpPaise": 67300,
+          "pricePaise": 43745,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-004",
+      "title": "Aaroh Basmati Rice 4",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-004",
+          "size": null,
+          "color": null,
+          "mrpPaise": 71000,
+          "pricePaise": 46860,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-005",
+      "title": "Kite Toor Dal 5",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-005",
+          "size": null,
+          "color": null,
+          "mrpPaise": 74700,
+          "pricePaise": 50049,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-006",
+      "title": "Saffron Green Tea 6",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-006",
+          "size": null,
+          "color": null,
+          "mrpPaise": 78400,
+          "pricePaise": 53312,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-007",
+      "title": "Deccan Olive Oil 7",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-007",
+          "size": null,
+          "color": null,
+          "mrpPaise": 82100,
+          "pricePaise": 56649,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-008",
+      "title": "Northline Basmati Rice 8",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-008",
+          "size": null,
+          "color": null,
+          "mrpPaise": 85800,
+          "pricePaise": 60060,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-009",
+      "title": "Pixelbay Toor Dal 9",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-009",
+          "size": null,
+          "color": null,
+          "mrpPaise": 89500,
+          "pricePaise": 63545,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-010",
+      "title": "Urbanloom Green Tea 10",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-010",
+          "size": null,
+          "color": null,
+          "mrpPaise": 93200,
+          "pricePaise": 67104,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-011",
+      "title": "Harvest Olive Oil 11",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-011",
+          "size": null,
+          "color": null,
+          "mrpPaise": 96900,
+          "pricePaise": 70737,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-012",
+      "title": "Playnest Basmati Rice 12",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-012",
+          "size": null,
+          "color": null,
+          "mrpPaise": 100600,
+          "pricePaise": 74444,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-013",
+      "title": "Nivaan Basics Toor Dal 13",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-013",
+          "size": null,
+          "color": null,
+          "mrpPaise": 104300,
+          "pricePaise": 78225,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-014",
+      "title": "Aaroh Green Tea 14",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-014",
+          "size": null,
+          "color": null,
+          "mrpPaise": 108000,
+          "pricePaise": 82080,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-015",
+      "title": "Kite Olive Oil 15",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-015",
+          "size": null,
+          "color": null,
+          "mrpPaise": 111700,
+          "pricePaise": 86009,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-016",
+      "title": "Saffron Basmati Rice 16",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-016",
+          "size": null,
+          "color": null,
+          "mrpPaise": 115400,
+          "pricePaise": 90012,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-017",
+      "title": "Deccan Toor Dal 17",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-017",
+          "size": null,
+          "color": null,
+          "mrpPaise": 119100,
+          "pricePaise": 94089,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-018",
+      "title": "Northline Green Tea 18",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-018",
+          "size": null,
+          "color": null,
+          "mrpPaise": 122800,
+          "pricePaise": 98240,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-019",
+      "title": "Pixelbay Olive Oil 19",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-019",
+          "size": null,
+          "color": null,
+          "mrpPaise": 126500,
+          "pricePaise": 102465,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-020",
+      "title": "Urbanloom Basmati Rice 20",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-020",
+          "size": null,
+          "color": null,
+          "mrpPaise": 130200,
+          "pricePaise": 80724,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-021",
+      "title": "Harvest Toor Dal 21",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-021",
+          "size": null,
+          "color": null,
+          "mrpPaise": 133900,
+          "pricePaise": 84357,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-022",
+      "title": "Playnest Green Tea 22",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-022",
+          "size": null,
+          "color": null,
+          "mrpPaise": 137600,
+          "pricePaise": 88064,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-023",
+      "title": "Nivaan Basics Olive Oil 23",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-023",
+          "size": null,
+          "color": null,
+          "mrpPaise": 141300,
+          "pricePaise": 91845,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-024",
+      "title": "Aaroh Basmati Rice 24",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-024",
+          "size": null,
+          "color": null,
+          "mrpPaise": 145000,
+          "pricePaise": 95700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-025",
+      "title": "Kite Toor Dal 25",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-025",
+          "size": null,
+          "color": null,
+          "mrpPaise": 148700,
+          "pricePaise": 99629,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-026",
+      "title": "Saffron Green Tea 26",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-026",
+          "size": null,
+          "color": null,
+          "mrpPaise": 152400,
+          "pricePaise": 103632,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-027",
+      "title": "Deccan Olive Oil 27",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-027",
+          "size": null,
+          "color": null,
+          "mrpPaise": 156100,
+          "pricePaise": 107709,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-028",
+      "title": "Northline Basmati Rice 28",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-028",
+          "size": null,
+          "color": null,
+          "mrpPaise": 159800,
+          "pricePaise": 111860,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-029",
+      "title": "Pixelbay Toor Dal 29",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-029",
+          "size": null,
+          "color": null,
+          "mrpPaise": 163500,
+          "pricePaise": 116085,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-030",
+      "title": "Urbanloom Green Tea 30",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-030",
+          "size": null,
+          "color": null,
+          "mrpPaise": 167200,
+          "pricePaise": 120384,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-031",
+      "title": "Harvest Olive Oil 31",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-031",
+          "size": null,
+          "color": null,
+          "mrpPaise": 170900,
+          "pricePaise": 124757,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-032",
+      "title": "Playnest Basmati Rice 32",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-032",
+          "size": null,
+          "color": null,
+          "mrpPaise": 174600,
+          "pricePaise": 129204,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-033",
+      "title": "Nivaan Basics Toor Dal 33",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-033",
+          "size": null,
+          "color": null,
+          "mrpPaise": 178300,
+          "pricePaise": 133725,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-034",
+      "title": "Aaroh Green Tea 34",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-034",
+          "size": null,
+          "color": null,
+          "mrpPaise": 182000,
+          "pricePaise": 138320,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-035",
+      "title": "Kite Olive Oil 35",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-035",
+          "size": null,
+          "color": null,
+          "mrpPaise": 185700,
+          "pricePaise": 142989,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-036",
+      "title": "Saffron Basmati Rice 36",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-036",
+          "size": null,
+          "color": null,
+          "mrpPaise": 189400,
+          "pricePaise": 147732,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-037",
+      "title": "Deccan Toor Dal 37",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-037",
+          "size": null,
+          "color": null,
+          "mrpPaise": 193100,
+          "pricePaise": 152549,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-038",
+      "title": "Northline Green Tea 38",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-038",
+          "size": null,
+          "color": null,
+          "mrpPaise": 196800,
+          "pricePaise": 157440,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-039",
+      "title": "Pixelbay Olive Oil 39",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-039",
+          "size": null,
+          "color": null,
+          "mrpPaise": 200500,
+          "pricePaise": 162405,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-040",
+      "title": "Urbanloom Basmati Rice 40",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-040",
+          "size": null,
+          "color": null,
+          "mrpPaise": 204200,
+          "pricePaise": 126604,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-041",
+      "title": "Harvest Toor Dal 41",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-041",
+          "size": null,
+          "color": null,
+          "mrpPaise": 207900,
+          "pricePaise": 130977,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-042",
+      "title": "Playnest Green Tea 42",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-042",
+          "size": null,
+          "color": null,
+          "mrpPaise": 211600,
+          "pricePaise": 135424,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-043",
+      "title": "Nivaan Basics Olive Oil 43",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-043",
+          "size": null,
+          "color": null,
+          "mrpPaise": 215300,
+          "pricePaise": 139945,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-044",
+      "title": "Aaroh Basmati Rice 44",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-044",
+          "size": null,
+          "color": null,
+          "mrpPaise": 219000,
+          "pricePaise": 144540,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-045",
+      "title": "Kite Toor Dal 45",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-045",
+          "size": null,
+          "color": null,
+          "mrpPaise": 222700,
+          "pricePaise": 149209,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-046",
+      "title": "Saffron Green Tea 46",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-046",
+          "size": null,
+          "color": null,
+          "mrpPaise": 226400,
+          "pricePaise": 153952,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-047",
+      "title": "Deccan Olive Oil 47",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-047",
+          "size": null,
+          "color": null,
+          "mrpPaise": 230100,
+          "pricePaise": 158769,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-048",
+      "title": "Northline Basmati Rice 48",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-048",
+          "size": null,
+          "color": null,
+          "mrpPaise": 233800,
+          "pricePaise": 163660,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-049",
+      "title": "Pixelbay Toor Dal 49",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-049",
+          "size": null,
+          "color": null,
+          "mrpPaise": 237500,
+          "pricePaise": 168625,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-050",
+      "title": "Urbanloom Green Tea 50",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-050",
+          "size": null,
+          "color": null,
+          "mrpPaise": 241200,
+          "pricePaise": 173664,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-051",
+      "title": "Harvest Olive Oil 51",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-051",
+          "size": null,
+          "color": null,
+          "mrpPaise": 244900,
+          "pricePaise": 178777,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-052",
+      "title": "Playnest Basmati Rice 52",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-052",
+          "size": null,
+          "color": null,
+          "mrpPaise": 248600,
+          "pricePaise": 183964,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-053",
+      "title": "Nivaan Basics Toor Dal 53",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-053",
+          "size": null,
+          "color": null,
+          "mrpPaise": 252300,
+          "pricePaise": 189225,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-054",
+      "title": "Aaroh Green Tea 54",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-054",
+          "size": null,
+          "color": null,
+          "mrpPaise": 256000,
+          "pricePaise": 194560,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-055",
+      "title": "Kite Olive Oil 55",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-055",
+          "size": null,
+          "color": null,
+          "mrpPaise": 259700,
+          "pricePaise": 199969,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-056",
+      "title": "Saffron Basmati Rice 56",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-056",
+          "size": null,
+          "color": null,
+          "mrpPaise": 263400,
+          "pricePaise": 205452,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-057",
+      "title": "Deccan Toor Dal 57",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-057",
+          "size": null,
+          "color": null,
+          "mrpPaise": 267100,
+          "pricePaise": 211009,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-058",
+      "title": "Northline Green Tea 58",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-058",
+          "size": null,
+          "color": null,
+          "mrpPaise": 270800,
+          "pricePaise": 216640,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-059",
+      "title": "Pixelbay Olive Oil 59",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-059",
+          "size": null,
+          "color": null,
+          "mrpPaise": 274500,
+          "pricePaise": 222345,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-060",
+      "title": "Urbanloom Basmati Rice 60",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-060",
+          "size": null,
+          "color": null,
+          "mrpPaise": 278200,
+          "pricePaise": 172484,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-061",
+      "title": "Harvest Toor Dal 61",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-061",
+          "size": null,
+          "color": null,
+          "mrpPaise": 281900,
+          "pricePaise": 177597,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-062",
+      "title": "Playnest Green Tea 62",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-062",
+          "size": null,
+          "color": null,
+          "mrpPaise": 285600,
+          "pricePaise": 182784,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-063",
+      "title": "Nivaan Basics Olive Oil 63",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-063",
+          "size": null,
+          "color": null,
+          "mrpPaise": 289300,
+          "pricePaise": 188045,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-064",
+      "title": "Aaroh Basmati Rice 64",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-064",
+          "size": null,
+          "color": null,
+          "mrpPaise": 293000,
+          "pricePaise": 193380,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-065",
+      "title": "Kite Toor Dal 65",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-065",
+          "size": null,
+          "color": null,
+          "mrpPaise": 296700,
+          "pricePaise": 198789,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-066",
+      "title": "Saffron Green Tea 66",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-066",
+          "size": null,
+          "color": null,
+          "mrpPaise": 300400,
+          "pricePaise": 204272,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-067",
+      "title": "Deccan Olive Oil 67",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-067",
+          "size": null,
+          "color": null,
+          "mrpPaise": 304100,
+          "pricePaise": 209829,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-068",
+      "title": "Northline Basmati Rice 68",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-068",
+          "size": null,
+          "color": null,
+          "mrpPaise": 307800,
+          "pricePaise": 215460,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-069",
+      "title": "Pixelbay Toor Dal 69",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-069",
+          "size": null,
+          "color": null,
+          "mrpPaise": 311500,
+          "pricePaise": 221165,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-070",
+      "title": "Urbanloom Green Tea 70",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-070",
+          "size": null,
+          "color": null,
+          "mrpPaise": 315200,
+          "pricePaise": 226944,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-071",
+      "title": "Harvest Olive Oil 71",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-071",
+          "size": null,
+          "color": null,
+          "mrpPaise": 318900,
+          "pricePaise": 232797,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-072",
+      "title": "Playnest Basmati Rice 72",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-072",
+          "size": null,
+          "color": null,
+          "mrpPaise": 322600,
+          "pricePaise": 238724,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-073",
+      "title": "Nivaan Basics Toor Dal 73",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-073",
+          "size": null,
+          "color": null,
+          "mrpPaise": 326300,
+          "pricePaise": 244725,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-074",
+      "title": "Aaroh Green Tea 74",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-074",
+          "size": null,
+          "color": null,
+          "mrpPaise": 330000,
+          "pricePaise": 250800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-075",
+      "title": "Kite Olive Oil 75",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-075",
+          "size": null,
+          "color": null,
+          "mrpPaise": 333700,
+          "pricePaise": 256949,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-076",
+      "title": "Saffron Basmati Rice 76",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-076",
+          "size": null,
+          "color": null,
+          "mrpPaise": 337400,
+          "pricePaise": 263172,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-077",
+      "title": "Deccan Toor Dal 77",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-077",
+          "size": null,
+          "color": null,
+          "mrpPaise": 341100,
+          "pricePaise": 269469,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-078",
+      "title": "Northline Green Tea 78",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-078",
+          "size": null,
+          "color": null,
+          "mrpPaise": 344800,
+          "pricePaise": 275840,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-079",
+      "title": "Pixelbay Olive Oil 79",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-079",
+          "size": null,
+          "color": null,
+          "mrpPaise": 348500,
+          "pricePaise": 282285,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-080",
+      "title": "Urbanloom Basmati Rice 80",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-080",
+          "size": null,
+          "color": null,
+          "mrpPaise": 352200,
+          "pricePaise": 218364,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-081",
+      "title": "Harvest Toor Dal 81",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-081",
+          "size": null,
+          "color": null,
+          "mrpPaise": 355900,
+          "pricePaise": 224217,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-082",
+      "title": "Playnest Green Tea 82",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-082",
+          "size": null,
+          "color": null,
+          "mrpPaise": 359600,
+          "pricePaise": 230144,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-083",
+      "title": "Nivaan Basics Olive Oil 83",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-083",
+          "size": null,
+          "color": null,
+          "mrpPaise": 363300,
+          "pricePaise": 236145,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-084",
+      "title": "Aaroh Basmati Rice 84",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-084",
+          "size": null,
+          "color": null,
+          "mrpPaise": 367000,
+          "pricePaise": 242220,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-085",
+      "title": "Kite Toor Dal 85",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-085",
+          "size": null,
+          "color": null,
+          "mrpPaise": 370700,
+          "pricePaise": 248369,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-086",
+      "title": "Saffron Green Tea 86",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-086",
+          "size": null,
+          "color": null,
+          "mrpPaise": 374400,
+          "pricePaise": 254592,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-087",
+      "title": "Deccan Olive Oil 87",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-087",
+          "size": null,
+          "color": null,
+          "mrpPaise": 378100,
+          "pricePaise": 260889,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-088",
+      "title": "Northline Basmati Rice 88",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-088",
+          "size": null,
+          "color": null,
+          "mrpPaise": 381800,
+          "pricePaise": 267260,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-089",
+      "title": "Pixelbay Toor Dal 89",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-089",
+          "size": null,
+          "color": null,
+          "mrpPaise": 385500,
+          "pricePaise": 273705,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-090",
+      "title": "Urbanloom Green Tea 90",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-090",
+          "size": null,
+          "color": null,
+          "mrpPaise": 389200,
+          "pricePaise": 280224,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-091",
+      "title": "Harvest Olive Oil 91",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-091",
+          "size": null,
+          "color": null,
+          "mrpPaise": 392900,
+          "pricePaise": 286817,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-092",
+      "title": "Playnest Basmati Rice 92",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-092",
+          "size": null,
+          "color": null,
+          "mrpPaise": 396600,
+          "pricePaise": 293484,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-093",
+      "title": "Nivaan Basics Toor Dal 93",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-093",
+          "size": null,
+          "color": null,
+          "mrpPaise": 400300,
+          "pricePaise": 300225,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-094",
+      "title": "Aaroh Green Tea 94",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-094",
+          "size": null,
+          "color": null,
+          "mrpPaise": 404000,
+          "pricePaise": 307040,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-095",
+      "title": "Kite Olive Oil 95",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-095",
+          "size": null,
+          "color": null,
+          "mrpPaise": 407700,
+          "pricePaise": 313929,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-096",
+      "title": "Saffron Basmati Rice 96",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-096",
+          "size": null,
+          "color": null,
+          "mrpPaise": 411400,
+          "pricePaise": 320892,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-097",
+      "title": "Deccan Toor Dal 97",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-097",
+          "size": null,
+          "color": null,
+          "mrpPaise": 415100,
+          "pricePaise": 327929,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-098",
+      "title": "Northline Green Tea 98",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-098",
+          "size": null,
+          "color": null,
+          "mrpPaise": 418800,
+          "pricePaise": 335040,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-099",
+      "title": "Pixelbay Olive Oil 99",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-099",
+          "size": null,
+          "color": null,
+          "mrpPaise": 422500,
+          "pricePaise": 342225,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-100",
+      "title": "Urbanloom Basmati Rice 100",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-100",
+          "size": null,
+          "color": null,
+          "mrpPaise": 426200,
+          "pricePaise": 264244,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-101",
+      "title": "Harvest Toor Dal 101",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-101",
+          "size": null,
+          "color": null,
+          "mrpPaise": 429900,
+          "pricePaise": 270837,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-102",
+      "title": "Playnest Green Tea 102",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-102",
+          "size": null,
+          "color": null,
+          "mrpPaise": 433600,
+          "pricePaise": 277504,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-103",
+      "title": "Nivaan Basics Olive Oil 103",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-103",
+          "size": null,
+          "color": null,
+          "mrpPaise": 437300,
+          "pricePaise": 284245,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-104",
+      "title": "Aaroh Basmati Rice 104",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-104",
+          "size": null,
+          "color": null,
+          "mrpPaise": 441000,
+          "pricePaise": 291060,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-105",
+      "title": "Kite Toor Dal 105",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-105",
+          "size": null,
+          "color": null,
+          "mrpPaise": 444700,
+          "pricePaise": 297949,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-106",
+      "title": "Saffron Green Tea 106",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-106",
+          "size": null,
+          "color": null,
+          "mrpPaise": 448400,
+          "pricePaise": 304912,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-107",
+      "title": "Deccan Olive Oil 107",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-107",
+          "size": null,
+          "color": null,
+          "mrpPaise": 452100,
+          "pricePaise": 311949,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-108",
+      "title": "Northline Basmati Rice 108",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-108",
+          "size": null,
+          "color": null,
+          "mrpPaise": 455800,
+          "pricePaise": 319060,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-109",
+      "title": "Pixelbay Toor Dal 109",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-109",
+          "size": null,
+          "color": null,
+          "mrpPaise": 459500,
+          "pricePaise": 326245,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-110",
+      "title": "Urbanloom Green Tea 110",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-110",
+          "size": null,
+          "color": null,
+          "mrpPaise": 463200,
+          "pricePaise": 333504,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-111",
+      "title": "Harvest Olive Oil 111",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-111",
+          "size": null,
+          "color": null,
+          "mrpPaise": 466900,
+          "pricePaise": 340837,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-112",
+      "title": "Playnest Basmati Rice 112",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-112",
+          "size": null,
+          "color": null,
+          "mrpPaise": 470600,
+          "pricePaise": 348244,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-113",
+      "title": "Nivaan Basics Toor Dal 113",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-113",
+          "size": null,
+          "color": null,
+          "mrpPaise": 474300,
+          "pricePaise": 355725,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-114",
+      "title": "Aaroh Green Tea 114",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-114",
+          "size": null,
+          "color": null,
+          "mrpPaise": 478000,
+          "pricePaise": 363280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-115",
+      "title": "Kite Olive Oil 115",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-115",
+          "size": null,
+          "color": null,
+          "mrpPaise": 481700,
+          "pricePaise": 370909,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-116",
+      "title": "Saffron Basmati Rice 116",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-116",
+          "size": null,
+          "color": null,
+          "mrpPaise": 485400,
+          "pricePaise": 378612,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-117",
+      "title": "Deccan Toor Dal 117",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-117",
+          "size": null,
+          "color": null,
+          "mrpPaise": 489100,
+          "pricePaise": 386389,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-118",
+      "title": "Northline Green Tea 118",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-118",
+          "size": null,
+          "color": null,
+          "mrpPaise": 492800,
+          "pricePaise": 394240,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-119",
+      "title": "Pixelbay Olive Oil 119",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-119",
+          "size": null,
+          "color": null,
+          "mrpPaise": 496500,
+          "pricePaise": 402165,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-120",
+      "title": "Urbanloom Basmati Rice 120",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-120",
+          "size": null,
+          "color": null,
+          "mrpPaise": 500200,
+          "pricePaise": 310124,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-121",
+      "title": "Harvest Toor Dal 121",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-121",
+          "size": null,
+          "color": null,
+          "mrpPaise": 503900,
+          "pricePaise": 317457,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-122",
+      "title": "Playnest Green Tea 122",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-122",
+          "size": null,
+          "color": null,
+          "mrpPaise": 507600,
+          "pricePaise": 324864,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-123",
+      "title": "Nivaan Basics Olive Oil 123",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-123",
+          "size": null,
+          "color": null,
+          "mrpPaise": 511300,
+          "pricePaise": 332345,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-124",
+      "title": "Aaroh Basmati Rice 124",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-124",
+          "size": null,
+          "color": null,
+          "mrpPaise": 515000,
+          "pricePaise": 339900,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-125",
+      "title": "Kite Toor Dal 125",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-125",
+          "size": null,
+          "color": null,
+          "mrpPaise": 518700,
+          "pricePaise": 347529,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-126",
+      "title": "Saffron Green Tea 126",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-126",
+          "size": null,
+          "color": null,
+          "mrpPaise": 522400,
+          "pricePaise": 355232,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-127",
+      "title": "Deccan Olive Oil 127",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-127",
+          "size": null,
+          "color": null,
+          "mrpPaise": 526100,
+          "pricePaise": 363009,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-128",
+      "title": "Northline Basmati Rice 128",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-128",
+          "size": null,
+          "color": null,
+          "mrpPaise": 529800,
+          "pricePaise": 370860,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-129",
+      "title": "Pixelbay Toor Dal 129",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-129",
+          "size": null,
+          "color": null,
+          "mrpPaise": 533500,
+          "pricePaise": 378785,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-130",
+      "title": "Urbanloom Green Tea 130",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-130",
+          "size": null,
+          "color": null,
+          "mrpPaise": 537200,
+          "pricePaise": 386784,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-131",
+      "title": "Harvest Olive Oil 131",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-131",
+          "size": null,
+          "color": null,
+          "mrpPaise": 540900,
+          "pricePaise": 394857,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-132",
+      "title": "Playnest Basmati Rice 132",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-132",
+          "size": null,
+          "color": null,
+          "mrpPaise": 544600,
+          "pricePaise": 403004,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-133",
+      "title": "Nivaan Basics Toor Dal 133",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-133",
+          "size": null,
+          "color": null,
+          "mrpPaise": 548300,
+          "pricePaise": 411225,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-134",
+      "title": "Aaroh Green Tea 134",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-134",
+          "size": null,
+          "color": null,
+          "mrpPaise": 552000,
+          "pricePaise": 419520,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-135",
+      "title": "Kite Olive Oil 135",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-135",
+          "size": null,
+          "color": null,
+          "mrpPaise": 555700,
+          "pricePaise": 427889,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-136",
+      "title": "Saffron Basmati Rice 136",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-136",
+          "size": null,
+          "color": null,
+          "mrpPaise": 559400,
+          "pricePaise": 436332,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-137",
+      "title": "Deccan Toor Dal 137",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-137",
+          "size": null,
+          "color": null,
+          "mrpPaise": 563100,
+          "pricePaise": 444849,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-138",
+      "title": "Northline Green Tea 138",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-138",
+          "size": null,
+          "color": null,
+          "mrpPaise": 566800,
+          "pricePaise": 453440,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-139",
+      "title": "Pixelbay Olive Oil 139",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-139",
+          "size": null,
+          "color": null,
+          "mrpPaise": 570500,
+          "pricePaise": 462105,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-140",
+      "title": "Urbanloom Basmati Rice 140",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-140",
+          "size": null,
+          "color": null,
+          "mrpPaise": 574200,
+          "pricePaise": 356004,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-141",
+      "title": "Harvest Toor Dal 141",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-141",
+          "size": null,
+          "color": null,
+          "mrpPaise": 577900,
+          "pricePaise": 364077,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-142",
+      "title": "Playnest Green Tea 142",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-142",
+          "size": null,
+          "color": null,
+          "mrpPaise": 581600,
+          "pricePaise": 372224,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-143",
+      "title": "Nivaan Basics Olive Oil 143",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-143",
+          "size": null,
+          "color": null,
+          "mrpPaise": 585300,
+          "pricePaise": 380445,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-144",
+      "title": "Aaroh Basmati Rice 144",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-144",
+          "size": null,
+          "color": null,
+          "mrpPaise": 589000,
+          "pricePaise": 388740,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-145",
+      "title": "Kite Toor Dal 145",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-145",
+          "size": null,
+          "color": null,
+          "mrpPaise": 592700,
+          "pricePaise": 397109,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-146",
+      "title": "Saffron Green Tea 146",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-146",
+          "size": null,
+          "color": null,
+          "mrpPaise": 596400,
+          "pricePaise": 405552,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-147",
+      "title": "Deccan Olive Oil 147",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-147",
+          "size": null,
+          "color": null,
+          "mrpPaise": 600100,
+          "pricePaise": 414069,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-148",
+      "title": "Northline Basmati Rice 148",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-148",
+          "size": null,
+          "color": null,
+          "mrpPaise": 603800,
+          "pricePaise": 422660,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-149",
+      "title": "Pixelbay Toor Dal 149",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-149",
+          "size": null,
+          "color": null,
+          "mrpPaise": 607500,
+          "pricePaise": 431325,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-150",
+      "title": "Urbanloom Green Tea 150",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-150",
+          "size": null,
+          "color": null,
+          "mrpPaise": 611200,
+          "pricePaise": 440064,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-151",
+      "title": "Harvest Olive Oil 151",
+      "brand": "Harvest",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-151",
+          "size": null,
+          "color": null,
+          "mrpPaise": 614900,
+          "pricePaise": 448877,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-152",
+      "title": "Playnest Basmati Rice 152",
+      "brand": "Playnest",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-152",
+          "size": null,
+          "color": null,
+          "mrpPaise": 618600,
+          "pricePaise": 457764,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-153",
+      "title": "Nivaan Basics Toor Dal 153",
+      "brand": "Nivaan Basics",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-153",
+          "size": null,
+          "color": null,
+          "mrpPaise": 622300,
+          "pricePaise": 466725,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-154",
+      "title": "Aaroh Green Tea 154",
+      "brand": "Aaroh",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-154",
+          "size": null,
+          "color": null,
+          "mrpPaise": 626000,
+          "pricePaise": 475760,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-155",
+      "title": "Kite Olive Oil 155",
+      "brand": "Kite",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-155",
+          "size": null,
+          "color": null,
+          "mrpPaise": 629700,
+          "pricePaise": 484869,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-156",
+      "title": "Saffron Basmati Rice 156",
+      "brand": "Saffron",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-156",
+          "size": null,
+          "color": null,
+          "mrpPaise": 633400,
+          "pricePaise": 494052,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-157",
+      "title": "Deccan Toor Dal 157",
+      "brand": "Deccan",
+      "categorySlug": "grocery",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Toor Dal for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-157",
+          "size": null,
+          "color": null,
+          "mrpPaise": 637100,
+          "pricePaise": 503309,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-158",
+      "title": "Northline Green Tea 158",
+      "brand": "Northline",
+      "categorySlug": "grocery",
+      "sellerSlug": "northline-store",
+      "description": "Northline Green Tea for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-158",
+          "size": null,
+          "color": null,
+          "mrpPaise": 640800,
+          "pricePaise": 512640,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-159",
+      "title": "Pixelbay Olive Oil 159",
+      "brand": "Pixelbay",
+      "categorySlug": "grocery",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Olive Oil for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-159",
+          "size": null,
+          "color": null,
+          "mrpPaise": 644500,
+          "pricePaise": 522045,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "grocery-160",
+      "title": "Urbanloom Basmati Rice 160",
+      "brand": "Urbanloom",
+      "categorySlug": "grocery",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Basmati Rice for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 2,
+      "codEligible": false,
+      "specs": {
+        "Category": "grocery",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/grocery-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "GROCERY-160",
+          "size": null,
+          "color": null,
+          "mrpPaise": 648200,
+          "pricePaise": 401884,
+          "stock": 12
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "sellers": [
+    { "slug": "nivaan-retail", "storeName": "Nivaan Retail", "pickupPincode": "560001" },
+    { "slug": "deccan-mart", "storeName": "Deccan Mart", "pickupPincode": "500001" },
+    { "slug": "northline-store", "storeName": "Northline Store", "pickupPincode": "110001" },
+    { "slug": "urbanloom-hub", "storeName": "Urbanloom Hub", "pickupPincode": "400001" }
+  ]
+}

@@ -1,0 +1,5766 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "electronics-001",
+      "title": "Kite Bluetooth Speaker 1",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-001-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 63500,
+          "pricePaise": 40005,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-001-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 263500,
+          "pricePaise": 190005,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-002",
+      "title": "Saffron Laptop 2",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-002-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 67200,
+          "pricePaise": 43008,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-002-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 267200,
+          "pricePaise": 193008,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-003",
+      "title": "Deccan Smartwatch 3",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-003-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 70900,
+          "pricePaise": 46085,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-003-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 270900,
+          "pricePaise": 196085,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-004",
+      "title": "Northline Wireless Earbuds 4",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-004-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 74600,
+          "pricePaise": 49236,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-004-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 274600,
+          "pricePaise": 199236,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-005",
+      "title": "Pixelbay Bluetooth Speaker 5",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-005-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 78300,
+          "pricePaise": 52461,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-005-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 278300,
+          "pricePaise": 202461,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-006",
+      "title": "Urbanloom Laptop 6",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-006-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 82000,
+          "pricePaise": 55760,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-006-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 282000,
+          "pricePaise": 205760,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-007",
+      "title": "Harvest Smartwatch 7",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-007-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 85700,
+          "pricePaise": 59133,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-007-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 285700,
+          "pricePaise": 209133,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-008",
+      "title": "Playnest Wireless Earbuds 8",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-008-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 89400,
+          "pricePaise": 62580,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-008-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 289400,
+          "pricePaise": 212580,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-009",
+      "title": "Nivaan Basics Bluetooth Speaker 9",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-009-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 93100,
+          "pricePaise": 66101,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-009-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 293100,
+          "pricePaise": 216101,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-010",
+      "title": "Aaroh Laptop 10",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-010-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 96800,
+          "pricePaise": 69696,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-010-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 296800,
+          "pricePaise": 219696,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-011",
+      "title": "Kite Smartwatch 11",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-011-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 100500,
+          "pricePaise": 73365,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-011-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 300500,
+          "pricePaise": 223365,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-012",
+      "title": "Saffron Wireless Earbuds 12",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-012-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 104200,
+          "pricePaise": 77108,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-012-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 304200,
+          "pricePaise": 227108,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-013",
+      "title": "Deccan Bluetooth Speaker 13",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-013-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 107900,
+          "pricePaise": 80925,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-013-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 307900,
+          "pricePaise": 230925,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-014",
+      "title": "Northline Laptop 14",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-014-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 111600,
+          "pricePaise": 84816,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-014-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 311600,
+          "pricePaise": 234816,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-015",
+      "title": "Pixelbay Smartwatch 15",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-015-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 115300,
+          "pricePaise": 88781,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-015-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 315300,
+          "pricePaise": 238781,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-016",
+      "title": "Urbanloom Wireless Earbuds 16",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-016-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 119000,
+          "pricePaise": 92820,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-016-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 319000,
+          "pricePaise": 242820,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-017",
+      "title": "Harvest Bluetooth Speaker 17",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-017-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 122700,
+          "pricePaise": 96933,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-017-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 322700,
+          "pricePaise": 246933,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-018",
+      "title": "Playnest Laptop 18",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-018-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 126400,
+          "pricePaise": 101120,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-018-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 326400,
+          "pricePaise": 251120,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-019",
+      "title": "Nivaan Basics Smartwatch 19",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-019-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 130100,
+          "pricePaise": 105381,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-019-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 330100,
+          "pricePaise": 255381,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-020",
+      "title": "Aaroh Wireless Earbuds 20",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-020-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 133800,
+          "pricePaise": 82956,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-020-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 333800,
+          "pricePaise": 232956,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-021",
+      "title": "Kite Bluetooth Speaker 21",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-021-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 137500,
+          "pricePaise": 86625,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-021-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 337500,
+          "pricePaise": 236625,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-022",
+      "title": "Saffron Laptop 22",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-022-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 141200,
+          "pricePaise": 90368,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-022-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 341200,
+          "pricePaise": 240368,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-023",
+      "title": "Deccan Smartwatch 23",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-023-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 144900,
+          "pricePaise": 94185,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-023-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 344900,
+          "pricePaise": 244185,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-024",
+      "title": "Northline Wireless Earbuds 24",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-024-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 148600,
+          "pricePaise": 98076,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-024-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 348600,
+          "pricePaise": 248076,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-025",
+      "title": "Pixelbay Bluetooth Speaker 25",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-025-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 152300,
+          "pricePaise": 102041,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-025-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 352300,
+          "pricePaise": 252041,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-026",
+      "title": "Urbanloom Laptop 26",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-026-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 156000,
+          "pricePaise": 106080,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-026-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 356000,
+          "pricePaise": 256080,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-027",
+      "title": "Harvest Smartwatch 27",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-027-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 159700,
+          "pricePaise": 110193,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-027-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 359700,
+          "pricePaise": 260193,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-028",
+      "title": "Playnest Wireless Earbuds 28",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-028-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 163400,
+          "pricePaise": 114380,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-028-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 363400,
+          "pricePaise": 264380,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-029",
+      "title": "Nivaan Basics Bluetooth Speaker 29",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-029-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 167100,
+          "pricePaise": 118641,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-029-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 367100,
+          "pricePaise": 268641,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-030",
+      "title": "Aaroh Laptop 30",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-030-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 170800,
+          "pricePaise": 122976,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-030-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 370800,
+          "pricePaise": 272976,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-031",
+      "title": "Kite Smartwatch 31",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-031-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 174500,
+          "pricePaise": 127385,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-031-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 374500,
+          "pricePaise": 277385,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-032",
+      "title": "Saffron Wireless Earbuds 32",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-032-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 178200,
+          "pricePaise": 131868,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-032-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 378200,
+          "pricePaise": 281868,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-033",
+      "title": "Deccan Bluetooth Speaker 33",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-033-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 181900,
+          "pricePaise": 136425,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-033-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 381900,
+          "pricePaise": 286425,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-034",
+      "title": "Northline Laptop 34",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-034-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 185600,
+          "pricePaise": 141056,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-034-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 385600,
+          "pricePaise": 291056,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-035",
+      "title": "Pixelbay Smartwatch 35",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-035-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 189300,
+          "pricePaise": 145761,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-035-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 389300,
+          "pricePaise": 295761,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-036",
+      "title": "Urbanloom Wireless Earbuds 36",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-036-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 193000,
+          "pricePaise": 150540,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-036-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 393000,
+          "pricePaise": 300540,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-037",
+      "title": "Harvest Bluetooth Speaker 37",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-037-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 196700,
+          "pricePaise": 155393,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-037-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 396700,
+          "pricePaise": 305393,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-038",
+      "title": "Playnest Laptop 38",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-038-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 200400,
+          "pricePaise": 160320,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-038-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 400400,
+          "pricePaise": 310320,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-039",
+      "title": "Nivaan Basics Smartwatch 39",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-039-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 204100,
+          "pricePaise": 165321,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-039-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 404100,
+          "pricePaise": 315321,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-040",
+      "title": "Aaroh Wireless Earbuds 40",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-040-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 207800,
+          "pricePaise": 128836,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-040-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 407800,
+          "pricePaise": 278836,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-041",
+      "title": "Kite Bluetooth Speaker 41",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-041-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 211500,
+          "pricePaise": 133245,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-041-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 411500,
+          "pricePaise": 283245,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-042",
+      "title": "Saffron Laptop 42",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-042-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 215200,
+          "pricePaise": 137728,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-042-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 415200,
+          "pricePaise": 287728,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-043",
+      "title": "Deccan Smartwatch 43",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-043-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 218900,
+          "pricePaise": 142285,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-043-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 418900,
+          "pricePaise": 292285,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-044",
+      "title": "Northline Wireless Earbuds 44",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-044-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 222600,
+          "pricePaise": 146916,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-044-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 422600,
+          "pricePaise": 296916,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-045",
+      "title": "Pixelbay Bluetooth Speaker 45",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-045-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 226300,
+          "pricePaise": 151621,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-045-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 426300,
+          "pricePaise": 301621,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-046",
+      "title": "Urbanloom Laptop 46",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-046-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 230000,
+          "pricePaise": 156400,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-046-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 430000,
+          "pricePaise": 306400,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-047",
+      "title": "Harvest Smartwatch 47",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-047-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 233700,
+          "pricePaise": 161253,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-047-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 433700,
+          "pricePaise": 311253,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-048",
+      "title": "Playnest Wireless Earbuds 48",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-048-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 237400,
+          "pricePaise": 166180,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-048-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 437400,
+          "pricePaise": 316180,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-049",
+      "title": "Nivaan Basics Bluetooth Speaker 49",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-049-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 241100,
+          "pricePaise": 171181,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-049-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 441100,
+          "pricePaise": 321181,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-050",
+      "title": "Aaroh Laptop 50",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-050-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 244800,
+          "pricePaise": 176256,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-050-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 444800,
+          "pricePaise": 326256,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-051",
+      "title": "Kite Smartwatch 51",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-051-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 248500,
+          "pricePaise": 181405,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-051-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 448500,
+          "pricePaise": 331405,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-052",
+      "title": "Saffron Wireless Earbuds 52",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-052-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 252200,
+          "pricePaise": 186628,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-052-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 452200,
+          "pricePaise": 336628,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-053",
+      "title": "Deccan Bluetooth Speaker 53",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-053-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 255900,
+          "pricePaise": 191925,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-053-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 455900,
+          "pricePaise": 341925,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-054",
+      "title": "Northline Laptop 54",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-054-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 259600,
+          "pricePaise": 197296,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-054-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 459600,
+          "pricePaise": 347296,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-055",
+      "title": "Pixelbay Smartwatch 55",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-055-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 263300,
+          "pricePaise": 202741,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-055-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 463300,
+          "pricePaise": 352741,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-056",
+      "title": "Urbanloom Wireless Earbuds 56",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-056-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 267000,
+          "pricePaise": 208260,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-056-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 467000,
+          "pricePaise": 358260,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-057",
+      "title": "Harvest Bluetooth Speaker 57",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-057-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 270700,
+          "pricePaise": 213853,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-057-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 470700,
+          "pricePaise": 363853,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-058",
+      "title": "Playnest Laptop 58",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-058-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 274400,
+          "pricePaise": 219520,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-058-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 474400,
+          "pricePaise": 369520,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-059",
+      "title": "Nivaan Basics Smartwatch 59",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-059-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 278100,
+          "pricePaise": 225261,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-059-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 478100,
+          "pricePaise": 375261,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-060",
+      "title": "Aaroh Wireless Earbuds 60",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-060-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 281800,
+          "pricePaise": 174716,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-060-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 481800,
+          "pricePaise": 324716,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-061",
+      "title": "Kite Bluetooth Speaker 61",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-061-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 285500,
+          "pricePaise": 179865,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-061-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 485500,
+          "pricePaise": 329865,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-062",
+      "title": "Saffron Laptop 62",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-062-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 289200,
+          "pricePaise": 185088,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-062-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 489200,
+          "pricePaise": 335088,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-063",
+      "title": "Deccan Smartwatch 63",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-063-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 292900,
+          "pricePaise": 190385,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-063-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 492900,
+          "pricePaise": 340385,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-064",
+      "title": "Northline Wireless Earbuds 64",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-064-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 296600,
+          "pricePaise": 195756,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-064-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 496600,
+          "pricePaise": 345756,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-065",
+      "title": "Pixelbay Bluetooth Speaker 65",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-065-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 300300,
+          "pricePaise": 201201,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-065-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 500300,
+          "pricePaise": 351201,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-066",
+      "title": "Urbanloom Laptop 66",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-066-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 304000,
+          "pricePaise": 206720,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-066-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 504000,
+          "pricePaise": 356720,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-067",
+      "title": "Harvest Smartwatch 67",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-067-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 307700,
+          "pricePaise": 212313,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-067-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 507700,
+          "pricePaise": 362313,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-068",
+      "title": "Playnest Wireless Earbuds 68",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-068-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 311400,
+          "pricePaise": 217980,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-068-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 511400,
+          "pricePaise": 367980,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-069",
+      "title": "Nivaan Basics Bluetooth Speaker 69",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-069-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 315100,
+          "pricePaise": 223721,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-069-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 515100,
+          "pricePaise": 373721,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-070",
+      "title": "Aaroh Laptop 70",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-070-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 318800,
+          "pricePaise": 229536,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-070-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 518800,
+          "pricePaise": 379536,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-071",
+      "title": "Kite Smartwatch 71",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-071-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 322500,
+          "pricePaise": 235425,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-071-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 522500,
+          "pricePaise": 385425,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-072",
+      "title": "Saffron Wireless Earbuds 72",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-072-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 326200,
+          "pricePaise": 241388,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-072-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 526200,
+          "pricePaise": 391388,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-073",
+      "title": "Deccan Bluetooth Speaker 73",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-073-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 329900,
+          "pricePaise": 247425,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-073-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 529900,
+          "pricePaise": 397425,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-074",
+      "title": "Northline Laptop 74",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-074-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 333600,
+          "pricePaise": 253536,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-074-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 533600,
+          "pricePaise": 403536,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-075",
+      "title": "Pixelbay Smartwatch 75",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-075-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 337300,
+          "pricePaise": 259721,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-075-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 537300,
+          "pricePaise": 409721,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-076",
+      "title": "Urbanloom Wireless Earbuds 76",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-076-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 341000,
+          "pricePaise": 265980,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-076-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 541000,
+          "pricePaise": 415980,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-077",
+      "title": "Harvest Bluetooth Speaker 77",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-077-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 344700,
+          "pricePaise": 272313,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-077-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 544700,
+          "pricePaise": 422313,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-078",
+      "title": "Playnest Laptop 78",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-078-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 348400,
+          "pricePaise": 278720,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-078-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 548400,
+          "pricePaise": 428720,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-079",
+      "title": "Nivaan Basics Smartwatch 79",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-079-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 352100,
+          "pricePaise": 285201,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-079-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 552100,
+          "pricePaise": 435201,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-080",
+      "title": "Aaroh Wireless Earbuds 80",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-080-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 355800,
+          "pricePaise": 220596,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-080-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 555800,
+          "pricePaise": 370596,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-081",
+      "title": "Kite Bluetooth Speaker 81",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-081-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 359500,
+          "pricePaise": 226485,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-081-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 559500,
+          "pricePaise": 376485,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-082",
+      "title": "Saffron Laptop 82",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-082-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 363200,
+          "pricePaise": 232448,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-082-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 563200,
+          "pricePaise": 382448,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-083",
+      "title": "Deccan Smartwatch 83",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-083-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 366900,
+          "pricePaise": 238485,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-083-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 566900,
+          "pricePaise": 388485,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-084",
+      "title": "Northline Wireless Earbuds 84",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-084-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 370600,
+          "pricePaise": 244596,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-084-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 570600,
+          "pricePaise": 394596,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-085",
+      "title": "Pixelbay Bluetooth Speaker 85",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-085-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 374300,
+          "pricePaise": 250781,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-085-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 574300,
+          "pricePaise": 400781,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-086",
+      "title": "Urbanloom Laptop 86",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-086-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 378000,
+          "pricePaise": 257040,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-086-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 578000,
+          "pricePaise": 407040,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-087",
+      "title": "Harvest Smartwatch 87",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-087-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 381700,
+          "pricePaise": 263373,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-087-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 581700,
+          "pricePaise": 413373,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-088",
+      "title": "Playnest Wireless Earbuds 88",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-088-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 385400,
+          "pricePaise": 269780,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-088-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 585400,
+          "pricePaise": 419780,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-089",
+      "title": "Nivaan Basics Bluetooth Speaker 89",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-089-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 389100,
+          "pricePaise": 276261,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-089-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 589100,
+          "pricePaise": 426261,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-090",
+      "title": "Aaroh Laptop 90",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-090-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 392800,
+          "pricePaise": 282816,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-090-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 592800,
+          "pricePaise": 432816,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-091",
+      "title": "Kite Smartwatch 91",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-091-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 396500,
+          "pricePaise": 289445,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-091-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 596500,
+          "pricePaise": 439445,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-092",
+      "title": "Saffron Wireless Earbuds 92",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-092-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 400200,
+          "pricePaise": 296148,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-092-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 600200,
+          "pricePaise": 446148,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-093",
+      "title": "Deccan Bluetooth Speaker 93",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-093-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 403900,
+          "pricePaise": 302925,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-093-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 603900,
+          "pricePaise": 452925,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-094",
+      "title": "Northline Laptop 94",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-094-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 407600,
+          "pricePaise": 309776,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-094-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 607600,
+          "pricePaise": 459776,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-095",
+      "title": "Pixelbay Smartwatch 95",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-095-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 411300,
+          "pricePaise": 316701,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-095-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 611300,
+          "pricePaise": 466701,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-096",
+      "title": "Urbanloom Wireless Earbuds 96",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-096-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 415000,
+          "pricePaise": 323700,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-096-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 615000,
+          "pricePaise": 473700,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-097",
+      "title": "Harvest Bluetooth Speaker 97",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-097-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 418700,
+          "pricePaise": 330773,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-097-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 618700,
+          "pricePaise": 480773,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-098",
+      "title": "Playnest Laptop 98",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-098-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 422400,
+          "pricePaise": 337920,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-098-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 622400,
+          "pricePaise": 487920,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-099",
+      "title": "Nivaan Basics Smartwatch 99",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-099-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 426100,
+          "pricePaise": 345141,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-099-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 626100,
+          "pricePaise": 495141,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-100",
+      "title": "Aaroh Wireless Earbuds 100",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-100-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 429800,
+          "pricePaise": 266476,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-100-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 629800,
+          "pricePaise": 416476,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-101",
+      "title": "Kite Bluetooth Speaker 101",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-101-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 433500,
+          "pricePaise": 273105,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-101-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 633500,
+          "pricePaise": 423105,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-102",
+      "title": "Saffron Laptop 102",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-102-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 437200,
+          "pricePaise": 279808,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-102-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 637200,
+          "pricePaise": 429808,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-103",
+      "title": "Deccan Smartwatch 103",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-103-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 440900,
+          "pricePaise": 286585,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-103-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 640900,
+          "pricePaise": 436585,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-104",
+      "title": "Northline Wireless Earbuds 104",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-104-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 444600,
+          "pricePaise": 293436,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-104-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 644600,
+          "pricePaise": 443436,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-105",
+      "title": "Pixelbay Bluetooth Speaker 105",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-105-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 448300,
+          "pricePaise": 300361,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-105-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 648300,
+          "pricePaise": 450361,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-106",
+      "title": "Urbanloom Laptop 106",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-106-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 452000,
+          "pricePaise": 307360,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-106-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 652000,
+          "pricePaise": 457360,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-107",
+      "title": "Harvest Smartwatch 107",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-107-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 455700,
+          "pricePaise": 314433,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-107-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 655700,
+          "pricePaise": 464433,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-108",
+      "title": "Playnest Wireless Earbuds 108",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-108-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 459400,
+          "pricePaise": 321580,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-108-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 659400,
+          "pricePaise": 471580,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-109",
+      "title": "Nivaan Basics Bluetooth Speaker 109",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-109-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 463100,
+          "pricePaise": 328801,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-109-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 663100,
+          "pricePaise": 478801,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-110",
+      "title": "Aaroh Laptop 110",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-110-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 466800,
+          "pricePaise": 336096,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-110-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 666800,
+          "pricePaise": 486096,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-111",
+      "title": "Kite Smartwatch 111",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-111-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 470500,
+          "pricePaise": 343465,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-111-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 670500,
+          "pricePaise": 493465,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-112",
+      "title": "Saffron Wireless Earbuds 112",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-112-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 474200,
+          "pricePaise": 350908,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-112-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 674200,
+          "pricePaise": 500908,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-113",
+      "title": "Deccan Bluetooth Speaker 113",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-113-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 477900,
+          "pricePaise": 358425,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-113-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 677900,
+          "pricePaise": 508425,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-114",
+      "title": "Northline Laptop 114",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-114-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 481600,
+          "pricePaise": 366016,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-114-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 681600,
+          "pricePaise": 516016,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-115",
+      "title": "Pixelbay Smartwatch 115",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-115-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 485300,
+          "pricePaise": 373681,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-115-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 685300,
+          "pricePaise": 523681,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-116",
+      "title": "Urbanloom Wireless Earbuds 116",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-116-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 489000,
+          "pricePaise": 381420,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-116-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 689000,
+          "pricePaise": 531420,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-117",
+      "title": "Harvest Bluetooth Speaker 117",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-117-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 492700,
+          "pricePaise": 389233,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-117-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 692700,
+          "pricePaise": 539233,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-118",
+      "title": "Playnest Laptop 118",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-118-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 496400,
+          "pricePaise": 397120,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-118-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 696400,
+          "pricePaise": 547120,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-119",
+      "title": "Nivaan Basics Smartwatch 119",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-119-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 500100,
+          "pricePaise": 405081,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-119-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 700100,
+          "pricePaise": 555081,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-120",
+      "title": "Aaroh Wireless Earbuds 120",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-120-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 503800,
+          "pricePaise": 312356,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-120-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 703800,
+          "pricePaise": 462356,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-121",
+      "title": "Kite Bluetooth Speaker 121",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-121-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 507500,
+          "pricePaise": 319725,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-121-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 707500,
+          "pricePaise": 469725,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-122",
+      "title": "Saffron Laptop 122",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-122-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 511200,
+          "pricePaise": 327168,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-122-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 711200,
+          "pricePaise": 477168,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-123",
+      "title": "Deccan Smartwatch 123",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-123-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 514900,
+          "pricePaise": 334685,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-123-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 714900,
+          "pricePaise": 484685,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-124",
+      "title": "Northline Wireless Earbuds 124",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-124-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 518600,
+          "pricePaise": 342276,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-124-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 718600,
+          "pricePaise": 492276,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-125",
+      "title": "Pixelbay Bluetooth Speaker 125",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-125-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 522300,
+          "pricePaise": 349941,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-125-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 722300,
+          "pricePaise": 499941,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-126",
+      "title": "Urbanloom Laptop 126",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-126-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 526000,
+          "pricePaise": 357680,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-126-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 726000,
+          "pricePaise": 507680,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-127",
+      "title": "Harvest Smartwatch 127",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-127-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 529700,
+          "pricePaise": 365493,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-127-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 729700,
+          "pricePaise": 515493,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-128",
+      "title": "Playnest Wireless Earbuds 128",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-128-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 533400,
+          "pricePaise": 373380,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-128-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 733400,
+          "pricePaise": 523380,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-129",
+      "title": "Nivaan Basics Bluetooth Speaker 129",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-129-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 537100,
+          "pricePaise": 381341,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-129-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 737100,
+          "pricePaise": 531341,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-130",
+      "title": "Aaroh Laptop 130",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-130-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 540800,
+          "pricePaise": 389376,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-130-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 740800,
+          "pricePaise": 539376,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-131",
+      "title": "Kite Smartwatch 131",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-131-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 544500,
+          "pricePaise": 397485,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-131-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 744500,
+          "pricePaise": 547485,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-132",
+      "title": "Saffron Wireless Earbuds 132",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-132-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 548200,
+          "pricePaise": 405668,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-132-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 748200,
+          "pricePaise": 555668,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-133",
+      "title": "Deccan Bluetooth Speaker 133",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-133-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 551900,
+          "pricePaise": 413925,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-133-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 751900,
+          "pricePaise": 563925,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-134",
+      "title": "Northline Laptop 134",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-134-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 555600,
+          "pricePaise": 422256,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-134-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 755600,
+          "pricePaise": 572256,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-135",
+      "title": "Pixelbay Smartwatch 135",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-135-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 559300,
+          "pricePaise": 430661,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-135-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 759300,
+          "pricePaise": 580661,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-136",
+      "title": "Urbanloom Wireless Earbuds 136",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-136-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 563000,
+          "pricePaise": 439140,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-136-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 763000,
+          "pricePaise": 589140,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-137",
+      "title": "Harvest Bluetooth Speaker 137",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-137-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 566700,
+          "pricePaise": 447693,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-137-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 766700,
+          "pricePaise": 597693,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-138",
+      "title": "Playnest Laptop 138",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-138-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 570400,
+          "pricePaise": 456320,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-138-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 770400,
+          "pricePaise": 606320,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-139",
+      "title": "Nivaan Basics Smartwatch 139",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-139-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 574100,
+          "pricePaise": 465021,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-139-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 774100,
+          "pricePaise": 615021,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-140",
+      "title": "Aaroh Wireless Earbuds 140",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-140-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 577800,
+          "pricePaise": 358236,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-140-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 777800,
+          "pricePaise": 508236,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-141",
+      "title": "Kite Bluetooth Speaker 141",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-141-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 581500,
+          "pricePaise": 366345,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-141-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 781500,
+          "pricePaise": 516345,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-142",
+      "title": "Saffron Laptop 142",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-142-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 585200,
+          "pricePaise": 374528,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-142-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 785200,
+          "pricePaise": 524528,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-143",
+      "title": "Deccan Smartwatch 143",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-143-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 588900,
+          "pricePaise": 382785,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-143-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 788900,
+          "pricePaise": 532785,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-144",
+      "title": "Northline Wireless Earbuds 144",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-144-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 592600,
+          "pricePaise": 391116,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-144-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 792600,
+          "pricePaise": 541116,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-145",
+      "title": "Pixelbay Bluetooth Speaker 145",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-145-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 596300,
+          "pricePaise": 399521,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-145-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 796300,
+          "pricePaise": 549521,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-146",
+      "title": "Urbanloom Laptop 146",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-146-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 600000,
+          "pricePaise": 408000,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-146-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 800000,
+          "pricePaise": 558000,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-147",
+      "title": "Harvest Smartwatch 147",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-147-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 603700,
+          "pricePaise": 416553,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-147-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 803700,
+          "pricePaise": 566553,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-148",
+      "title": "Playnest Wireless Earbuds 148",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-148-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 607400,
+          "pricePaise": 425180,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-148-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 807400,
+          "pricePaise": 575180,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-149",
+      "title": "Nivaan Basics Bluetooth Speaker 149",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-149-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 611100,
+          "pricePaise": 433881,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-149-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 811100,
+          "pricePaise": 583881,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-150",
+      "title": "Aaroh Laptop 150",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-150-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 614800,
+          "pricePaise": 442656,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-150-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 814800,
+          "pricePaise": 592656,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-151",
+      "title": "Kite Smartwatch 151",
+      "brand": "Kite",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-151-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 618500,
+          "pricePaise": 451505,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-151-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 818500,
+          "pricePaise": 601505,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-152",
+      "title": "Saffron Wireless Earbuds 152",
+      "brand": "Saffron",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-152-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 622200,
+          "pricePaise": 460428,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-152-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 822200,
+          "pricePaise": 610428,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-153",
+      "title": "Deccan Bluetooth Speaker 153",
+      "brand": "Deccan",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-153-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 625900,
+          "pricePaise": 469425,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-153-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 825900,
+          "pricePaise": 619425,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-154",
+      "title": "Northline Laptop 154",
+      "brand": "Northline",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Northline Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-154-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 629600,
+          "pricePaise": 478496,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-154-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 829600,
+          "pricePaise": 628496,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-155",
+      "title": "Pixelbay Smartwatch 155",
+      "brand": "Pixelbay",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-155-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 633300,
+          "pricePaise": 487641,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-155-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 833300,
+          "pricePaise": 637641,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-156",
+      "title": "Urbanloom Wireless Earbuds 156",
+      "brand": "Urbanloom",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-156-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 637000,
+          "pricePaise": 496860,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-156-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 837000,
+          "pricePaise": 646860,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-157",
+      "title": "Harvest Bluetooth Speaker 157",
+      "brand": "Harvest",
+      "categorySlug": "electronics",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Bluetooth Speaker for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-157-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 640700,
+          "pricePaise": 506153,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-157-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 840700,
+          "pricePaise": 656153,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-158",
+      "title": "Playnest Laptop 158",
+      "brand": "Playnest",
+      "categorySlug": "electronics",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Laptop for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-158-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 644400,
+          "pricePaise": 515520,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-158-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 844400,
+          "pricePaise": 665520,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-159",
+      "title": "Nivaan Basics Smartwatch 159",
+      "brand": "Nivaan Basics",
+      "categorySlug": "electronics",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Smartwatch for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-159-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 648100,
+          "pricePaise": 524961,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-159-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 848100,
+          "pricePaise": 674961,
+          "stock": 8
+        }
+      ]
+    },
+    {
+      "externalId": "electronics-160",
+      "title": "Aaroh Wireless Earbuds 160",
+      "brand": "Aaroh",
+      "categorySlug": "electronics",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Wireless Earbuds for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "electronics",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/electronics-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "ELECTRONICS-160-128GB",
+          "size": "128GB",
+          "color": "Black",
+          "mrpPaise": 651800,
+          "pricePaise": 404116,
+          "stock": 5
+        },
+        {
+          "sku": "ELECTRONICS-160-256GB",
+          "size": "256GB",
+          "color": "Blue",
+          "mrpPaise": 851800,
+          "pricePaise": 554116,
+          "stock": 8
+        }
+      ]
+    }
+  ]
+}

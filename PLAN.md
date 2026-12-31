@@ -137,31 +137,31 @@ Header: blue bar, Nivaan mark, pincode, search with yellow submit, account/wishl
 
 ### 2.1 JSON Schema and seed files
 
-- Approach: `data/catalog/schema/catalog.schema.json` and ~3000+ variants across categories in `data/catalog/**`. Generated placeholder images.
+- [x] Approach: `data/catalog/schema/catalog.schema.json` and ~3000+ variants across categories in `data/catalog/**`. Generated placeholder images.
 - Files: `data/catalog/**`, `scripts/generate-catalog.ts`, `public/media/**`
 - Tests: every seed file validates against the schema
 
 ### 2.2 Import pipeline
 
-- Approach: validate → map → dedupe → upsert. Sources: files, mock supplier HTTP JSON, JSON upload. Spreadsheet adapter secondary. Seed uses this pipeline.
+- [x] Approach: validate → map → dedupe → upsert. Sources: files, mock supplier HTTP JSON, JSON upload. Spreadsheet adapter secondary. Seed uses this pipeline.
 - Files: `src/modules/import/*`, `app/api/mock-supplier/v1/catalog/route.ts`
 - Tests: invalid row reported, valid rows imported, re-import upserts
 
 ### 2.3 Catalog API v1 + OpenAPI + API keys
 
-- Approach: JSON list/detail/categories/brands/search/suggest, pagination/filter/sort, Swagger UI, hashed API keys, rate limits.
+- [x] Approach: JSON list/detail/categories/brands/search/suggest, pagination/filter/sort, Swagger UI, hashed API keys, rate limits.
 - Files: `app/api/v1/**`, `app/api/docs`, `src/modules/catalog/*`, `src/modules/search/*`
 - Tests: pagination, filter, 401 on bad key, rate limit
 
 ### 2.4 Storefront shell and homepage
 
-- Approach: blended header, category strip, hero, deals with countdown, rails, footer, light/dark, mobile bottom nav.
+- [x] Approach: blended header, category strip, hero, deals with countdown, rails, footer, light/dark, mobile bottom nav.
 - Files: `src/modules/catalog/ui/*`, `app/page.tsx`
 - Tests: homepage renders rails from catalog module
 
 ### 2.5 Listing, search, product page
 
-- Approach: facets with counts, sort, autocomplete, PDP gallery/variants/MRP/offers/pincode/Buy Box/FBT/similar/reviews/Q&A.
+- [x] Approach: facets with counts, sort, autocomplete, PDP gallery/variants/MRP/offers/pincode/Buy Box/FBT/similar/reviews/Q&A.
 - Files: `app/search`, `app/p/[slug]`, `app/c/[slug]`
 - Tests: search typo, pincode estimate, variant stock
 

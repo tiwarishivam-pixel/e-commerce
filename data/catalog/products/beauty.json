@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "beauty-001",
+      "title": "Urbanloom Sunscreen 1",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-001",
+          "size": null,
+          "color": null,
+          "mrpPaise": 59000,
+          "pricePaise": 37170,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-002",
+      "title": "Harvest Shampoo 2",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-002",
+          "size": null,
+          "color": null,
+          "mrpPaise": 62700,
+          "pricePaise": 40128,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-003",
+      "title": "Playnest Lip Balm 3",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-003",
+          "size": null,
+          "color": null,
+          "mrpPaise": 66400,
+          "pricePaise": 43160,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-004",
+      "title": "Nivaan Basics Face Serum 4",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-004",
+          "size": null,
+          "color": null,
+          "mrpPaise": 70100,
+          "pricePaise": 46266,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-005",
+      "title": "Aaroh Sunscreen 5",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-005",
+          "size": null,
+          "color": null,
+          "mrpPaise": 73800,
+          "pricePaise": 49446,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-006",
+      "title": "Kite Shampoo 6",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-006",
+          "size": null,
+          "color": null,
+          "mrpPaise": 77500,
+          "pricePaise": 52700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-007",
+      "title": "Saffron Lip Balm 7",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-007",
+          "size": null,
+          "color": null,
+          "mrpPaise": 81200,
+          "pricePaise": 56028,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-008",
+      "title": "Deccan Face Serum 8",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-008",
+          "size": null,
+          "color": null,
+          "mrpPaise": 84900,
+          "pricePaise": 59430,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-009",
+      "title": "Northline Sunscreen 9",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-009",
+          "size": null,
+          "color": null,
+          "mrpPaise": 88600,
+          "pricePaise": 62906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-010",
+      "title": "Pixelbay Shampoo 10",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-010",
+          "size": null,
+          "color": null,
+          "mrpPaise": 92300,
+          "pricePaise": 66456,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-011",
+      "title": "Urbanloom Lip Balm 11",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-011",
+          "size": null,
+          "color": null,
+          "mrpPaise": 96000,
+          "pricePaise": 70080,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-012",
+      "title": "Harvest Face Serum 12",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-012",
+          "size": null,
+          "color": null,
+          "mrpPaise": 99700,
+          "pricePaise": 73778,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-013",
+      "title": "Playnest Sunscreen 13",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-013",
+          "size": null,
+          "color": null,
+          "mrpPaise": 103400,
+          "pricePaise": 77550,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-014",
+      "title": "Nivaan Basics Shampoo 14",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-014",
+          "size": null,
+          "color": null,
+          "mrpPaise": 107100,
+          "pricePaise": 81396,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-015",
+      "title": "Aaroh Lip Balm 15",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-015",
+          "size": null,
+          "color": null,
+          "mrpPaise": 110800,
+          "pricePaise": 85316,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-016",
+      "title": "Kite Face Serum 16",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-016",
+          "size": null,
+          "color": null,
+          "mrpPaise": 114500,
+          "pricePaise": 89310,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-017",
+      "title": "Saffron Sunscreen 17",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-017",
+          "size": null,
+          "color": null,
+          "mrpPaise": 118200,
+          "pricePaise": 93378,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-018",
+      "title": "Deccan Shampoo 18",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-018",
+          "size": null,
+          "color": null,
+          "mrpPaise": 121900,
+          "pricePaise": 97520,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-019",
+      "title": "Northline Lip Balm 19",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-019",
+          "size": null,
+          "color": null,
+          "mrpPaise": 125600,
+          "pricePaise": 101736,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-020",
+      "title": "Pixelbay Face Serum 20",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-020",
+          "size": null,
+          "color": null,
+          "mrpPaise": 129300,
+          "pricePaise": 80166,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-021",
+      "title": "Urbanloom Sunscreen 21",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-021",
+          "size": null,
+          "color": null,
+          "mrpPaise": 133000,
+          "pricePaise": 83790,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-022",
+      "title": "Harvest Shampoo 22",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-022",
+          "size": null,
+          "color": null,
+          "mrpPaise": 136700,
+          "pricePaise": 87488,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-023",
+      "title": "Playnest Lip Balm 23",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-023",
+          "size": null,
+          "color": null,
+          "mrpPaise": 140400,
+          "pricePaise": 91260,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-024",
+      "title": "Nivaan Basics Face Serum 24",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-024",
+          "size": null,
+          "color": null,
+          "mrpPaise": 144100,
+          "pricePaise": 95106,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-025",
+      "title": "Aaroh Sunscreen 25",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-025",
+          "size": null,
+          "color": null,
+          "mrpPaise": 147800,
+          "pricePaise": 99026,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-026",
+      "title": "Kite Shampoo 26",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-026",
+          "size": null,
+          "color": null,
+          "mrpPaise": 151500,
+          "pricePaise": 103020,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-027",
+      "title": "Saffron Lip Balm 27",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-027",
+          "size": null,
+          "color": null,
+          "mrpPaise": 155200,
+          "pricePaise": 107088,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-028",
+      "title": "Deccan Face Serum 28",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-028",
+          "size": null,
+          "color": null,
+          "mrpPaise": 158900,
+          "pricePaise": 111230,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-029",
+      "title": "Northline Sunscreen 29",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-029",
+          "size": null,
+          "color": null,
+          "mrpPaise": 162600,
+          "pricePaise": 115446,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-030",
+      "title": "Pixelbay Shampoo 30",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-030",
+          "size": null,
+          "color": null,
+          "mrpPaise": 166300,
+          "pricePaise": 119736,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-031",
+      "title": "Urbanloom Lip Balm 31",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-031",
+          "size": null,
+          "color": null,
+          "mrpPaise": 170000,
+          "pricePaise": 124100,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-032",
+      "title": "Harvest Face Serum 32",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-032",
+          "size": null,
+          "color": null,
+          "mrpPaise": 173700,
+          "pricePaise": 128538,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-033",
+      "title": "Playnest Sunscreen 33",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-033",
+          "size": null,
+          "color": null,
+          "mrpPaise": 177400,
+          "pricePaise": 133050,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-034",
+      "title": "Nivaan Basics Shampoo 34",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-034",
+          "size": null,
+          "color": null,
+          "mrpPaise": 181100,
+          "pricePaise": 137636,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-035",
+      "title": "Aaroh Lip Balm 35",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-035",
+          "size": null,
+          "color": null,
+          "mrpPaise": 184800,
+          "pricePaise": 142296,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-036",
+      "title": "Kite Face Serum 36",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-036",
+          "size": null,
+          "color": null,
+          "mrpPaise": 188500,
+          "pricePaise": 147030,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-037",
+      "title": "Saffron Sunscreen 37",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-037",
+          "size": null,
+          "color": null,
+          "mrpPaise": 192200,
+          "pricePaise": 151838,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-038",
+      "title": "Deccan Shampoo 38",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-038",
+          "size": null,
+          "color": null,
+          "mrpPaise": 195900,
+          "pricePaise": 156720,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-039",
+      "title": "Northline Lip Balm 39",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-039",
+          "size": null,
+          "color": null,
+          "mrpPaise": 199600,
+          "pricePaise": 161676,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-040",
+      "title": "Pixelbay Face Serum 40",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-040",
+          "size": null,
+          "color": null,
+          "mrpPaise": 203300,
+          "pricePaise": 126046,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-041",
+      "title": "Urbanloom Sunscreen 41",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-041",
+          "size": null,
+          "color": null,
+          "mrpPaise": 207000,
+          "pricePaise": 130410,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-042",
+      "title": "Harvest Shampoo 42",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-042",
+          "size": null,
+          "color": null,
+          "mrpPaise": 210700,
+          "pricePaise": 134848,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-043",
+      "title": "Playnest Lip Balm 43",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-043",
+          "size": null,
+          "color": null,
+          "mrpPaise": 214400,
+          "pricePaise": 139360,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-044",
+      "title": "Nivaan Basics Face Serum 44",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-044",
+          "size": null,
+          "color": null,
+          "mrpPaise": 218100,
+          "pricePaise": 143946,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-045",
+      "title": "Aaroh Sunscreen 45",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-045",
+          "size": null,
+          "color": null,
+          "mrpPaise": 221800,
+          "pricePaise": 148606,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-046",
+      "title": "Kite Shampoo 46",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-046",
+          "size": null,
+          "color": null,
+          "mrpPaise": 225500,
+          "pricePaise": 153340,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-047",
+      "title": "Saffron Lip Balm 47",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-047",
+          "size": null,
+          "color": null,
+          "mrpPaise": 229200,
+          "pricePaise": 158148,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-048",
+      "title": "Deccan Face Serum 48",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-048",
+          "size": null,
+          "color": null,
+          "mrpPaise": 232900,
+          "pricePaise": 163030,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-049",
+      "title": "Northline Sunscreen 49",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-049",
+          "size": null,
+          "color": null,
+          "mrpPaise": 236600,
+          "pricePaise": 167986,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-050",
+      "title": "Pixelbay Shampoo 50",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-050",
+          "size": null,
+          "color": null,
+          "mrpPaise": 240300,
+          "pricePaise": 173016,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-051",
+      "title": "Urbanloom Lip Balm 51",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-051",
+          "size": null,
+          "color": null,
+          "mrpPaise": 244000,
+          "pricePaise": 178120,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-052",
+      "title": "Harvest Face Serum 52",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-052",
+          "size": null,
+          "color": null,
+          "mrpPaise": 247700,
+          "pricePaise": 183298,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-053",
+      "title": "Playnest Sunscreen 53",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-053",
+          "size": null,
+          "color": null,
+          "mrpPaise": 251400,
+          "pricePaise": 188550,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-054",
+      "title": "Nivaan Basics Shampoo 54",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-054",
+          "size": null,
+          "color": null,
+          "mrpPaise": 255100,
+          "pricePaise": 193876,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-055",
+      "title": "Aaroh Lip Balm 55",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-055",
+          "size": null,
+          "color": null,
+          "mrpPaise": 258800,
+          "pricePaise": 199276,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-056",
+      "title": "Kite Face Serum 56",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-056",
+          "size": null,
+          "color": null,
+          "mrpPaise": 262500,
+          "pricePaise": 204750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-057",
+      "title": "Saffron Sunscreen 57",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-057",
+          "size": null,
+          "color": null,
+          "mrpPaise": 266200,
+          "pricePaise": 210298,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-058",
+      "title": "Deccan Shampoo 58",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-058",
+          "size": null,
+          "color": null,
+          "mrpPaise": 269900,
+          "pricePaise": 215920,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-059",
+      "title": "Northline Lip Balm 59",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-059",
+          "size": null,
+          "color": null,
+          "mrpPaise": 273600,
+          "pricePaise": 221616,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-060",
+      "title": "Pixelbay Face Serum 60",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-060",
+          "size": null,
+          "color": null,
+          "mrpPaise": 277300,
+          "pricePaise": 171926,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-061",
+      "title": "Urbanloom Sunscreen 61",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-061",
+          "size": null,
+          "color": null,
+          "mrpPaise": 281000,
+          "pricePaise": 177030,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-062",
+      "title": "Harvest Shampoo 62",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-062",
+          "size": null,
+          "color": null,
+          "mrpPaise": 284700,
+          "pricePaise": 182208,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-063",
+      "title": "Playnest Lip Balm 63",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-063",
+          "size": null,
+          "color": null,
+          "mrpPaise": 288400,
+          "pricePaise": 187460,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-064",
+      "title": "Nivaan Basics Face Serum 64",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-064",
+          "size": null,
+          "color": null,
+          "mrpPaise": 292100,
+          "pricePaise": 192786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-065",
+      "title": "Aaroh Sunscreen 65",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-065",
+          "size": null,
+          "color": null,
+          "mrpPaise": 295800,
+          "pricePaise": 198186,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-066",
+      "title": "Kite Shampoo 66",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-066",
+          "size": null,
+          "color": null,
+          "mrpPaise": 299500,
+          "pricePaise": 203660,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-067",
+      "title": "Saffron Lip Balm 67",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-067",
+          "size": null,
+          "color": null,
+          "mrpPaise": 303200,
+          "pricePaise": 209208,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-068",
+      "title": "Deccan Face Serum 68",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-068",
+          "size": null,
+          "color": null,
+          "mrpPaise": 306900,
+          "pricePaise": 214830,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-069",
+      "title": "Northline Sunscreen 69",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-069",
+          "size": null,
+          "color": null,
+          "mrpPaise": 310600,
+          "pricePaise": 220526,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-070",
+      "title": "Pixelbay Shampoo 70",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-070",
+          "size": null,
+          "color": null,
+          "mrpPaise": 314300,
+          "pricePaise": 226296,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-071",
+      "title": "Urbanloom Lip Balm 71",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-071",
+          "size": null,
+          "color": null,
+          "mrpPaise": 318000,
+          "pricePaise": 232140,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-072",
+      "title": "Harvest Face Serum 72",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-072",
+          "size": null,
+          "color": null,
+          "mrpPaise": 321700,
+          "pricePaise": 238058,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-073",
+      "title": "Playnest Sunscreen 73",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-073",
+          "size": null,
+          "color": null,
+          "mrpPaise": 325400,
+          "pricePaise": 244050,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-074",
+      "title": "Nivaan Basics Shampoo 74",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-074",
+          "size": null,
+          "color": null,
+          "mrpPaise": 329100,
+          "pricePaise": 250116,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-075",
+      "title": "Aaroh Lip Balm 75",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-075",
+          "size": null,
+          "color": null,
+          "mrpPaise": 332800,
+          "pricePaise": 256256,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-076",
+      "title": "Kite Face Serum 76",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-076",
+          "size": null,
+          "color": null,
+          "mrpPaise": 336500,
+          "pricePaise": 262470,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-077",
+      "title": "Saffron Sunscreen 77",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-077",
+          "size": null,
+          "color": null,
+          "mrpPaise": 340200,
+          "pricePaise": 268758,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-078",
+      "title": "Deccan Shampoo 78",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-078",
+          "size": null,
+          "color": null,
+          "mrpPaise": 343900,
+          "pricePaise": 275120,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-079",
+      "title": "Northline Lip Balm 79",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-079",
+          "size": null,
+          "color": null,
+          "mrpPaise": 347600,
+          "pricePaise": 281556,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-080",
+      "title": "Pixelbay Face Serum 80",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-080",
+          "size": null,
+          "color": null,
+          "mrpPaise": 351300,
+          "pricePaise": 217806,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-081",
+      "title": "Urbanloom Sunscreen 81",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-081",
+          "size": null,
+          "color": null,
+          "mrpPaise": 355000,
+          "pricePaise": 223650,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-082",
+      "title": "Harvest Shampoo 82",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-082",
+          "size": null,
+          "color": null,
+          "mrpPaise": 358700,
+          "pricePaise": 229568,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-083",
+      "title": "Playnest Lip Balm 83",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-083",
+          "size": null,
+          "color": null,
+          "mrpPaise": 362400,
+          "pricePaise": 235560,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-084",
+      "title": "Nivaan Basics Face Serum 84",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-084",
+          "size": null,
+          "color": null,
+          "mrpPaise": 366100,
+          "pricePaise": 241626,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-085",
+      "title": "Aaroh Sunscreen 85",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-085",
+          "size": null,
+          "color": null,
+          "mrpPaise": 369800,
+          "pricePaise": 247766,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-086",
+      "title": "Kite Shampoo 86",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-086",
+          "size": null,
+          "color": null,
+          "mrpPaise": 373500,
+          "pricePaise": 253980,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-087",
+      "title": "Saffron Lip Balm 87",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-087",
+          "size": null,
+          "color": null,
+          "mrpPaise": 377200,
+          "pricePaise": 260268,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-088",
+      "title": "Deccan Face Serum 88",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-088",
+          "size": null,
+          "color": null,
+          "mrpPaise": 380900,
+          "pricePaise": 266630,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-089",
+      "title": "Northline Sunscreen 89",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-089",
+          "size": null,
+          "color": null,
+          "mrpPaise": 384600,
+          "pricePaise": 273066,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-090",
+      "title": "Pixelbay Shampoo 90",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-090",
+          "size": null,
+          "color": null,
+          "mrpPaise": 388300,
+          "pricePaise": 279576,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-091",
+      "title": "Urbanloom Lip Balm 91",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-091",
+          "size": null,
+          "color": null,
+          "mrpPaise": 392000,
+          "pricePaise": 286160,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-092",
+      "title": "Harvest Face Serum 92",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-092",
+          "size": null,
+          "color": null,
+          "mrpPaise": 395700,
+          "pricePaise": 292818,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-093",
+      "title": "Playnest Sunscreen 93",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-093",
+          "size": null,
+          "color": null,
+          "mrpPaise": 399400,
+          "pricePaise": 299550,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-094",
+      "title": "Nivaan Basics Shampoo 94",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-094",
+          "size": null,
+          "color": null,
+          "mrpPaise": 403100,
+          "pricePaise": 306356,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-095",
+      "title": "Aaroh Lip Balm 95",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-095",
+          "size": null,
+          "color": null,
+          "mrpPaise": 406800,
+          "pricePaise": 313236,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-096",
+      "title": "Kite Face Serum 96",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-096",
+          "size": null,
+          "color": null,
+          "mrpPaise": 410500,
+          "pricePaise": 320190,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-097",
+      "title": "Saffron Sunscreen 97",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-097",
+          "size": null,
+          "color": null,
+          "mrpPaise": 414200,
+          "pricePaise": 327218,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-098",
+      "title": "Deccan Shampoo 98",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-098",
+          "size": null,
+          "color": null,
+          "mrpPaise": 417900,
+          "pricePaise": 334320,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-099",
+      "title": "Northline Lip Balm 99",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-099",
+          "size": null,
+          "color": null,
+          "mrpPaise": 421600,
+          "pricePaise": 341496,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-100",
+      "title": "Pixelbay Face Serum 100",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-100",
+          "size": null,
+          "color": null,
+          "mrpPaise": 425300,
+          "pricePaise": 263686,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-101",
+      "title": "Urbanloom Sunscreen 101",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-101",
+          "size": null,
+          "color": null,
+          "mrpPaise": 429000,
+          "pricePaise": 270270,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-102",
+      "title": "Harvest Shampoo 102",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-102",
+          "size": null,
+          "color": null,
+          "mrpPaise": 432700,
+          "pricePaise": 276928,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-103",
+      "title": "Playnest Lip Balm 103",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-103",
+          "size": null,
+          "color": null,
+          "mrpPaise": 436400,
+          "pricePaise": 283660,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-104",
+      "title": "Nivaan Basics Face Serum 104",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-104",
+          "size": null,
+          "color": null,
+          "mrpPaise": 440100,
+          "pricePaise": 290466,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-105",
+      "title": "Aaroh Sunscreen 105",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-105",
+          "size": null,
+          "color": null,
+          "mrpPaise": 443800,
+          "pricePaise": 297346,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-106",
+      "title": "Kite Shampoo 106",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-106",
+          "size": null,
+          "color": null,
+          "mrpPaise": 447500,
+          "pricePaise": 304300,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-107",
+      "title": "Saffron Lip Balm 107",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-107",
+          "size": null,
+          "color": null,
+          "mrpPaise": 451200,
+          "pricePaise": 311328,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-108",
+      "title": "Deccan Face Serum 108",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-108",
+          "size": null,
+          "color": null,
+          "mrpPaise": 454900,
+          "pricePaise": 318430,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-109",
+      "title": "Northline Sunscreen 109",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-109",
+          "size": null,
+          "color": null,
+          "mrpPaise": 458600,
+          "pricePaise": 325606,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-110",
+      "title": "Pixelbay Shampoo 110",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-110",
+          "size": null,
+          "color": null,
+          "mrpPaise": 462300,
+          "pricePaise": 332856,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-111",
+      "title": "Urbanloom Lip Balm 111",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-111",
+          "size": null,
+          "color": null,
+          "mrpPaise": 466000,
+          "pricePaise": 340180,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-112",
+      "title": "Harvest Face Serum 112",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-112",
+          "size": null,
+          "color": null,
+          "mrpPaise": 469700,
+          "pricePaise": 347578,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-113",
+      "title": "Playnest Sunscreen 113",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-113",
+          "size": null,
+          "color": null,
+          "mrpPaise": 473400,
+          "pricePaise": 355050,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-114",
+      "title": "Nivaan Basics Shampoo 114",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-114",
+          "size": null,
+          "color": null,
+          "mrpPaise": 477100,
+          "pricePaise": 362596,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-115",
+      "title": "Aaroh Lip Balm 115",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-115",
+          "size": null,
+          "color": null,
+          "mrpPaise": 480800,
+          "pricePaise": 370216,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-116",
+      "title": "Kite Face Serum 116",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-116",
+          "size": null,
+          "color": null,
+          "mrpPaise": 484500,
+          "pricePaise": 377910,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-117",
+      "title": "Saffron Sunscreen 117",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-117",
+          "size": null,
+          "color": null,
+          "mrpPaise": 488200,
+          "pricePaise": 385678,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-118",
+      "title": "Deccan Shampoo 118",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-118",
+          "size": null,
+          "color": null,
+          "mrpPaise": 491900,
+          "pricePaise": 393520,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-119",
+      "title": "Northline Lip Balm 119",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-119",
+          "size": null,
+          "color": null,
+          "mrpPaise": 495600,
+          "pricePaise": 401436,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-120",
+      "title": "Pixelbay Face Serum 120",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-120",
+          "size": null,
+          "color": null,
+          "mrpPaise": 499300,
+          "pricePaise": 309566,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-121",
+      "title": "Urbanloom Sunscreen 121",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-121",
+          "size": null,
+          "color": null,
+          "mrpPaise": 503000,
+          "pricePaise": 316890,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-122",
+      "title": "Harvest Shampoo 122",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-122",
+          "size": null,
+          "color": null,
+          "mrpPaise": 506700,
+          "pricePaise": 324288,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-123",
+      "title": "Playnest Lip Balm 123",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-123",
+          "size": null,
+          "color": null,
+          "mrpPaise": 510400,
+          "pricePaise": 331760,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-124",
+      "title": "Nivaan Basics Face Serum 124",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-124",
+          "size": null,
+          "color": null,
+          "mrpPaise": 514100,
+          "pricePaise": 339306,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-125",
+      "title": "Aaroh Sunscreen 125",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-125",
+          "size": null,
+          "color": null,
+          "mrpPaise": 517800,
+          "pricePaise": 346926,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-126",
+      "title": "Kite Shampoo 126",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-126",
+          "size": null,
+          "color": null,
+          "mrpPaise": 521500,
+          "pricePaise": 354620,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-127",
+      "title": "Saffron Lip Balm 127",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-127",
+          "size": null,
+          "color": null,
+          "mrpPaise": 525200,
+          "pricePaise": 362388,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-128",
+      "title": "Deccan Face Serum 128",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-128",
+          "size": null,
+          "color": null,
+          "mrpPaise": 528900,
+          "pricePaise": 370230,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-129",
+      "title": "Northline Sunscreen 129",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-129",
+          "size": null,
+          "color": null,
+          "mrpPaise": 532600,
+          "pricePaise": 378146,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-130",
+      "title": "Pixelbay Shampoo 130",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-130",
+          "size": null,
+          "color": null,
+          "mrpPaise": 536300,
+          "pricePaise": 386136,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-131",
+      "title": "Urbanloom Lip Balm 131",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-131",
+          "size": null,
+          "color": null,
+          "mrpPaise": 540000,
+          "pricePaise": 394200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-132",
+      "title": "Harvest Face Serum 132",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-132",
+          "size": null,
+          "color": null,
+          "mrpPaise": 543700,
+          "pricePaise": 402338,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-133",
+      "title": "Playnest Sunscreen 133",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-133",
+          "size": null,
+          "color": null,
+          "mrpPaise": 547400,
+          "pricePaise": 410550,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-134",
+      "title": "Nivaan Basics Shampoo 134",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-134",
+          "size": null,
+          "color": null,
+          "mrpPaise": 551100,
+          "pricePaise": 418836,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-135",
+      "title": "Aaroh Lip Balm 135",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-135",
+          "size": null,
+          "color": null,
+          "mrpPaise": 554800,
+          "pricePaise": 427196,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-136",
+      "title": "Kite Face Serum 136",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-136",
+          "size": null,
+          "color": null,
+          "mrpPaise": 558500,
+          "pricePaise": 435630,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-137",
+      "title": "Saffron Sunscreen 137",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-137",
+          "size": null,
+          "color": null,
+          "mrpPaise": 562200,
+          "pricePaise": 444138,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-138",
+      "title": "Deccan Shampoo 138",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-138",
+          "size": null,
+          "color": null,
+          "mrpPaise": 565900,
+          "pricePaise": 452720,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-139",
+      "title": "Northline Lip Balm 139",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-139",
+          "size": null,
+          "color": null,
+          "mrpPaise": 569600,
+          "pricePaise": 461376,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-140",
+      "title": "Pixelbay Face Serum 140",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-140",
+          "size": null,
+          "color": null,
+          "mrpPaise": 573300,
+          "pricePaise": 355446,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-141",
+      "title": "Urbanloom Sunscreen 141",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-141",
+          "size": null,
+          "color": null,
+          "mrpPaise": 577000,
+          "pricePaise": 363510,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-142",
+      "title": "Harvest Shampoo 142",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-142",
+          "size": null,
+          "color": null,
+          "mrpPaise": 580700,
+          "pricePaise": 371648,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-143",
+      "title": "Playnest Lip Balm 143",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-143",
+          "size": null,
+          "color": null,
+          "mrpPaise": 584400,
+          "pricePaise": 379860,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-144",
+      "title": "Nivaan Basics Face Serum 144",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-144",
+          "size": null,
+          "color": null,
+          "mrpPaise": 588100,
+          "pricePaise": 388146,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-145",
+      "title": "Aaroh Sunscreen 145",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-145",
+          "size": null,
+          "color": null,
+          "mrpPaise": 591800,
+          "pricePaise": 396506,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-146",
+      "title": "Kite Shampoo 146",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Kite Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-146",
+          "size": null,
+          "color": null,
+          "mrpPaise": 595500,
+          "pricePaise": 404940,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-147",
+      "title": "Saffron Lip Balm 147",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-147",
+          "size": null,
+          "color": null,
+          "mrpPaise": 599200,
+          "pricePaise": 413448,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-148",
+      "title": "Deccan Face Serum 148",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-148",
+          "size": null,
+          "color": null,
+          "mrpPaise": 602900,
+          "pricePaise": 422030,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-149",
+      "title": "Northline Sunscreen 149",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-149",
+          "size": null,
+          "color": null,
+          "mrpPaise": 606600,
+          "pricePaise": 430686,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-150",
+      "title": "Pixelbay Shampoo 150",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-150",
+          "size": null,
+          "color": null,
+          "mrpPaise": 610300,
+          "pricePaise": 439416,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-151",
+      "title": "Urbanloom Lip Balm 151",
+      "brand": "Urbanloom",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-151",
+          "size": null,
+          "color": null,
+          "mrpPaise": 614000,
+          "pricePaise": 448220,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-152",
+      "title": "Harvest Face Serum 152",
+      "brand": "Harvest",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-152",
+          "size": null,
+          "color": null,
+          "mrpPaise": 617700,
+          "pricePaise": 457098,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-153",
+      "title": "Playnest Sunscreen 153",
+      "brand": "Playnest",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-153",
+          "size": null,
+          "color": null,
+          "mrpPaise": 621400,
+          "pricePaise": 466050,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-154",
+      "title": "Nivaan Basics Shampoo 154",
+      "brand": "Nivaan Basics",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-154",
+          "size": null,
+          "color": null,
+          "mrpPaise": 625100,
+          "pricePaise": 475076,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-155",
+      "title": "Aaroh Lip Balm 155",
+      "brand": "Aaroh",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-155",
+          "size": null,
+          "color": null,
+          "mrpPaise": 628800,
+          "pricePaise": 484176,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-156",
+      "title": "Kite Face Serum 156",
+      "brand": "Kite",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-156",
+          "size": null,
+          "color": null,
+          "mrpPaise": 632500,
+          "pricePaise": 493350,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-157",
+      "title": "Saffron Sunscreen 157",
+      "brand": "Saffron",
+      "categorySlug": "beauty",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Sunscreen for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-157",
+          "size": null,
+          "color": null,
+          "mrpPaise": 636200,
+          "pricePaise": 502598,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-158",
+      "title": "Deccan Shampoo 158",
+      "brand": "Deccan",
+      "categorySlug": "beauty",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Shampoo for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-158",
+          "size": null,
+          "color": null,
+          "mrpPaise": 639900,
+          "pricePaise": 511920,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-159",
+      "title": "Northline Lip Balm 159",
+      "brand": "Northline",
+      "categorySlug": "beauty",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Lip Balm for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-159",
+          "size": null,
+          "color": null,
+          "mrpPaise": 643600,
+          "pricePaise": 521316,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "beauty-160",
+      "title": "Pixelbay Face Serum 160",
+      "brand": "Pixelbay",
+      "categorySlug": "beauty",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Face Serum for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "beauty",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/beauty-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BEAUTY-160",
+          "size": null,
+          "color": null,
+          "mrpPaise": 647300,
+          "pricePaise": 401326,
+          "stock": 12
+        }
+      ]
+    }
+  ]
+}

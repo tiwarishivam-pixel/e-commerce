@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "appliances-001",
+      "title": "Aaroh Electric Kettle 1",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-001",
+          "size": null,
+          "color": null,
+          "mrpPaise": 62600,
+          "pricePaise": 39438,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-002",
+      "title": "Kite Air Fryer 2",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-002",
+          "size": null,
+          "color": null,
+          "mrpPaise": 66300,
+          "pricePaise": 42432,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-003",
+      "title": "Saffron Ceiling Fan 3",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-003",
+          "size": null,
+          "color": null,
+          "mrpPaise": 70000,
+          "pricePaise": 45500,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-004",
+      "title": "Deccan Mixer Grinder 4",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-004",
+          "size": null,
+          "color": null,
+          "mrpPaise": 73700,
+          "pricePaise": 48642,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-005",
+      "title": "Northline Electric Kettle 5",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-005",
+          "size": null,
+          "color": null,
+          "mrpPaise": 77400,
+          "pricePaise": 51858,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-006",
+      "title": "Pixelbay Air Fryer 6",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-006",
+          "size": null,
+          "color": null,
+          "mrpPaise": 81100,
+          "pricePaise": 55148,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-007",
+      "title": "Urbanloom Ceiling Fan 7",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-007",
+          "size": null,
+          "color": null,
+          "mrpPaise": 84800,
+          "pricePaise": 58512,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-008",
+      "title": "Harvest Mixer Grinder 8",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-008",
+          "size": null,
+          "color": null,
+          "mrpPaise": 88500,
+          "pricePaise": 61950,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-009",
+      "title": "Playnest Electric Kettle 9",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-009",
+          "size": null,
+          "color": null,
+          "mrpPaise": 92200,
+          "pricePaise": 65462,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-010",
+      "title": "Nivaan Basics Air Fryer 10",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-010",
+          "size": null,
+          "color": null,
+          "mrpPaise": 95900,
+          "pricePaise": 69048,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-011",
+      "title": "Aaroh Ceiling Fan 11",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-011",
+          "size": null,
+          "color": null,
+          "mrpPaise": 99600,
+          "pricePaise": 72708,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-012",
+      "title": "Kite Mixer Grinder 12",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-012",
+          "size": null,
+          "color": null,
+          "mrpPaise": 103300,
+          "pricePaise": 76442,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-013",
+      "title": "Saffron Electric Kettle 13",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-013",
+          "size": null,
+          "color": null,
+          "mrpPaise": 107000,
+          "pricePaise": 80250,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-014",
+      "title": "Deccan Air Fryer 14",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-014",
+          "size": null,
+          "color": null,
+          "mrpPaise": 110700,
+          "pricePaise": 84132,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-015",
+      "title": "Northline Ceiling Fan 15",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-015",
+          "size": null,
+          "color": null,
+          "mrpPaise": 114400,
+          "pricePaise": 88088,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-016",
+      "title": "Pixelbay Mixer Grinder 16",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-016",
+          "size": null,
+          "color": null,
+          "mrpPaise": 118100,
+          "pricePaise": 92118,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-017",
+      "title": "Urbanloom Electric Kettle 17",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-017",
+          "size": null,
+          "color": null,
+          "mrpPaise": 121800,
+          "pricePaise": 96222,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-018",
+      "title": "Harvest Air Fryer 18",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-018",
+          "size": null,
+          "color": null,
+          "mrpPaise": 125500,
+          "pricePaise": 100400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-019",
+      "title": "Playnest Ceiling Fan 19",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-019",
+          "size": null,
+          "color": null,
+          "mrpPaise": 129200,
+          "pricePaise": 104652,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-020",
+      "title": "Nivaan Basics Mixer Grinder 20",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-020",
+          "size": null,
+          "color": null,
+          "mrpPaise": 132900,
+          "pricePaise": 82398,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-021",
+      "title": "Aaroh Electric Kettle 21",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-021",
+          "size": null,
+          "color": null,
+          "mrpPaise": 136600,
+          "pricePaise": 86058,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-022",
+      "title": "Kite Air Fryer 22",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-022",
+          "size": null,
+          "color": null,
+          "mrpPaise": 140300,
+          "pricePaise": 89792,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-023",
+      "title": "Saffron Ceiling Fan 23",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-023",
+          "size": null,
+          "color": null,
+          "mrpPaise": 144000,
+          "pricePaise": 93600,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-024",
+      "title": "Deccan Mixer Grinder 24",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-024",
+          "size": null,
+          "color": null,
+          "mrpPaise": 147700,
+          "pricePaise": 97482,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-025",
+      "title": "Northline Electric Kettle 25",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-025",
+          "size": null,
+          "color": null,
+          "mrpPaise": 151400,
+          "pricePaise": 101438,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-026",
+      "title": "Pixelbay Air Fryer 26",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-026",
+          "size": null,
+          "color": null,
+          "mrpPaise": 155100,
+          "pricePaise": 105468,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-027",
+      "title": "Urbanloom Ceiling Fan 27",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-027",
+          "size": null,
+          "color": null,
+          "mrpPaise": 158800,
+          "pricePaise": 109572,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-028",
+      "title": "Harvest Mixer Grinder 28",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-028",
+          "size": null,
+          "color": null,
+          "mrpPaise": 162500,
+          "pricePaise": 113750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-029",
+      "title": "Playnest Electric Kettle 29",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-029",
+          "size": null,
+          "color": null,
+          "mrpPaise": 166200,
+          "pricePaise": 118002,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-030",
+      "title": "Nivaan Basics Air Fryer 30",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-030",
+          "size": null,
+          "color": null,
+          "mrpPaise": 169900,
+          "pricePaise": 122328,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-031",
+      "title": "Aaroh Ceiling Fan 31",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-031",
+          "size": null,
+          "color": null,
+          "mrpPaise": 173600,
+          "pricePaise": 126728,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-032",
+      "title": "Kite Mixer Grinder 32",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-032",
+          "size": null,
+          "color": null,
+          "mrpPaise": 177300,
+          "pricePaise": 131202,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-033",
+      "title": "Saffron Electric Kettle 33",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-033",
+          "size": null,
+          "color": null,
+          "mrpPaise": 181000,
+          "pricePaise": 135750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-034",
+      "title": "Deccan Air Fryer 34",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-034",
+          "size": null,
+          "color": null,
+          "mrpPaise": 184700,
+          "pricePaise": 140372,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-035",
+      "title": "Northline Ceiling Fan 35",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-035",
+          "size": null,
+          "color": null,
+          "mrpPaise": 188400,
+          "pricePaise": 145068,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-036",
+      "title": "Pixelbay Mixer Grinder 36",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-036",
+          "size": null,
+          "color": null,
+          "mrpPaise": 192100,
+          "pricePaise": 149838,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-037",
+      "title": "Urbanloom Electric Kettle 37",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-037",
+          "size": null,
+          "color": null,
+          "mrpPaise": 195800,
+          "pricePaise": 154682,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-038",
+      "title": "Harvest Air Fryer 38",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-038",
+          "size": null,
+          "color": null,
+          "mrpPaise": 199500,
+          "pricePaise": 159600,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-039",
+      "title": "Playnest Ceiling Fan 39",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-039",
+          "size": null,
+          "color": null,
+          "mrpPaise": 203200,
+          "pricePaise": 164592,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-040",
+      "title": "Nivaan Basics Mixer Grinder 40",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-040",
+          "size": null,
+          "color": null,
+          "mrpPaise": 206900,
+          "pricePaise": 128278,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-041",
+      "title": "Aaroh Electric Kettle 41",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-041",
+          "size": null,
+          "color": null,
+          "mrpPaise": 210600,
+          "pricePaise": 132678,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-042",
+      "title": "Kite Air Fryer 42",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-042",
+          "size": null,
+          "color": null,
+          "mrpPaise": 214300,
+          "pricePaise": 137152,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-043",
+      "title": "Saffron Ceiling Fan 43",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-043",
+          "size": null,
+          "color": null,
+          "mrpPaise": 218000,
+          "pricePaise": 141700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-044",
+      "title": "Deccan Mixer Grinder 44",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-044",
+          "size": null,
+          "color": null,
+          "mrpPaise": 221700,
+          "pricePaise": 146322,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-045",
+      "title": "Northline Electric Kettle 45",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-045",
+          "size": null,
+          "color": null,
+          "mrpPaise": 225400,
+          "pricePaise": 151018,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-046",
+      "title": "Pixelbay Air Fryer 46",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-046",
+          "size": null,
+          "color": null,
+          "mrpPaise": 229100,
+          "pricePaise": 155788,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-047",
+      "title": "Urbanloom Ceiling Fan 47",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-047",
+          "size": null,
+          "color": null,
+          "mrpPaise": 232800,
+          "pricePaise": 160632,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-048",
+      "title": "Harvest Mixer Grinder 48",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-048",
+          "size": null,
+          "color": null,
+          "mrpPaise": 236500,
+          "pricePaise": 165550,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-049",
+      "title": "Playnest Electric Kettle 49",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-049",
+          "size": null,
+          "color": null,
+          "mrpPaise": 240200,
+          "pricePaise": 170542,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-050",
+      "title": "Nivaan Basics Air Fryer 50",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-050",
+          "size": null,
+          "color": null,
+          "mrpPaise": 243900,
+          "pricePaise": 175608,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-051",
+      "title": "Aaroh Ceiling Fan 51",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-051",
+          "size": null,
+          "color": null,
+          "mrpPaise": 247600,
+          "pricePaise": 180748,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-052",
+      "title": "Kite Mixer Grinder 52",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-052",
+          "size": null,
+          "color": null,
+          "mrpPaise": 251300,
+          "pricePaise": 185962,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-053",
+      "title": "Saffron Electric Kettle 53",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-053",
+          "size": null,
+          "color": null,
+          "mrpPaise": 255000,
+          "pricePaise": 191250,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-054",
+      "title": "Deccan Air Fryer 54",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-054",
+          "size": null,
+          "color": null,
+          "mrpPaise": 258700,
+          "pricePaise": 196612,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-055",
+      "title": "Northline Ceiling Fan 55",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-055",
+          "size": null,
+          "color": null,
+          "mrpPaise": 262400,
+          "pricePaise": 202048,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-056",
+      "title": "Pixelbay Mixer Grinder 56",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-056",
+          "size": null,
+          "color": null,
+          "mrpPaise": 266100,
+          "pricePaise": 207558,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-057",
+      "title": "Urbanloom Electric Kettle 57",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-057",
+          "size": null,
+          "color": null,
+          "mrpPaise": 269800,
+          "pricePaise": 213142,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-058",
+      "title": "Harvest Air Fryer 58",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-058",
+          "size": null,
+          "color": null,
+          "mrpPaise": 273500,
+          "pricePaise": 218800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-059",
+      "title": "Playnest Ceiling Fan 59",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-059",
+          "size": null,
+          "color": null,
+          "mrpPaise": 277200,
+          "pricePaise": 224532,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-060",
+      "title": "Nivaan Basics Mixer Grinder 60",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-060",
+          "size": null,
+          "color": null,
+          "mrpPaise": 280900,
+          "pricePaise": 174158,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-061",
+      "title": "Aaroh Electric Kettle 61",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-061",
+          "size": null,
+          "color": null,
+          "mrpPaise": 284600,
+          "pricePaise": 179298,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-062",
+      "title": "Kite Air Fryer 62",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-062",
+          "size": null,
+          "color": null,
+          "mrpPaise": 288300,
+          "pricePaise": 184512,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-063",
+      "title": "Saffron Ceiling Fan 63",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-063",
+          "size": null,
+          "color": null,
+          "mrpPaise": 292000,
+          "pricePaise": 189800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-064",
+      "title": "Deccan Mixer Grinder 64",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-064",
+          "size": null,
+          "color": null,
+          "mrpPaise": 295700,
+          "pricePaise": 195162,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-065",
+      "title": "Northline Electric Kettle 65",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-065",
+          "size": null,
+          "color": null,
+          "mrpPaise": 299400,
+          "pricePaise": 200598,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-066",
+      "title": "Pixelbay Air Fryer 66",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-066",
+          "size": null,
+          "color": null,
+          "mrpPaise": 303100,
+          "pricePaise": 206108,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-067",
+      "title": "Urbanloom Ceiling Fan 67",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-067",
+          "size": null,
+          "color": null,
+          "mrpPaise": 306800,
+          "pricePaise": 211692,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-068",
+      "title": "Harvest Mixer Grinder 68",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-068",
+          "size": null,
+          "color": null,
+          "mrpPaise": 310500,
+          "pricePaise": 217350,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-069",
+      "title": "Playnest Electric Kettle 69",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-069",
+          "size": null,
+          "color": null,
+          "mrpPaise": 314200,
+          "pricePaise": 223082,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-070",
+      "title": "Nivaan Basics Air Fryer 70",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-070",
+          "size": null,
+          "color": null,
+          "mrpPaise": 317900,
+          "pricePaise": 228888,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-071",
+      "title": "Aaroh Ceiling Fan 71",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-071",
+          "size": null,
+          "color": null,
+          "mrpPaise": 321600,
+          "pricePaise": 234768,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-072",
+      "title": "Kite Mixer Grinder 72",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-072",
+          "size": null,
+          "color": null,
+          "mrpPaise": 325300,
+          "pricePaise": 240722,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-073",
+      "title": "Saffron Electric Kettle 73",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-073",
+          "size": null,
+          "color": null,
+          "mrpPaise": 329000,
+          "pricePaise": 246750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-074",
+      "title": "Deccan Air Fryer 74",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-074",
+          "size": null,
+          "color": null,
+          "mrpPaise": 332700,
+          "pricePaise": 252852,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-075",
+      "title": "Northline Ceiling Fan 75",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-075",
+          "size": null,
+          "color": null,
+          "mrpPaise": 336400,
+          "pricePaise": 259028,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-076",
+      "title": "Pixelbay Mixer Grinder 76",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-076",
+          "size": null,
+          "color": null,
+          "mrpPaise": 340100,
+          "pricePaise": 265278,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-077",
+      "title": "Urbanloom Electric Kettle 77",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-077",
+          "size": null,
+          "color": null,
+          "mrpPaise": 343800,
+          "pricePaise": 271602,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-078",
+      "title": "Harvest Air Fryer 78",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-078",
+          "size": null,
+          "color": null,
+          "mrpPaise": 347500,
+          "pricePaise": 278000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-079",
+      "title": "Playnest Ceiling Fan 79",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-079",
+          "size": null,
+          "color": null,
+          "mrpPaise": 351200,
+          "pricePaise": 284472,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-080",
+      "title": "Nivaan Basics Mixer Grinder 80",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-080",
+          "size": null,
+          "color": null,
+          "mrpPaise": 354900,
+          "pricePaise": 220038,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-081",
+      "title": "Aaroh Electric Kettle 81",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-081",
+          "size": null,
+          "color": null,
+          "mrpPaise": 358600,
+          "pricePaise": 225918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-082",
+      "title": "Kite Air Fryer 82",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-082",
+          "size": null,
+          "color": null,
+          "mrpPaise": 362300,
+          "pricePaise": 231872,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-083",
+      "title": "Saffron Ceiling Fan 83",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-083",
+          "size": null,
+          "color": null,
+          "mrpPaise": 366000,
+          "pricePaise": 237900,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-084",
+      "title": "Deccan Mixer Grinder 84",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-084",
+          "size": null,
+          "color": null,
+          "mrpPaise": 369700,
+          "pricePaise": 244002,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-085",
+      "title": "Northline Electric Kettle 85",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-085",
+          "size": null,
+          "color": null,
+          "mrpPaise": 373400,
+          "pricePaise": 250178,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-086",
+      "title": "Pixelbay Air Fryer 86",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-086",
+          "size": null,
+          "color": null,
+          "mrpPaise": 377100,
+          "pricePaise": 256428,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-087",
+      "title": "Urbanloom Ceiling Fan 87",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-087",
+          "size": null,
+          "color": null,
+          "mrpPaise": 380800,
+          "pricePaise": 262752,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-088",
+      "title": "Harvest Mixer Grinder 88",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-088",
+          "size": null,
+          "color": null,
+          "mrpPaise": 384500,
+          "pricePaise": 269150,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-089",
+      "title": "Playnest Electric Kettle 89",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-089",
+          "size": null,
+          "color": null,
+          "mrpPaise": 388200,
+          "pricePaise": 275622,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-090",
+      "title": "Nivaan Basics Air Fryer 90",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-090",
+          "size": null,
+          "color": null,
+          "mrpPaise": 391900,
+          "pricePaise": 282168,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-091",
+      "title": "Aaroh Ceiling Fan 91",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-091",
+          "size": null,
+          "color": null,
+          "mrpPaise": 395600,
+          "pricePaise": 288788,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-092",
+      "title": "Kite Mixer Grinder 92",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-092",
+          "size": null,
+          "color": null,
+          "mrpPaise": 399300,
+          "pricePaise": 295482,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-093",
+      "title": "Saffron Electric Kettle 93",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-093",
+          "size": null,
+          "color": null,
+          "mrpPaise": 403000,
+          "pricePaise": 302250,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-094",
+      "title": "Deccan Air Fryer 94",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-094",
+          "size": null,
+          "color": null,
+          "mrpPaise": 406700,
+          "pricePaise": 309092,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-095",
+      "title": "Northline Ceiling Fan 95",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-095",
+          "size": null,
+          "color": null,
+          "mrpPaise": 410400,
+          "pricePaise": 316008,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-096",
+      "title": "Pixelbay Mixer Grinder 96",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-096",
+          "size": null,
+          "color": null,
+          "mrpPaise": 414100,
+          "pricePaise": 322998,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-097",
+      "title": "Urbanloom Electric Kettle 97",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-097",
+          "size": null,
+          "color": null,
+          "mrpPaise": 417800,
+          "pricePaise": 330062,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-098",
+      "title": "Harvest Air Fryer 98",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-098",
+          "size": null,
+          "color": null,
+          "mrpPaise": 421500,
+          "pricePaise": 337200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-099",
+      "title": "Playnest Ceiling Fan 99",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-099",
+          "size": null,
+          "color": null,
+          "mrpPaise": 425200,
+          "pricePaise": 344412,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-100",
+      "title": "Nivaan Basics Mixer Grinder 100",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-100",
+          "size": null,
+          "color": null,
+          "mrpPaise": 428900,
+          "pricePaise": 265918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-101",
+      "title": "Aaroh Electric Kettle 101",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-101",
+          "size": null,
+          "color": null,
+          "mrpPaise": 432600,
+          "pricePaise": 272538,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-102",
+      "title": "Kite Air Fryer 102",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-102",
+          "size": null,
+          "color": null,
+          "mrpPaise": 436300,
+          "pricePaise": 279232,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-103",
+      "title": "Saffron Ceiling Fan 103",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-103",
+          "size": null,
+          "color": null,
+          "mrpPaise": 440000,
+          "pricePaise": 286000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-104",
+      "title": "Deccan Mixer Grinder 104",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-104",
+          "size": null,
+          "color": null,
+          "mrpPaise": 443700,
+          "pricePaise": 292842,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-105",
+      "title": "Northline Electric Kettle 105",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-105",
+          "size": null,
+          "color": null,
+          "mrpPaise": 447400,
+          "pricePaise": 299758,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-106",
+      "title": "Pixelbay Air Fryer 106",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-106",
+          "size": null,
+          "color": null,
+          "mrpPaise": 451100,
+          "pricePaise": 306748,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-107",
+      "title": "Urbanloom Ceiling Fan 107",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-107",
+          "size": null,
+          "color": null,
+          "mrpPaise": 454800,
+          "pricePaise": 313812,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-108",
+      "title": "Harvest Mixer Grinder 108",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-108",
+          "size": null,
+          "color": null,
+          "mrpPaise": 458500,
+          "pricePaise": 320950,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-109",
+      "title": "Playnest Electric Kettle 109",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-109",
+          "size": null,
+          "color": null,
+          "mrpPaise": 462200,
+          "pricePaise": 328162,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-110",
+      "title": "Nivaan Basics Air Fryer 110",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-110",
+          "size": null,
+          "color": null,
+          "mrpPaise": 465900,
+          "pricePaise": 335448,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-111",
+      "title": "Aaroh Ceiling Fan 111",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-111",
+          "size": null,
+          "color": null,
+          "mrpPaise": 469600,
+          "pricePaise": 342808,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-112",
+      "title": "Kite Mixer Grinder 112",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-112",
+          "size": null,
+          "color": null,
+          "mrpPaise": 473300,
+          "pricePaise": 350242,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-113",
+      "title": "Saffron Electric Kettle 113",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-113",
+          "size": null,
+          "color": null,
+          "mrpPaise": 477000,
+          "pricePaise": 357750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-114",
+      "title": "Deccan Air Fryer 114",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-114",
+          "size": null,
+          "color": null,
+          "mrpPaise": 480700,
+          "pricePaise": 365332,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-115",
+      "title": "Northline Ceiling Fan 115",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-115",
+          "size": null,
+          "color": null,
+          "mrpPaise": 484400,
+          "pricePaise": 372988,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-116",
+      "title": "Pixelbay Mixer Grinder 116",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-116",
+          "size": null,
+          "color": null,
+          "mrpPaise": 488100,
+          "pricePaise": 380718,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-117",
+      "title": "Urbanloom Electric Kettle 117",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-117",
+          "size": null,
+          "color": null,
+          "mrpPaise": 491800,
+          "pricePaise": 388522,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-118",
+      "title": "Harvest Air Fryer 118",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-118",
+          "size": null,
+          "color": null,
+          "mrpPaise": 495500,
+          "pricePaise": 396400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-119",
+      "title": "Playnest Ceiling Fan 119",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-119",
+          "size": null,
+          "color": null,
+          "mrpPaise": 499200,
+          "pricePaise": 404352,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-120",
+      "title": "Nivaan Basics Mixer Grinder 120",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-120",
+          "size": null,
+          "color": null,
+          "mrpPaise": 502900,
+          "pricePaise": 311798,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-121",
+      "title": "Aaroh Electric Kettle 121",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-121",
+          "size": null,
+          "color": null,
+          "mrpPaise": 506600,
+          "pricePaise": 319158,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-122",
+      "title": "Kite Air Fryer 122",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-122",
+          "size": null,
+          "color": null,
+          "mrpPaise": 510300,
+          "pricePaise": 326592,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-123",
+      "title": "Saffron Ceiling Fan 123",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-123",
+          "size": null,
+          "color": null,
+          "mrpPaise": 514000,
+          "pricePaise": 334100,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-124",
+      "title": "Deccan Mixer Grinder 124",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-124",
+          "size": null,
+          "color": null,
+          "mrpPaise": 517700,
+          "pricePaise": 341682,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-125",
+      "title": "Northline Electric Kettle 125",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-125",
+          "size": null,
+          "color": null,
+          "mrpPaise": 521400,
+          "pricePaise": 349338,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-126",
+      "title": "Pixelbay Air Fryer 126",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-126",
+          "size": null,
+          "color": null,
+          "mrpPaise": 525100,
+          "pricePaise": 357068,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-127",
+      "title": "Urbanloom Ceiling Fan 127",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-127",
+          "size": null,
+          "color": null,
+          "mrpPaise": 528800,
+          "pricePaise": 364872,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-128",
+      "title": "Harvest Mixer Grinder 128",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-128",
+          "size": null,
+          "color": null,
+          "mrpPaise": 532500,
+          "pricePaise": 372750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-129",
+      "title": "Playnest Electric Kettle 129",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-129",
+          "size": null,
+          "color": null,
+          "mrpPaise": 536200,
+          "pricePaise": 380702,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-130",
+      "title": "Nivaan Basics Air Fryer 130",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-130",
+          "size": null,
+          "color": null,
+          "mrpPaise": 539900,
+          "pricePaise": 388728,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-131",
+      "title": "Aaroh Ceiling Fan 131",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-131",
+          "size": null,
+          "color": null,
+          "mrpPaise": 543600,
+          "pricePaise": 396828,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-132",
+      "title": "Kite Mixer Grinder 132",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-132",
+          "size": null,
+          "color": null,
+          "mrpPaise": 547300,
+          "pricePaise": 405002,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-133",
+      "title": "Saffron Electric Kettle 133",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-133",
+          "size": null,
+          "color": null,
+          "mrpPaise": 551000,
+          "pricePaise": 413250,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-134",
+      "title": "Deccan Air Fryer 134",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-134",
+          "size": null,
+          "color": null,
+          "mrpPaise": 554700,
+          "pricePaise": 421572,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-135",
+      "title": "Northline Ceiling Fan 135",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-135",
+          "size": null,
+          "color": null,
+          "mrpPaise": 558400,
+          "pricePaise": 429968,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-136",
+      "title": "Pixelbay Mixer Grinder 136",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-136",
+          "size": null,
+          "color": null,
+          "mrpPaise": 562100,
+          "pricePaise": 438438,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-137",
+      "title": "Urbanloom Electric Kettle 137",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-137",
+          "size": null,
+          "color": null,
+          "mrpPaise": 565800,
+          "pricePaise": 446982,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-138",
+      "title": "Harvest Air Fryer 138",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-138",
+          "size": null,
+          "color": null,
+          "mrpPaise": 569500,
+          "pricePaise": 455600,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-139",
+      "title": "Playnest Ceiling Fan 139",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-139",
+          "size": null,
+          "color": null,
+          "mrpPaise": 573200,
+          "pricePaise": 464292,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-140",
+      "title": "Nivaan Basics Mixer Grinder 140",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-140",
+          "size": null,
+          "color": null,
+          "mrpPaise": 576900,
+          "pricePaise": 357678,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-141",
+      "title": "Aaroh Electric Kettle 141",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-141",
+          "size": null,
+          "color": null,
+          "mrpPaise": 580600,
+          "pricePaise": 365778,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-142",
+      "title": "Kite Air Fryer 142",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Kite Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-142",
+          "size": null,
+          "color": null,
+          "mrpPaise": 584300,
+          "pricePaise": 373952,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-143",
+      "title": "Saffron Ceiling Fan 143",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-143",
+          "size": null,
+          "color": null,
+          "mrpPaise": 588000,
+          "pricePaise": 382200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-144",
+      "title": "Deccan Mixer Grinder 144",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-144",
+          "size": null,
+          "color": null,
+          "mrpPaise": 591700,
+          "pricePaise": 390522,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-145",
+      "title": "Northline Electric Kettle 145",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-145",
+          "size": null,
+          "color": null,
+          "mrpPaise": 595400,
+          "pricePaise": 398918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-146",
+      "title": "Pixelbay Air Fryer 146",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-146",
+          "size": null,
+          "color": null,
+          "mrpPaise": 599100,
+          "pricePaise": 407388,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-147",
+      "title": "Urbanloom Ceiling Fan 147",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-147",
+          "size": null,
+          "color": null,
+          "mrpPaise": 602800,
+          "pricePaise": 415932,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-148",
+      "title": "Harvest Mixer Grinder 148",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-148",
+          "size": null,
+          "color": null,
+          "mrpPaise": 606500,
+          "pricePaise": 424550,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-149",
+      "title": "Playnest Electric Kettle 149",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-149",
+          "size": null,
+          "color": null,
+          "mrpPaise": 610200,
+          "pricePaise": 433242,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-150",
+      "title": "Nivaan Basics Air Fryer 150",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-150",
+          "size": null,
+          "color": null,
+          "mrpPaise": 613900,
+          "pricePaise": 442008,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-151",
+      "title": "Aaroh Ceiling Fan 151",
+      "brand": "Aaroh",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-151",
+          "size": null,
+          "color": null,
+          "mrpPaise": 617600,
+          "pricePaise": 450848,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-152",
+      "title": "Kite Mixer Grinder 152",
+      "brand": "Kite",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-152",
+          "size": null,
+          "color": null,
+          "mrpPaise": 621300,
+          "pricePaise": 459762,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-153",
+      "title": "Saffron Electric Kettle 153",
+      "brand": "Saffron",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-153",
+          "size": null,
+          "color": null,
+          "mrpPaise": 625000,
+          "pricePaise": 468750,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-154",
+      "title": "Deccan Air Fryer 154",
+      "brand": "Deccan",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-154",
+          "size": null,
+          "color": null,
+          "mrpPaise": 628700,
+          "pricePaise": 477812,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-155",
+      "title": "Northline Ceiling Fan 155",
+      "brand": "Northline",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-155",
+          "size": null,
+          "color": null,
+          "mrpPaise": 632400,
+          "pricePaise": 486948,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-156",
+      "title": "Pixelbay Mixer Grinder 156",
+      "brand": "Pixelbay",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-156",
+          "size": null,
+          "color": null,
+          "mrpPaise": 636100,
+          "pricePaise": 496158,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-157",
+      "title": "Urbanloom Electric Kettle 157",
+      "brand": "Urbanloom",
+      "categorySlug": "appliances",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Electric Kettle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-157",
+          "size": null,
+          "color": null,
+          "mrpPaise": 639800,
+          "pricePaise": 505442,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-158",
+      "title": "Harvest Air Fryer 158",
+      "brand": "Harvest",
+      "categorySlug": "appliances",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Air Fryer for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-158",
+          "size": null,
+          "color": null,
+          "mrpPaise": 643500,
+          "pricePaise": 514800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-159",
+      "title": "Playnest Ceiling Fan 159",
+      "brand": "Playnest",
+      "categorySlug": "appliances",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Ceiling Fan for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-159",
+          "size": null,
+          "color": null,
+          "mrpPaise": 647200,
+          "pricePaise": 524232,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "appliances-160",
+      "title": "Nivaan Basics Mixer Grinder 160",
+      "brand": "Nivaan Basics",
+      "categorySlug": "appliances",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Mixer Grinder for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "appliances",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/appliances-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "APPLIANCES-160",
+          "size": null,
+          "color": null,
+          "mrpPaise": 650900,
+          "pricePaise": 403558,
+          "stock": 12
+        }
+      ]
+    }
+  ]
+}

@@ -40,8 +40,8 @@ Optional full stack: `docker compose up -d` for Postgres and Redis.
 
 ## Demo accounts
 
-| Role | Email | Password |
-| --- | --- | --- |
+| Role  | Email              | Password    |
+| ----- | ------------------ | ----------- |
 | Admin | admin@nivaan.local | Market#2026 |
 
 Seller and shopper accounts are added when the catalog seed lands.
@@ -63,12 +63,12 @@ JSON is the primary catalog format. Seed files live in `data/catalog/` and load 
 
 ## Scripts
 
-| Command | Purpose |
-| --- | --- |
-| `pnpm dev` | Dev server |
-| `pnpm lint` | ESLint |
-| `pnpm format` | Prettier |
-| `pnpm typecheck` | TypeScript |
-| `pnpm test` | Vitest |
-| `pnpm build` | Production build |
-| `pnpm db:reset` | Migrate and seed |
+| Command          | Purpose          |
+| ---------------- | ---------------- |
+| `pnpm dev`       | Dev server       |
+| `pnpm lint`      | ESLint           |
+| `pnpm format`    | Prettier         |
+| `pnpm typecheck` | TypeScript       |
+| `pnpm test`      | Vitest           |
+| `pnpm build`     | Production build |
+| `pnpm db:reset`  | Migrate and seed |

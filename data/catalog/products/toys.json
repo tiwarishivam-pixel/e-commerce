@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "toys-001",
+      "title": "Northline Puzzle 1",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-001",
+          "size": null,
+          "color": null,
+          "mrpPaise": 57200,
+          "pricePaise": 36036,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-002",
+      "title": "Pixelbay Remote Car 2",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-002",
+          "size": null,
+          "color": null,
+          "mrpPaise": 60900,
+          "pricePaise": 38976,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-003",
+      "title": "Urbanloom Soft Toy 3",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-003",
+          "size": null,
+          "color": null,
+          "mrpPaise": 64600,
+          "pricePaise": 41990,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-004",
+      "title": "Harvest Building Blocks 4",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-004",
+          "size": null,
+          "color": null,
+          "mrpPaise": 68300,
+          "pricePaise": 45078,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-005",
+      "title": "Playnest Puzzle 5",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-005",
+          "size": null,
+          "color": null,
+          "mrpPaise": 72000,
+          "pricePaise": 48240,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-006",
+      "title": "Nivaan Basics Remote Car 6",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-006",
+          "size": null,
+          "color": null,
+          "mrpPaise": 75700,
+          "pricePaise": 51476,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-007",
+      "title": "Aaroh Soft Toy 7",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-007",
+          "size": null,
+          "color": null,
+          "mrpPaise": 79400,
+          "pricePaise": 54786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-008",
+      "title": "Kite Building Blocks 8",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-008",
+          "size": null,
+          "color": null,
+          "mrpPaise": 83100,
+          "pricePaise": 58170,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-009",
+      "title": "Saffron Puzzle 9",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-009",
+          "size": null,
+          "color": null,
+          "mrpPaise": 86800,
+          "pricePaise": 61628,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-010",
+      "title": "Deccan Remote Car 10",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-010",
+          "size": null,
+          "color": null,
+          "mrpPaise": 90500,
+          "pricePaise": 65160,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-011",
+      "title": "Northline Soft Toy 11",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-011",
+          "size": null,
+          "color": null,
+          "mrpPaise": 94200,
+          "pricePaise": 68766,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-012",
+      "title": "Pixelbay Building Blocks 12",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-012",
+          "size": null,
+          "color": null,
+          "mrpPaise": 97900,
+          "pricePaise": 72446,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-013",
+      "title": "Urbanloom Puzzle 13",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-013",
+          "size": null,
+          "color": null,
+          "mrpPaise": 101600,
+          "pricePaise": 76200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-014",
+      "title": "Harvest Remote Car 14",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-014",
+          "size": null,
+          "color": null,
+          "mrpPaise": 105300,
+          "pricePaise": 80028,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-015",
+      "title": "Playnest Soft Toy 15",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-015",
+          "size": null,
+          "color": null,
+          "mrpPaise": 109000,
+          "pricePaise": 83930,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-016",
+      "title": "Nivaan Basics Building Blocks 16",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-016",
+          "size": null,
+          "color": null,
+          "mrpPaise": 112700,
+          "pricePaise": 87906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-017",
+      "title": "Aaroh Puzzle 17",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-017",
+          "size": null,
+          "color": null,
+          "mrpPaise": 116400,
+          "pricePaise": 91956,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-018",
+      "title": "Kite Remote Car 18",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-018",
+          "size": null,
+          "color": null,
+          "mrpPaise": 120100,
+          "pricePaise": 96080,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-019",
+      "title": "Saffron Soft Toy 19",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-019",
+          "size": null,
+          "color": null,
+          "mrpPaise": 123800,
+          "pricePaise": 100278,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-020",
+      "title": "Deccan Building Blocks 20",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-020",
+          "size": null,
+          "color": null,
+          "mrpPaise": 127500,
+          "pricePaise": 79050,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-021",
+      "title": "Northline Puzzle 21",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-021",
+          "size": null,
+          "color": null,
+          "mrpPaise": 131200,
+          "pricePaise": 82656,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-022",
+      "title": "Pixelbay Remote Car 22",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-022",
+          "size": null,
+          "color": null,
+          "mrpPaise": 134900,
+          "pricePaise": 86336,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-023",
+      "title": "Urbanloom Soft Toy 23",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-023",
+          "size": null,
+          "color": null,
+          "mrpPaise": 138600,
+          "pricePaise": 90090,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-024",
+      "title": "Harvest Building Blocks 24",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-024",
+          "size": null,
+          "color": null,
+          "mrpPaise": 142300,
+          "pricePaise": 93918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-025",
+      "title": "Playnest Puzzle 25",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-025",
+          "size": null,
+          "color": null,
+          "mrpPaise": 146000,
+          "pricePaise": 97820,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-026",
+      "title": "Nivaan Basics Remote Car 26",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-026",
+          "size": null,
+          "color": null,
+          "mrpPaise": 149700,
+          "pricePaise": 101796,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-027",
+      "title": "Aaroh Soft Toy 27",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-027",
+          "size": null,
+          "color": null,
+          "mrpPaise": 153400,
+          "pricePaise": 105846,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-028",
+      "title": "Kite Building Blocks 28",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-028",
+          "size": null,
+          "color": null,
+          "mrpPaise": 157100,
+          "pricePaise": 109970,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-029",
+      "title": "Saffron Puzzle 29",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-029",
+          "size": null,
+          "color": null,
+          "mrpPaise": 160800,
+          "pricePaise": 114168,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-030",
+      "title": "Deccan Remote Car 30",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-030",
+          "size": null,
+          "color": null,
+          "mrpPaise": 164500,
+          "pricePaise": 118440,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-031",
+      "title": "Northline Soft Toy 31",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-031",
+          "size": null,
+          "color": null,
+          "mrpPaise": 168200,
+          "pricePaise": 122786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-032",
+      "title": "Pixelbay Building Blocks 32",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-032",
+          "size": null,
+          "color": null,
+          "mrpPaise": 171900,
+          "pricePaise": 127206,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-033",
+      "title": "Urbanloom Puzzle 33",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-033",
+          "size": null,
+          "color": null,
+          "mrpPaise": 175600,
+          "pricePaise": 131700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-034",
+      "title": "Harvest Remote Car 34",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-034",
+          "size": null,
+          "color": null,
+          "mrpPaise": 179300,
+          "pricePaise": 136268,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-035",
+      "title": "Playnest Soft Toy 35",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-035",
+          "size": null,
+          "color": null,
+          "mrpPaise": 183000,
+          "pricePaise": 140910,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-036",
+      "title": "Nivaan Basics Building Blocks 36",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-036",
+          "size": null,
+          "color": null,
+          "mrpPaise": 186700,
+          "pricePaise": 145626,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-037",
+      "title": "Aaroh Puzzle 37",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-037",
+          "size": null,
+          "color": null,
+          "mrpPaise": 190400,
+          "pricePaise": 150416,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-038",
+      "title": "Kite Remote Car 38",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-038",
+          "size": null,
+          "color": null,
+          "mrpPaise": 194100,
+          "pricePaise": 155280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-039",
+      "title": "Saffron Soft Toy 39",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-039",
+          "size": null,
+          "color": null,
+          "mrpPaise": 197800,
+          "pricePaise": 160218,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-040",
+      "title": "Deccan Building Blocks 40",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-040",
+          "size": null,
+          "color": null,
+          "mrpPaise": 201500,
+          "pricePaise": 124930,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-041",
+      "title": "Northline Puzzle 41",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-041",
+          "size": null,
+          "color": null,
+          "mrpPaise": 205200,
+          "pricePaise": 129276,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-042",
+      "title": "Pixelbay Remote Car 42",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-042",
+          "size": null,
+          "color": null,
+          "mrpPaise": 208900,
+          "pricePaise": 133696,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-043",
+      "title": "Urbanloom Soft Toy 43",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-043",
+          "size": null,
+          "color": null,
+          "mrpPaise": 212600,
+          "pricePaise": 138190,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-044",
+      "title": "Harvest Building Blocks 44",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-044",
+          "size": null,
+          "color": null,
+          "mrpPaise": 216300,
+          "pricePaise": 142758,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-045",
+      "title": "Playnest Puzzle 45",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-045",
+          "size": null,
+          "color": null,
+          "mrpPaise": 220000,
+          "pricePaise": 147400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-046",
+      "title": "Nivaan Basics Remote Car 46",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-046",
+          "size": null,
+          "color": null,
+          "mrpPaise": 223700,
+          "pricePaise": 152116,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-047",
+      "title": "Aaroh Soft Toy 47",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-047",
+          "size": null,
+          "color": null,
+          "mrpPaise": 227400,
+          "pricePaise": 156906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-048",
+      "title": "Kite Building Blocks 48",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-048",
+          "size": null,
+          "color": null,
+          "mrpPaise": 231100,
+          "pricePaise": 161770,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-049",
+      "title": "Saffron Puzzle 49",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-049",
+          "size": null,
+          "color": null,
+          "mrpPaise": 234800,
+          "pricePaise": 166708,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-050",
+      "title": "Deccan Remote Car 50",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-050",
+          "size": null,
+          "color": null,
+          "mrpPaise": 238500,
+          "pricePaise": 171720,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-051",
+      "title": "Northline Soft Toy 51",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-051",
+          "size": null,
+          "color": null,
+          "mrpPaise": 242200,
+          "pricePaise": 176806,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-052",
+      "title": "Pixelbay Building Blocks 52",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-052",
+          "size": null,
+          "color": null,
+          "mrpPaise": 245900,
+          "pricePaise": 181966,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-053",
+      "title": "Urbanloom Puzzle 53",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-053",
+          "size": null,
+          "color": null,
+          "mrpPaise": 249600,
+          "pricePaise": 187200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-054",
+      "title": "Harvest Remote Car 54",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-054",
+          "size": null,
+          "color": null,
+          "mrpPaise": 253300,
+          "pricePaise": 192508,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-055",
+      "title": "Playnest Soft Toy 55",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-055",
+          "size": null,
+          "color": null,
+          "mrpPaise": 257000,
+          "pricePaise": 197890,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-056",
+      "title": "Nivaan Basics Building Blocks 56",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-056",
+          "size": null,
+          "color": null,
+          "mrpPaise": 260700,
+          "pricePaise": 203346,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-057",
+      "title": "Aaroh Puzzle 57",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-057",
+          "size": null,
+          "color": null,
+          "mrpPaise": 264400,
+          "pricePaise": 208876,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-058",
+      "title": "Kite Remote Car 58",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-058",
+          "size": null,
+          "color": null,
+          "mrpPaise": 268100,
+          "pricePaise": 214480,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-059",
+      "title": "Saffron Soft Toy 59",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-059",
+          "size": null,
+          "color": null,
+          "mrpPaise": 271800,
+          "pricePaise": 220158,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-060",
+      "title": "Deccan Building Blocks 60",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-060",
+          "size": null,
+          "color": null,
+          "mrpPaise": 275500,
+          "pricePaise": 170810,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-061",
+      "title": "Northline Puzzle 61",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-061",
+          "size": null,
+          "color": null,
+          "mrpPaise": 279200,
+          "pricePaise": 175896,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-062",
+      "title": "Pixelbay Remote Car 62",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-062",
+          "size": null,
+          "color": null,
+          "mrpPaise": 282900,
+          "pricePaise": 181056,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-063",
+      "title": "Urbanloom Soft Toy 63",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-063",
+          "size": null,
+          "color": null,
+          "mrpPaise": 286600,
+          "pricePaise": 186290,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-064",
+      "title": "Harvest Building Blocks 64",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-064",
+          "size": null,
+          "color": null,
+          "mrpPaise": 290300,
+          "pricePaise": 191598,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-065",
+      "title": "Playnest Puzzle 65",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-065",
+          "size": null,
+          "color": null,
+          "mrpPaise": 294000,
+          "pricePaise": 196980,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-066",
+      "title": "Nivaan Basics Remote Car 66",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-066",
+          "size": null,
+          "color": null,
+          "mrpPaise": 297700,
+          "pricePaise": 202436,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-067",
+      "title": "Aaroh Soft Toy 67",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-067",
+          "size": null,
+          "color": null,
+          "mrpPaise": 301400,
+          "pricePaise": 207966,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-068",
+      "title": "Kite Building Blocks 68",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-068",
+          "size": null,
+          "color": null,
+          "mrpPaise": 305100,
+          "pricePaise": 213570,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-069",
+      "title": "Saffron Puzzle 69",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-069",
+          "size": null,
+          "color": null,
+          "mrpPaise": 308800,
+          "pricePaise": 219248,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-070",
+      "title": "Deccan Remote Car 70",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-070",
+          "size": null,
+          "color": null,
+          "mrpPaise": 312500,
+          "pricePaise": 225000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-071",
+      "title": "Northline Soft Toy 71",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-071",
+          "size": null,
+          "color": null,
+          "mrpPaise": 316200,
+          "pricePaise": 230826,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-072",
+      "title": "Pixelbay Building Blocks 72",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-072",
+          "size": null,
+          "color": null,
+          "mrpPaise": 319900,
+          "pricePaise": 236726,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-073",
+      "title": "Urbanloom Puzzle 73",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-073",
+          "size": null,
+          "color": null,
+          "mrpPaise": 323600,
+          "pricePaise": 242700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-074",
+      "title": "Harvest Remote Car 74",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-074",
+          "size": null,
+          "color": null,
+          "mrpPaise": 327300,
+          "pricePaise": 248748,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-075",
+      "title": "Playnest Soft Toy 75",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-075",
+          "size": null,
+          "color": null,
+          "mrpPaise": 331000,
+          "pricePaise": 254870,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-076",
+      "title": "Nivaan Basics Building Blocks 76",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-076",
+          "size": null,
+          "color": null,
+          "mrpPaise": 334700,
+          "pricePaise": 261066,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-077",
+      "title": "Aaroh Puzzle 77",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-077",
+          "size": null,
+          "color": null,
+          "mrpPaise": 338400,
+          "pricePaise": 267336,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-078",
+      "title": "Kite Remote Car 78",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-078",
+          "size": null,
+          "color": null,
+          "mrpPaise": 342100,
+          "pricePaise": 273680,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-079",
+      "title": "Saffron Soft Toy 79",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-079",
+          "size": null,
+          "color": null,
+          "mrpPaise": 345800,
+          "pricePaise": 280098,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-080",
+      "title": "Deccan Building Blocks 80",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-080",
+          "size": null,
+          "color": null,
+          "mrpPaise": 349500,
+          "pricePaise": 216690,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-081",
+      "title": "Northline Puzzle 81",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-081",
+          "size": null,
+          "color": null,
+          "mrpPaise": 353200,
+          "pricePaise": 222516,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-082",
+      "title": "Pixelbay Remote Car 82",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-082",
+          "size": null,
+          "color": null,
+          "mrpPaise": 356900,
+          "pricePaise": 228416,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-083",
+      "title": "Urbanloom Soft Toy 83",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-083",
+          "size": null,
+          "color": null,
+          "mrpPaise": 360600,
+          "pricePaise": 234390,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-084",
+      "title": "Harvest Building Blocks 84",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-084",
+          "size": null,
+          "color": null,
+          "mrpPaise": 364300,
+          "pricePaise": 240438,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-085",
+      "title": "Playnest Puzzle 85",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-085",
+          "size": null,
+          "color": null,
+          "mrpPaise": 368000,
+          "pricePaise": 246560,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-086",
+      "title": "Nivaan Basics Remote Car 86",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-086",
+          "size": null,
+          "color": null,
+          "mrpPaise": 371700,
+          "pricePaise": 252756,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-087",
+      "title": "Aaroh Soft Toy 87",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-087",
+          "size": null,
+          "color": null,
+          "mrpPaise": 375400,
+          "pricePaise": 259026,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-088",
+      "title": "Kite Building Blocks 88",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-088",
+          "size": null,
+          "color": null,
+          "mrpPaise": 379100,
+          "pricePaise": 265370,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-089",
+      "title": "Saffron Puzzle 89",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-089",
+          "size": null,
+          "color": null,
+          "mrpPaise": 382800,
+          "pricePaise": 271788,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-090",
+      "title": "Deccan Remote Car 90",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-090",
+          "size": null,
+          "color": null,
+          "mrpPaise": 386500,
+          "pricePaise": 278280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-091",
+      "title": "Northline Soft Toy 91",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-091",
+          "size": null,
+          "color": null,
+          "mrpPaise": 390200,
+          "pricePaise": 284846,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-092",
+      "title": "Pixelbay Building Blocks 92",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-092",
+          "size": null,
+          "color": null,
+          "mrpPaise": 393900,
+          "pricePaise": 291486,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-093",
+      "title": "Urbanloom Puzzle 93",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-093",
+          "size": null,
+          "color": null,
+          "mrpPaise": 397600,
+          "pricePaise": 298200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-094",
+      "title": "Harvest Remote Car 94",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-094",
+          "size": null,
+          "color": null,
+          "mrpPaise": 401300,
+          "pricePaise": 304988,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-095",
+      "title": "Playnest Soft Toy 95",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-095",
+          "size": null,
+          "color": null,
+          "mrpPaise": 405000,
+          "pricePaise": 311850,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-096",
+      "title": "Nivaan Basics Building Blocks 96",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-096",
+          "size": null,
+          "color": null,
+          "mrpPaise": 408700,
+          "pricePaise": 318786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-097",
+      "title": "Aaroh Puzzle 97",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-097",
+          "size": null,
+          "color": null,
+          "mrpPaise": 412400,
+          "pricePaise": 325796,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-098",
+      "title": "Kite Remote Car 98",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-098",
+          "size": null,
+          "color": null,
+          "mrpPaise": 416100,
+          "pricePaise": 332880,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-099",
+      "title": "Saffron Soft Toy 99",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-099",
+          "size": null,
+          "color": null,
+          "mrpPaise": 419800,
+          "pricePaise": 340038,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-100",
+      "title": "Deccan Building Blocks 100",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-100",
+          "size": null,
+          "color": null,
+          "mrpPaise": 423500,
+          "pricePaise": 262570,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-101",
+      "title": "Northline Puzzle 101",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-101",
+          "size": null,
+          "color": null,
+          "mrpPaise": 427200,
+          "pricePaise": 269136,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-102",
+      "title": "Pixelbay Remote Car 102",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-102",
+          "size": null,
+          "color": null,
+          "mrpPaise": 430900,
+          "pricePaise": 275776,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-103",
+      "title": "Urbanloom Soft Toy 103",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-103",
+          "size": null,
+          "color": null,
+          "mrpPaise": 434600,
+          "pricePaise": 282490,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-104",
+      "title": "Harvest Building Blocks 104",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-104",
+          "size": null,
+          "color": null,
+          "mrpPaise": 438300,
+          "pricePaise": 289278,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-105",
+      "title": "Playnest Puzzle 105",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-105",
+          "size": null,
+          "color": null,
+          "mrpPaise": 442000,
+          "pricePaise": 296140,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-106",
+      "title": "Nivaan Basics Remote Car 106",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-106",
+          "size": null,
+          "color": null,
+          "mrpPaise": 445700,
+          "pricePaise": 303076,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-107",
+      "title": "Aaroh Soft Toy 107",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-107",
+          "size": null,
+          "color": null,
+          "mrpPaise": 449400,
+          "pricePaise": 310086,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-108",
+      "title": "Kite Building Blocks 108",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-108",
+          "size": null,
+          "color": null,
+          "mrpPaise": 453100,
+          "pricePaise": 317170,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-109",
+      "title": "Saffron Puzzle 109",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-109",
+          "size": null,
+          "color": null,
+          "mrpPaise": 456800,
+          "pricePaise": 324328,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-110",
+      "title": "Deccan Remote Car 110",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-110",
+          "size": null,
+          "color": null,
+          "mrpPaise": 460500,
+          "pricePaise": 331560,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-111",
+      "title": "Northline Soft Toy 111",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-111",
+          "size": null,
+          "color": null,
+          "mrpPaise": 464200,
+          "pricePaise": 338866,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-112",
+      "title": "Pixelbay Building Blocks 112",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-112",
+          "size": null,
+          "color": null,
+          "mrpPaise": 467900,
+          "pricePaise": 346246,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-113",
+      "title": "Urbanloom Puzzle 113",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-113",
+          "size": null,
+          "color": null,
+          "mrpPaise": 471600,
+          "pricePaise": 353700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-114",
+      "title": "Harvest Remote Car 114",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-114",
+          "size": null,
+          "color": null,
+          "mrpPaise": 475300,
+          "pricePaise": 361228,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-115",
+      "title": "Playnest Soft Toy 115",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-115",
+          "size": null,
+          "color": null,
+          "mrpPaise": 479000,
+          "pricePaise": 368830,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-116",
+      "title": "Nivaan Basics Building Blocks 116",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-116",
+          "size": null,
+          "color": null,
+          "mrpPaise": 482700,
+          "pricePaise": 376506,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-117",
+      "title": "Aaroh Puzzle 117",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-117",
+          "size": null,
+          "color": null,
+          "mrpPaise": 486400,
+          "pricePaise": 384256,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-118",
+      "title": "Kite Remote Car 118",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-118",
+          "size": null,
+          "color": null,
+          "mrpPaise": 490100,
+          "pricePaise": 392080,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-119",
+      "title": "Saffron Soft Toy 119",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-119",
+          "size": null,
+          "color": null,
+          "mrpPaise": 493800,
+          "pricePaise": 399978,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-120",
+      "title": "Deccan Building Blocks 120",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-120",
+          "size": null,
+          "color": null,
+          "mrpPaise": 497500,
+          "pricePaise": 308450,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-121",
+      "title": "Northline Puzzle 121",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-121",
+          "size": null,
+          "color": null,
+          "mrpPaise": 501200,
+          "pricePaise": 315756,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-122",
+      "title": "Pixelbay Remote Car 122",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-122",
+          "size": null,
+          "color": null,
+          "mrpPaise": 504900,
+          "pricePaise": 323136,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-123",
+      "title": "Urbanloom Soft Toy 123",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-123",
+          "size": null,
+          "color": null,
+          "mrpPaise": 508600,
+          "pricePaise": 330590,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-124",
+      "title": "Harvest Building Blocks 124",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-124",
+          "size": null,
+          "color": null,
+          "mrpPaise": 512300,
+          "pricePaise": 338118,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-125",
+      "title": "Playnest Puzzle 125",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-125",
+          "size": null,
+          "color": null,
+          "mrpPaise": 516000,
+          "pricePaise": 345720,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-126",
+      "title": "Nivaan Basics Remote Car 126",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-126",
+          "size": null,
+          "color": null,
+          "mrpPaise": 519700,
+          "pricePaise": 353396,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-127",
+      "title": "Aaroh Soft Toy 127",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-127",
+          "size": null,
+          "color": null,
+          "mrpPaise": 523400,
+          "pricePaise": 361146,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-128",
+      "title": "Kite Building Blocks 128",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-128",
+          "size": null,
+          "color": null,
+          "mrpPaise": 527100,
+          "pricePaise": 368970,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-129",
+      "title": "Saffron Puzzle 129",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-129",
+          "size": null,
+          "color": null,
+          "mrpPaise": 530800,
+          "pricePaise": 376868,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-130",
+      "title": "Deccan Remote Car 130",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-130",
+          "size": null,
+          "color": null,
+          "mrpPaise": 534500,
+          "pricePaise": 384840,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-131",
+      "title": "Northline Soft Toy 131",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-131",
+          "size": null,
+          "color": null,
+          "mrpPaise": 538200,
+          "pricePaise": 392886,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-132",
+      "title": "Pixelbay Building Blocks 132",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-132",
+          "size": null,
+          "color": null,
+          "mrpPaise": 541900,
+          "pricePaise": 401006,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-133",
+      "title": "Urbanloom Puzzle 133",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-133",
+          "size": null,
+          "color": null,
+          "mrpPaise": 545600,
+          "pricePaise": 409200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-134",
+      "title": "Harvest Remote Car 134",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-134",
+          "size": null,
+          "color": null,
+          "mrpPaise": 549300,
+          "pricePaise": 417468,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-135",
+      "title": "Playnest Soft Toy 135",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-135",
+          "size": null,
+          "color": null,
+          "mrpPaise": 553000,
+          "pricePaise": 425810,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-136",
+      "title": "Nivaan Basics Building Blocks 136",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-136",
+          "size": null,
+          "color": null,
+          "mrpPaise": 556700,
+          "pricePaise": 434226,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-137",
+      "title": "Aaroh Puzzle 137",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-137",
+          "size": null,
+          "color": null,
+          "mrpPaise": 560400,
+          "pricePaise": 442716,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-138",
+      "title": "Kite Remote Car 138",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-138",
+          "size": null,
+          "color": null,
+          "mrpPaise": 564100,
+          "pricePaise": 451280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-139",
+      "title": "Saffron Soft Toy 139",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-139",
+          "size": null,
+          "color": null,
+          "mrpPaise": 567800,
+          "pricePaise": 459918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-140",
+      "title": "Deccan Building Blocks 140",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-140",
+          "size": null,
+          "color": null,
+          "mrpPaise": 571500,
+          "pricePaise": 354330,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-141",
+      "title": "Northline Puzzle 141",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-141",
+          "size": null,
+          "color": null,
+          "mrpPaise": 575200,
+          "pricePaise": 362376,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-142",
+      "title": "Pixelbay Remote Car 142",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-142",
+          "size": null,
+          "color": null,
+          "mrpPaise": 578900,
+          "pricePaise": 370496,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-143",
+      "title": "Urbanloom Soft Toy 143",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-143",
+          "size": null,
+          "color": null,
+          "mrpPaise": 582600,
+          "pricePaise": 378690,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-144",
+      "title": "Harvest Building Blocks 144",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-144",
+          "size": null,
+          "color": null,
+          "mrpPaise": 586300,
+          "pricePaise": 386958,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-145",
+      "title": "Playnest Puzzle 145",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-145",
+          "size": null,
+          "color": null,
+          "mrpPaise": 590000,
+          "pricePaise": 395300,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-146",
+      "title": "Nivaan Basics Remote Car 146",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-146",
+          "size": null,
+          "color": null,
+          "mrpPaise": 593700,
+          "pricePaise": 403716,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-147",
+      "title": "Aaroh Soft Toy 147",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-147",
+          "size": null,
+          "color": null,
+          "mrpPaise": 597400,
+          "pricePaise": 412206,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-148",
+      "title": "Kite Building Blocks 148",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-148",
+          "size": null,
+          "color": null,
+          "mrpPaise": 601100,
+          "pricePaise": 420770,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-149",
+      "title": "Saffron Puzzle 149",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-149",
+          "size": null,
+          "color": null,
+          "mrpPaise": 604800,
+          "pricePaise": 429408,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-150",
+      "title": "Deccan Remote Car 150",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-150",
+          "size": null,
+          "color": null,
+          "mrpPaise": 608500,
+          "pricePaise": 438120,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-151",
+      "title": "Northline Soft Toy 151",
+      "brand": "Northline",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-151",
+          "size": null,
+          "color": null,
+          "mrpPaise": 612200,
+          "pricePaise": 446906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-152",
+      "title": "Pixelbay Building Blocks 152",
+      "brand": "Pixelbay",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-152",
+          "size": null,
+          "color": null,
+          "mrpPaise": 615900,
+          "pricePaise": 455766,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-153",
+      "title": "Urbanloom Puzzle 153",
+      "brand": "Urbanloom",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-153",
+          "size": null,
+          "color": null,
+          "mrpPaise": 619600,
+          "pricePaise": 464700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-154",
+      "title": "Harvest Remote Car 154",
+      "brand": "Harvest",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-154",
+          "size": null,
+          "color": null,
+          "mrpPaise": 623300,
+          "pricePaise": 473708,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-155",
+      "title": "Playnest Soft Toy 155",
+      "brand": "Playnest",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-155",
+          "size": null,
+          "color": null,
+          "mrpPaise": 627000,
+          "pricePaise": 482790,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-156",
+      "title": "Nivaan Basics Building Blocks 156",
+      "brand": "Nivaan Basics",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-156",
+          "size": null,
+          "color": null,
+          "mrpPaise": 630700,
+          "pricePaise": 491946,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-157",
+      "title": "Aaroh Puzzle 157",
+      "brand": "Aaroh",
+      "categorySlug": "toys",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Puzzle for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-157",
+          "size": null,
+          "color": null,
+          "mrpPaise": 634400,
+          "pricePaise": 501176,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-158",
+      "title": "Kite Remote Car 158",
+      "brand": "Kite",
+      "categorySlug": "toys",
+      "sellerSlug": "northline-store",
+      "description": "Kite Remote Car for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-158",
+          "size": null,
+          "color": null,
+          "mrpPaise": 638100,
+          "pricePaise": 510480,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-159",
+      "title": "Saffron Soft Toy 159",
+      "brand": "Saffron",
+      "categorySlug": "toys",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Soft Toy for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-159",
+          "size": null,
+          "color": null,
+          "mrpPaise": 641800,
+          "pricePaise": 519858,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "toys-160",
+      "title": "Deccan Building Blocks 160",
+      "brand": "Deccan",
+      "categorySlug": "toys",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Building Blocks for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "toys",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/toys-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "TOYS-160",
+          "size": null,
+          "color": null,
+          "mrpPaise": 645500,
+          "pricePaise": 400210,
+          "stock": 12
+        }
+      ]
+    }
+  ]
+}

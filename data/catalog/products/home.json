@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "home-001",
+      "title": "Northline Table Lamp 1",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-001",
+          "size": null,
+          "color": null,
+          "mrpPaise": 57200,
+          "pricePaise": 36036,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-002",
+      "title": "Pixelbay Storage Box 2",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-002",
+          "size": null,
+          "color": null,
+          "mrpPaise": 60900,
+          "pricePaise": 38976,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-003",
+      "title": "Urbanloom Cushion Cover 3",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-003",
+          "size": null,
+          "color": null,
+          "mrpPaise": 64600,
+          "pricePaise": 41990,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-004",
+      "title": "Harvest Bedsheet Set 4",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-004",
+          "size": null,
+          "color": null,
+          "mrpPaise": 68300,
+          "pricePaise": 45078,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-005",
+      "title": "Playnest Table Lamp 5",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-005",
+          "size": null,
+          "color": null,
+          "mrpPaise": 72000,
+          "pricePaise": 48240,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-006",
+      "title": "Nivaan Basics Storage Box 6",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-006",
+          "size": null,
+          "color": null,
+          "mrpPaise": 75700,
+          "pricePaise": 51476,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-007",
+      "title": "Aaroh Cushion Cover 7",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-007",
+          "size": null,
+          "color": null,
+          "mrpPaise": 79400,
+          "pricePaise": 54786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-008",
+      "title": "Kite Bedsheet Set 8",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-008",
+          "size": null,
+          "color": null,
+          "mrpPaise": 83100,
+          "pricePaise": 58170,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-009",
+      "title": "Saffron Table Lamp 9",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-009",
+          "size": null,
+          "color": null,
+          "mrpPaise": 86800,
+          "pricePaise": 61628,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-010",
+      "title": "Deccan Storage Box 10",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-010",
+          "size": null,
+          "color": null,
+          "mrpPaise": 90500,
+          "pricePaise": 65160,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-011",
+      "title": "Northline Cushion Cover 11",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-011",
+          "size": null,
+          "color": null,
+          "mrpPaise": 94200,
+          "pricePaise": 68766,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-012",
+      "title": "Pixelbay Bedsheet Set 12",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-012",
+          "size": null,
+          "color": null,
+          "mrpPaise": 97900,
+          "pricePaise": 72446,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-013",
+      "title": "Urbanloom Table Lamp 13",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-013",
+          "size": null,
+          "color": null,
+          "mrpPaise": 101600,
+          "pricePaise": 76200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-014",
+      "title": "Harvest Storage Box 14",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-014",
+          "size": null,
+          "color": null,
+          "mrpPaise": 105300,
+          "pricePaise": 80028,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-015",
+      "title": "Playnest Cushion Cover 15",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-015",
+          "size": null,
+          "color": null,
+          "mrpPaise": 109000,
+          "pricePaise": 83930,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-016",
+      "title": "Nivaan Basics Bedsheet Set 16",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-016",
+          "size": null,
+          "color": null,
+          "mrpPaise": 112700,
+          "pricePaise": 87906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-017",
+      "title": "Aaroh Table Lamp 17",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-017",
+          "size": null,
+          "color": null,
+          "mrpPaise": 116400,
+          "pricePaise": 91956,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-018",
+      "title": "Kite Storage Box 18",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-018",
+          "size": null,
+          "color": null,
+          "mrpPaise": 120100,
+          "pricePaise": 96080,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-019",
+      "title": "Saffron Cushion Cover 19",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-019",
+          "size": null,
+          "color": null,
+          "mrpPaise": 123800,
+          "pricePaise": 100278,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-020",
+      "title": "Deccan Bedsheet Set 20",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-020",
+          "size": null,
+          "color": null,
+          "mrpPaise": 127500,
+          "pricePaise": 79050,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-021",
+      "title": "Northline Table Lamp 21",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-021",
+          "size": null,
+          "color": null,
+          "mrpPaise": 131200,
+          "pricePaise": 82656,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-022",
+      "title": "Pixelbay Storage Box 22",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-022",
+          "size": null,
+          "color": null,
+          "mrpPaise": 134900,
+          "pricePaise": 86336,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-023",
+      "title": "Urbanloom Cushion Cover 23",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-023",
+          "size": null,
+          "color": null,
+          "mrpPaise": 138600,
+          "pricePaise": 90090,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-024",
+      "title": "Harvest Bedsheet Set 24",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-024",
+          "size": null,
+          "color": null,
+          "mrpPaise": 142300,
+          "pricePaise": 93918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-025",
+      "title": "Playnest Table Lamp 25",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-025",
+          "size": null,
+          "color": null,
+          "mrpPaise": 146000,
+          "pricePaise": 97820,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-026",
+      "title": "Nivaan Basics Storage Box 26",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-026",
+          "size": null,
+          "color": null,
+          "mrpPaise": 149700,
+          "pricePaise": 101796,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-027",
+      "title": "Aaroh Cushion Cover 27",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-027",
+          "size": null,
+          "color": null,
+          "mrpPaise": 153400,
+          "pricePaise": 105846,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-028",
+      "title": "Kite Bedsheet Set 28",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-028",
+          "size": null,
+          "color": null,
+          "mrpPaise": 157100,
+          "pricePaise": 109970,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-029",
+      "title": "Saffron Table Lamp 29",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-029",
+          "size": null,
+          "color": null,
+          "mrpPaise": 160800,
+          "pricePaise": 114168,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-030",
+      "title": "Deccan Storage Box 30",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-030",
+          "size": null,
+          "color": null,
+          "mrpPaise": 164500,
+          "pricePaise": 118440,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-031",
+      "title": "Northline Cushion Cover 31",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-031",
+          "size": null,
+          "color": null,
+          "mrpPaise": 168200,
+          "pricePaise": 122786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-032",
+      "title": "Pixelbay Bedsheet Set 32",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-032",
+          "size": null,
+          "color": null,
+          "mrpPaise": 171900,
+          "pricePaise": 127206,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-033",
+      "title": "Urbanloom Table Lamp 33",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-033",
+          "size": null,
+          "color": null,
+          "mrpPaise": 175600,
+          "pricePaise": 131700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-034",
+      "title": "Harvest Storage Box 34",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-034",
+          "size": null,
+          "color": null,
+          "mrpPaise": 179300,
+          "pricePaise": 136268,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-035",
+      "title": "Playnest Cushion Cover 35",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-035",
+          "size": null,
+          "color": null,
+          "mrpPaise": 183000,
+          "pricePaise": 140910,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-036",
+      "title": "Nivaan Basics Bedsheet Set 36",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-036",
+          "size": null,
+          "color": null,
+          "mrpPaise": 186700,
+          "pricePaise": 145626,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-037",
+      "title": "Aaroh Table Lamp 37",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-037",
+          "size": null,
+          "color": null,
+          "mrpPaise": 190400,
+          "pricePaise": 150416,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-038",
+      "title": "Kite Storage Box 38",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-038",
+          "size": null,
+          "color": null,
+          "mrpPaise": 194100,
+          "pricePaise": 155280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-039",
+      "title": "Saffron Cushion Cover 39",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-039",
+          "size": null,
+          "color": null,
+          "mrpPaise": 197800,
+          "pricePaise": 160218,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-040",
+      "title": "Deccan Bedsheet Set 40",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-040",
+          "size": null,
+          "color": null,
+          "mrpPaise": 201500,
+          "pricePaise": 124930,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-041",
+      "title": "Northline Table Lamp 41",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-041",
+          "size": null,
+          "color": null,
+          "mrpPaise": 205200,
+          "pricePaise": 129276,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-042",
+      "title": "Pixelbay Storage Box 42",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-042",
+          "size": null,
+          "color": null,
+          "mrpPaise": 208900,
+          "pricePaise": 133696,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-043",
+      "title": "Urbanloom Cushion Cover 43",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-043",
+          "size": null,
+          "color": null,
+          "mrpPaise": 212600,
+          "pricePaise": 138190,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-044",
+      "title": "Harvest Bedsheet Set 44",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-044",
+          "size": null,
+          "color": null,
+          "mrpPaise": 216300,
+          "pricePaise": 142758,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-045",
+      "title": "Playnest Table Lamp 45",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-045",
+          "size": null,
+          "color": null,
+          "mrpPaise": 220000,
+          "pricePaise": 147400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-046",
+      "title": "Nivaan Basics Storage Box 46",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-046",
+          "size": null,
+          "color": null,
+          "mrpPaise": 223700,
+          "pricePaise": 152116,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-047",
+      "title": "Aaroh Cushion Cover 47",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-047",
+          "size": null,
+          "color": null,
+          "mrpPaise": 227400,
+          "pricePaise": 156906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-048",
+      "title": "Kite Bedsheet Set 48",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-048",
+          "size": null,
+          "color": null,
+          "mrpPaise": 231100,
+          "pricePaise": 161770,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-049",
+      "title": "Saffron Table Lamp 49",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-049",
+          "size": null,
+          "color": null,
+          "mrpPaise": 234800,
+          "pricePaise": 166708,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-050",
+      "title": "Deccan Storage Box 50",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-050",
+          "size": null,
+          "color": null,
+          "mrpPaise": 238500,
+          "pricePaise": 171720,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-051",
+      "title": "Northline Cushion Cover 51",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-051",
+          "size": null,
+          "color": null,
+          "mrpPaise": 242200,
+          "pricePaise": 176806,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-052",
+      "title": "Pixelbay Bedsheet Set 52",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-052",
+          "size": null,
+          "color": null,
+          "mrpPaise": 245900,
+          "pricePaise": 181966,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-053",
+      "title": "Urbanloom Table Lamp 53",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-053",
+          "size": null,
+          "color": null,
+          "mrpPaise": 249600,
+          "pricePaise": 187200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-054",
+      "title": "Harvest Storage Box 54",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-054",
+          "size": null,
+          "color": null,
+          "mrpPaise": 253300,
+          "pricePaise": 192508,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-055",
+      "title": "Playnest Cushion Cover 55",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-055",
+          "size": null,
+          "color": null,
+          "mrpPaise": 257000,
+          "pricePaise": 197890,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-056",
+      "title": "Nivaan Basics Bedsheet Set 56",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-056",
+          "size": null,
+          "color": null,
+          "mrpPaise": 260700,
+          "pricePaise": 203346,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-057",
+      "title": "Aaroh Table Lamp 57",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-057",
+          "size": null,
+          "color": null,
+          "mrpPaise": 264400,
+          "pricePaise": 208876,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-058",
+      "title": "Kite Storage Box 58",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-058",
+          "size": null,
+          "color": null,
+          "mrpPaise": 268100,
+          "pricePaise": 214480,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-059",
+      "title": "Saffron Cushion Cover 59",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-059",
+          "size": null,
+          "color": null,
+          "mrpPaise": 271800,
+          "pricePaise": 220158,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-060",
+      "title": "Deccan Bedsheet Set 60",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-060",
+          "size": null,
+          "color": null,
+          "mrpPaise": 275500,
+          "pricePaise": 170810,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-061",
+      "title": "Northline Table Lamp 61",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-061",
+          "size": null,
+          "color": null,
+          "mrpPaise": 279200,
+          "pricePaise": 175896,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-062",
+      "title": "Pixelbay Storage Box 62",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-062",
+          "size": null,
+          "color": null,
+          "mrpPaise": 282900,
+          "pricePaise": 181056,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-063",
+      "title": "Urbanloom Cushion Cover 63",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-063",
+          "size": null,
+          "color": null,
+          "mrpPaise": 286600,
+          "pricePaise": 186290,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-064",
+      "title": "Harvest Bedsheet Set 64",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-064",
+          "size": null,
+          "color": null,
+          "mrpPaise": 290300,
+          "pricePaise": 191598,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-065",
+      "title": "Playnest Table Lamp 65",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-065",
+          "size": null,
+          "color": null,
+          "mrpPaise": 294000,
+          "pricePaise": 196980,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-066",
+      "title": "Nivaan Basics Storage Box 66",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-066",
+          "size": null,
+          "color": null,
+          "mrpPaise": 297700,
+          "pricePaise": 202436,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-067",
+      "title": "Aaroh Cushion Cover 67",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-067",
+          "size": null,
+          "color": null,
+          "mrpPaise": 301400,
+          "pricePaise": 207966,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-068",
+      "title": "Kite Bedsheet Set 68",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-068",
+          "size": null,
+          "color": null,
+          "mrpPaise": 305100,
+          "pricePaise": 213570,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-069",
+      "title": "Saffron Table Lamp 69",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-069",
+          "size": null,
+          "color": null,
+          "mrpPaise": 308800,
+          "pricePaise": 219248,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-070",
+      "title": "Deccan Storage Box 70",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-070",
+          "size": null,
+          "color": null,
+          "mrpPaise": 312500,
+          "pricePaise": 225000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-071",
+      "title": "Northline Cushion Cover 71",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-071",
+          "size": null,
+          "color": null,
+          "mrpPaise": 316200,
+          "pricePaise": 230826,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-072",
+      "title": "Pixelbay Bedsheet Set 72",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-072",
+          "size": null,
+          "color": null,
+          "mrpPaise": 319900,
+          "pricePaise": 236726,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-073",
+      "title": "Urbanloom Table Lamp 73",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-073",
+          "size": null,
+          "color": null,
+          "mrpPaise": 323600,
+          "pricePaise": 242700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-074",
+      "title": "Harvest Storage Box 74",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-074",
+          "size": null,
+          "color": null,
+          "mrpPaise": 327300,
+          "pricePaise": 248748,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-075",
+      "title": "Playnest Cushion Cover 75",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-075",
+          "size": null,
+          "color": null,
+          "mrpPaise": 331000,
+          "pricePaise": 254870,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-076",
+      "title": "Nivaan Basics Bedsheet Set 76",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-076",
+          "size": null,
+          "color": null,
+          "mrpPaise": 334700,
+          "pricePaise": 261066,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-077",
+      "title": "Aaroh Table Lamp 77",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-077",
+          "size": null,
+          "color": null,
+          "mrpPaise": 338400,
+          "pricePaise": 267336,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-078",
+      "title": "Kite Storage Box 78",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-078",
+          "size": null,
+          "color": null,
+          "mrpPaise": 342100,
+          "pricePaise": 273680,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-079",
+      "title": "Saffron Cushion Cover 79",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-079",
+          "size": null,
+          "color": null,
+          "mrpPaise": 345800,
+          "pricePaise": 280098,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-080",
+      "title": "Deccan Bedsheet Set 80",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-080",
+          "size": null,
+          "color": null,
+          "mrpPaise": 349500,
+          "pricePaise": 216690,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-081",
+      "title": "Northline Table Lamp 81",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-081",
+          "size": null,
+          "color": null,
+          "mrpPaise": 353200,
+          "pricePaise": 222516,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-082",
+      "title": "Pixelbay Storage Box 82",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-082",
+          "size": null,
+          "color": null,
+          "mrpPaise": 356900,
+          "pricePaise": 228416,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-083",
+      "title": "Urbanloom Cushion Cover 83",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-083",
+          "size": null,
+          "color": null,
+          "mrpPaise": 360600,
+          "pricePaise": 234390,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-084",
+      "title": "Harvest Bedsheet Set 84",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-084",
+          "size": null,
+          "color": null,
+          "mrpPaise": 364300,
+          "pricePaise": 240438,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-085",
+      "title": "Playnest Table Lamp 85",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-085",
+          "size": null,
+          "color": null,
+          "mrpPaise": 368000,
+          "pricePaise": 246560,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-086",
+      "title": "Nivaan Basics Storage Box 86",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-086",
+          "size": null,
+          "color": null,
+          "mrpPaise": 371700,
+          "pricePaise": 252756,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-087",
+      "title": "Aaroh Cushion Cover 87",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-087",
+          "size": null,
+          "color": null,
+          "mrpPaise": 375400,
+          "pricePaise": 259026,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-088",
+      "title": "Kite Bedsheet Set 88",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-088",
+          "size": null,
+          "color": null,
+          "mrpPaise": 379100,
+          "pricePaise": 265370,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-089",
+      "title": "Saffron Table Lamp 89",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-089",
+          "size": null,
+          "color": null,
+          "mrpPaise": 382800,
+          "pricePaise": 271788,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-090",
+      "title": "Deccan Storage Box 90",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-090",
+          "size": null,
+          "color": null,
+          "mrpPaise": 386500,
+          "pricePaise": 278280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-091",
+      "title": "Northline Cushion Cover 91",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-091",
+          "size": null,
+          "color": null,
+          "mrpPaise": 390200,
+          "pricePaise": 284846,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-092",
+      "title": "Pixelbay Bedsheet Set 92",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-092",
+          "size": null,
+          "color": null,
+          "mrpPaise": 393900,
+          "pricePaise": 291486,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-093",
+      "title": "Urbanloom Table Lamp 93",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-093",
+          "size": null,
+          "color": null,
+          "mrpPaise": 397600,
+          "pricePaise": 298200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-094",
+      "title": "Harvest Storage Box 94",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-094",
+          "size": null,
+          "color": null,
+          "mrpPaise": 401300,
+          "pricePaise": 304988,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-095",
+      "title": "Playnest Cushion Cover 95",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-095",
+          "size": null,
+          "color": null,
+          "mrpPaise": 405000,
+          "pricePaise": 311850,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-096",
+      "title": "Nivaan Basics Bedsheet Set 96",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-096",
+          "size": null,
+          "color": null,
+          "mrpPaise": 408700,
+          "pricePaise": 318786,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-097",
+      "title": "Aaroh Table Lamp 97",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-097",
+          "size": null,
+          "color": null,
+          "mrpPaise": 412400,
+          "pricePaise": 325796,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-098",
+      "title": "Kite Storage Box 98",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-098",
+          "size": null,
+          "color": null,
+          "mrpPaise": 416100,
+          "pricePaise": 332880,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-099",
+      "title": "Saffron Cushion Cover 99",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-099",
+          "size": null,
+          "color": null,
+          "mrpPaise": 419800,
+          "pricePaise": 340038,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-100",
+      "title": "Deccan Bedsheet Set 100",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-100",
+          "size": null,
+          "color": null,
+          "mrpPaise": 423500,
+          "pricePaise": 262570,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-101",
+      "title": "Northline Table Lamp 101",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-101",
+          "size": null,
+          "color": null,
+          "mrpPaise": 427200,
+          "pricePaise": 269136,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-102",
+      "title": "Pixelbay Storage Box 102",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-102",
+          "size": null,
+          "color": null,
+          "mrpPaise": 430900,
+          "pricePaise": 275776,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-103",
+      "title": "Urbanloom Cushion Cover 103",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-103",
+          "size": null,
+          "color": null,
+          "mrpPaise": 434600,
+          "pricePaise": 282490,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-104",
+      "title": "Harvest Bedsheet Set 104",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-104",
+          "size": null,
+          "color": null,
+          "mrpPaise": 438300,
+          "pricePaise": 289278,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-105",
+      "title": "Playnest Table Lamp 105",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-105",
+          "size": null,
+          "color": null,
+          "mrpPaise": 442000,
+          "pricePaise": 296140,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-106",
+      "title": "Nivaan Basics Storage Box 106",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-106",
+          "size": null,
+          "color": null,
+          "mrpPaise": 445700,
+          "pricePaise": 303076,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-107",
+      "title": "Aaroh Cushion Cover 107",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-107",
+          "size": null,
+          "color": null,
+          "mrpPaise": 449400,
+          "pricePaise": 310086,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-108",
+      "title": "Kite Bedsheet Set 108",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-108",
+          "size": null,
+          "color": null,
+          "mrpPaise": 453100,
+          "pricePaise": 317170,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-109",
+      "title": "Saffron Table Lamp 109",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-109",
+          "size": null,
+          "color": null,
+          "mrpPaise": 456800,
+          "pricePaise": 324328,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-110",
+      "title": "Deccan Storage Box 110",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-110",
+          "size": null,
+          "color": null,
+          "mrpPaise": 460500,
+          "pricePaise": 331560,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-111",
+      "title": "Northline Cushion Cover 111",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-111",
+          "size": null,
+          "color": null,
+          "mrpPaise": 464200,
+          "pricePaise": 338866,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-112",
+      "title": "Pixelbay Bedsheet Set 112",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-112",
+          "size": null,
+          "color": null,
+          "mrpPaise": 467900,
+          "pricePaise": 346246,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-113",
+      "title": "Urbanloom Table Lamp 113",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-113",
+          "size": null,
+          "color": null,
+          "mrpPaise": 471600,
+          "pricePaise": 353700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-114",
+      "title": "Harvest Storage Box 114",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-114",
+          "size": null,
+          "color": null,
+          "mrpPaise": 475300,
+          "pricePaise": 361228,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-115",
+      "title": "Playnest Cushion Cover 115",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-115",
+          "size": null,
+          "color": null,
+          "mrpPaise": 479000,
+          "pricePaise": 368830,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-116",
+      "title": "Nivaan Basics Bedsheet Set 116",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-116",
+          "size": null,
+          "color": null,
+          "mrpPaise": 482700,
+          "pricePaise": 376506,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-117",
+      "title": "Aaroh Table Lamp 117",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-117",
+          "size": null,
+          "color": null,
+          "mrpPaise": 486400,
+          "pricePaise": 384256,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-118",
+      "title": "Kite Storage Box 118",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-118",
+          "size": null,
+          "color": null,
+          "mrpPaise": 490100,
+          "pricePaise": 392080,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-119",
+      "title": "Saffron Cushion Cover 119",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-119",
+          "size": null,
+          "color": null,
+          "mrpPaise": 493800,
+          "pricePaise": 399978,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-120",
+      "title": "Deccan Bedsheet Set 120",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-120",
+          "size": null,
+          "color": null,
+          "mrpPaise": 497500,
+          "pricePaise": 308450,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-121",
+      "title": "Northline Table Lamp 121",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-121",
+          "size": null,
+          "color": null,
+          "mrpPaise": 501200,
+          "pricePaise": 315756,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-122",
+      "title": "Pixelbay Storage Box 122",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-122",
+          "size": null,
+          "color": null,
+          "mrpPaise": 504900,
+          "pricePaise": 323136,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-123",
+      "title": "Urbanloom Cushion Cover 123",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-123",
+          "size": null,
+          "color": null,
+          "mrpPaise": 508600,
+          "pricePaise": 330590,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-124",
+      "title": "Harvest Bedsheet Set 124",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-124",
+          "size": null,
+          "color": null,
+          "mrpPaise": 512300,
+          "pricePaise": 338118,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-125",
+      "title": "Playnest Table Lamp 125",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-125",
+          "size": null,
+          "color": null,
+          "mrpPaise": 516000,
+          "pricePaise": 345720,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-126",
+      "title": "Nivaan Basics Storage Box 126",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-126",
+          "size": null,
+          "color": null,
+          "mrpPaise": 519700,
+          "pricePaise": 353396,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-127",
+      "title": "Aaroh Cushion Cover 127",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-127",
+          "size": null,
+          "color": null,
+          "mrpPaise": 523400,
+          "pricePaise": 361146,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-128",
+      "title": "Kite Bedsheet Set 128",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-128",
+          "size": null,
+          "color": null,
+          "mrpPaise": 527100,
+          "pricePaise": 368970,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-129",
+      "title": "Saffron Table Lamp 129",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-129",
+          "size": null,
+          "color": null,
+          "mrpPaise": 530800,
+          "pricePaise": 376868,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-130",
+      "title": "Deccan Storage Box 130",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-130",
+          "size": null,
+          "color": null,
+          "mrpPaise": 534500,
+          "pricePaise": 384840,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-131",
+      "title": "Northline Cushion Cover 131",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-131",
+          "size": null,
+          "color": null,
+          "mrpPaise": 538200,
+          "pricePaise": 392886,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-132",
+      "title": "Pixelbay Bedsheet Set 132",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-132",
+          "size": null,
+          "color": null,
+          "mrpPaise": 541900,
+          "pricePaise": 401006,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-133",
+      "title": "Urbanloom Table Lamp 133",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-133",
+          "size": null,
+          "color": null,
+          "mrpPaise": 545600,
+          "pricePaise": 409200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-134",
+      "title": "Harvest Storage Box 134",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-134",
+          "size": null,
+          "color": null,
+          "mrpPaise": 549300,
+          "pricePaise": 417468,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-135",
+      "title": "Playnest Cushion Cover 135",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-135",
+          "size": null,
+          "color": null,
+          "mrpPaise": 553000,
+          "pricePaise": 425810,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-136",
+      "title": "Nivaan Basics Bedsheet Set 136",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-136",
+          "size": null,
+          "color": null,
+          "mrpPaise": 556700,
+          "pricePaise": 434226,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-137",
+      "title": "Aaroh Table Lamp 137",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-137",
+          "size": null,
+          "color": null,
+          "mrpPaise": 560400,
+          "pricePaise": 442716,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-138",
+      "title": "Kite Storage Box 138",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-138",
+          "size": null,
+          "color": null,
+          "mrpPaise": 564100,
+          "pricePaise": 451280,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-139",
+      "title": "Saffron Cushion Cover 139",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-139",
+          "size": null,
+          "color": null,
+          "mrpPaise": 567800,
+          "pricePaise": 459918,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-140",
+      "title": "Deccan Bedsheet Set 140",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-140",
+          "size": null,
+          "color": null,
+          "mrpPaise": 571500,
+          "pricePaise": 354330,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-141",
+      "title": "Northline Table Lamp 141",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Northline Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-141",
+          "size": null,
+          "color": null,
+          "mrpPaise": 575200,
+          "pricePaise": 362376,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-142",
+      "title": "Pixelbay Storage Box 142",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Pixelbay Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-142",
+          "size": null,
+          "color": null,
+          "mrpPaise": 578900,
+          "pricePaise": 370496,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-143",
+      "title": "Urbanloom Cushion Cover 143",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Urbanloom Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-143",
+          "size": null,
+          "color": null,
+          "mrpPaise": 582600,
+          "pricePaise": 378690,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-144",
+      "title": "Harvest Bedsheet Set 144",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Harvest Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-144",
+          "size": null,
+          "color": null,
+          "mrpPaise": 586300,
+          "pricePaise": 386958,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-145",
+      "title": "Playnest Table Lamp 145",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Playnest Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-145",
+          "size": null,
+          "color": null,
+          "mrpPaise": 590000,
+          "pricePaise": 395300,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-146",
+      "title": "Nivaan Basics Storage Box 146",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Nivaan Basics Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-146",
+          "size": null,
+          "color": null,
+          "mrpPaise": 593700,
+          "pricePaise": 403716,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-147",
+      "title": "Aaroh Cushion Cover 147",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Aaroh Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-147",
+          "size": null,
+          "color": null,
+          "mrpPaise": 597400,
+          "pricePaise": 412206,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-148",
+      "title": "Kite Bedsheet Set 148",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Kite Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-148",
+          "size": null,
+          "color": null,
+          "mrpPaise": 601100,
+          "pricePaise": 420770,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-149",
+      "title": "Saffron Table Lamp 149",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Saffron Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-149",
+          "size": null,
+          "color": null,
+          "mrpPaise": 604800,
+          "pricePaise": 429408,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-150",
+      "title": "Deccan Storage Box 150",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Deccan Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-150",
+          "size": null,
+          "color": null,
+          "mrpPaise": 608500,
+          "pricePaise": 438120,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-151",
+      "title": "Northline Cushion Cover 151",
+      "brand": "Northline",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Northline Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Northline",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-151",
+          "size": null,
+          "color": null,
+          "mrpPaise": 612200,
+          "pricePaise": 446906,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-152",
+      "title": "Pixelbay Bedsheet Set 152",
+      "brand": "Pixelbay",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Pixelbay Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Pixelbay",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-152",
+          "size": null,
+          "color": null,
+          "mrpPaise": 615900,
+          "pricePaise": 455766,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-153",
+      "title": "Urbanloom Table Lamp 153",
+      "brand": "Urbanloom",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Urbanloom Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Urbanloom",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-153",
+          "size": null,
+          "color": null,
+          "mrpPaise": 619600,
+          "pricePaise": 464700,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-154",
+      "title": "Harvest Storage Box 154",
+      "brand": "Harvest",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Harvest Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Harvest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-154",
+          "size": null,
+          "color": null,
+          "mrpPaise": 623300,
+          "pricePaise": 473708,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-155",
+      "title": "Playnest Cushion Cover 155",
+      "brand": "Playnest",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Playnest Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Playnest",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-155",
+          "size": null,
+          "color": null,
+          "mrpPaise": 627000,
+          "pricePaise": 482790,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-156",
+      "title": "Nivaan Basics Bedsheet Set 156",
+      "brand": "Nivaan Basics",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Nivaan Basics Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Nivaan Basics",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-156",
+          "size": null,
+          "color": null,
+          "mrpPaise": 630700,
+          "pricePaise": 491946,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-157",
+      "title": "Aaroh Table Lamp 157",
+      "brand": "Aaroh",
+      "categorySlug": "home",
+      "sellerSlug": "deccan-mart",
+      "description": "Aaroh Table Lamp for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Aaroh",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-157",
+          "size": null,
+          "color": null,
+          "mrpPaise": 634400,
+          "pricePaise": 501176,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-158",
+      "title": "Kite Storage Box 158",
+      "brand": "Kite",
+      "categorySlug": "home",
+      "sellerSlug": "northline-store",
+      "description": "Kite Storage Box for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Kite",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-158",
+          "size": null,
+          "color": null,
+          "mrpPaise": 638100,
+          "pricePaise": 510480,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-159",
+      "title": "Saffron Cushion Cover 159",
+      "brand": "Saffron",
+      "categorySlug": "home",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Saffron Cushion Cover for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Saffron",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-159",
+          "size": null,
+          "color": null,
+          "mrpPaise": 641800,
+          "pricePaise": 519858,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "home-160",
+      "title": "Deccan Bedsheet Set 160",
+      "brand": "Deccan",
+      "categorySlug": "home",
+      "sellerSlug": "nivaan-retail",
+      "description": "Deccan Bedsheet Set for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "home",
+        "Brand": "Deccan",
+        "Warranty": "1 year"
+      },
+      "images": [
+        "/media/products/home-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "HOME-160",
+          "size": null,
+          "color": null,
+          "mrpPaise": 645500,
+          "pricePaise": 400210,
+          "stock": 12
+        }
+      ]
+    }
+  ]
+}

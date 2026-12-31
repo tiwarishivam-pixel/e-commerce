@@ -1,0 +1,4486 @@
+{
+  "schemaVersion": 1,
+  "source": "nivaan-seed",
+  "products": [
+    {
+      "externalId": "books-001",
+      "title": "Pixelbay Exam Guide 1",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-001.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-001",
+          "size": null,
+          "color": null,
+          "mrpPaise": 58100,
+          "pricePaise": 36603,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-002",
+      "title": "Urbanloom Cookbook 2",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-002.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-002",
+          "size": null,
+          "color": null,
+          "mrpPaise": 61800,
+          "pricePaise": 39552,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-003",
+      "title": "Harvest Children Story 3",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-003.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-003",
+          "size": null,
+          "color": null,
+          "mrpPaise": 65500,
+          "pricePaise": 42575,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-004",
+      "title": "Playnest Mystery Novel 4",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-004.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-004",
+          "size": null,
+          "color": null,
+          "mrpPaise": 69200,
+          "pricePaise": 45672,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-005",
+      "title": "Nivaan Basics Exam Guide 5",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-005.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-005",
+          "size": null,
+          "color": null,
+          "mrpPaise": 72900,
+          "pricePaise": 48843,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-006",
+      "title": "Aaroh Cookbook 6",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-006.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-006",
+          "size": null,
+          "color": null,
+          "mrpPaise": 76600,
+          "pricePaise": 52088,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-007",
+      "title": "Kite Children Story 7",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-007.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-007",
+          "size": null,
+          "color": null,
+          "mrpPaise": 80300,
+          "pricePaise": 55407,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-008",
+      "title": "Saffron Mystery Novel 8",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-008.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-008",
+          "size": null,
+          "color": null,
+          "mrpPaise": 84000,
+          "pricePaise": 58800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-009",
+      "title": "Deccan Exam Guide 9",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-009.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-009",
+          "size": null,
+          "color": null,
+          "mrpPaise": 87700,
+          "pricePaise": 62267,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-010",
+      "title": "Northline Cookbook 10",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-010.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-010",
+          "size": null,
+          "color": null,
+          "mrpPaise": 91400,
+          "pricePaise": 65808,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-011",
+      "title": "Pixelbay Children Story 11",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-011.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-011",
+          "size": null,
+          "color": null,
+          "mrpPaise": 95100,
+          "pricePaise": 69423,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-012",
+      "title": "Urbanloom Mystery Novel 12",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-012.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-012",
+          "size": null,
+          "color": null,
+          "mrpPaise": 98800,
+          "pricePaise": 73112,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-013",
+      "title": "Harvest Exam Guide 13",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-013.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-013",
+          "size": null,
+          "color": null,
+          "mrpPaise": 102500,
+          "pricePaise": 76875,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-014",
+      "title": "Playnest Cookbook 14",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-014.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-014",
+          "size": null,
+          "color": null,
+          "mrpPaise": 106200,
+          "pricePaise": 80712,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-015",
+      "title": "Nivaan Basics Children Story 15",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-015.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-015",
+          "size": null,
+          "color": null,
+          "mrpPaise": 109900,
+          "pricePaise": 84623,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-016",
+      "title": "Aaroh Mystery Novel 16",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-016.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-016",
+          "size": null,
+          "color": null,
+          "mrpPaise": 113600,
+          "pricePaise": 88608,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-017",
+      "title": "Kite Exam Guide 17",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-017.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-017",
+          "size": null,
+          "color": null,
+          "mrpPaise": 117300,
+          "pricePaise": 92667,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-018",
+      "title": "Saffron Cookbook 18",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-018.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-018",
+          "size": null,
+          "color": null,
+          "mrpPaise": 121000,
+          "pricePaise": 96800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-019",
+      "title": "Deccan Children Story 19",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-019.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-019",
+          "size": null,
+          "color": null,
+          "mrpPaise": 124700,
+          "pricePaise": 101007,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-020",
+      "title": "Northline Mystery Novel 20",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-020.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-020",
+          "size": null,
+          "color": null,
+          "mrpPaise": 128400,
+          "pricePaise": 79608,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-021",
+      "title": "Pixelbay Exam Guide 21",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-021.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-021",
+          "size": null,
+          "color": null,
+          "mrpPaise": 132100,
+          "pricePaise": 83223,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-022",
+      "title": "Urbanloom Cookbook 22",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-022.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-022",
+          "size": null,
+          "color": null,
+          "mrpPaise": 135800,
+          "pricePaise": 86912,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-023",
+      "title": "Harvest Children Story 23",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-023.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-023",
+          "size": null,
+          "color": null,
+          "mrpPaise": 139500,
+          "pricePaise": 90675,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-024",
+      "title": "Playnest Mystery Novel 24",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-024.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-024",
+          "size": null,
+          "color": null,
+          "mrpPaise": 143200,
+          "pricePaise": 94512,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-025",
+      "title": "Nivaan Basics Exam Guide 25",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-025.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-025",
+          "size": null,
+          "color": null,
+          "mrpPaise": 146900,
+          "pricePaise": 98423,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-026",
+      "title": "Aaroh Cookbook 26",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-026.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-026",
+          "size": null,
+          "color": null,
+          "mrpPaise": 150600,
+          "pricePaise": 102408,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-027",
+      "title": "Kite Children Story 27",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-027.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-027",
+          "size": null,
+          "color": null,
+          "mrpPaise": 154300,
+          "pricePaise": 106467,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-028",
+      "title": "Saffron Mystery Novel 28",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-028.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-028",
+          "size": null,
+          "color": null,
+          "mrpPaise": 158000,
+          "pricePaise": 110600,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-029",
+      "title": "Deccan Exam Guide 29",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-029.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-029",
+          "size": null,
+          "color": null,
+          "mrpPaise": 161700,
+          "pricePaise": 114807,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-030",
+      "title": "Northline Cookbook 30",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-030.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-030",
+          "size": null,
+          "color": null,
+          "mrpPaise": 165400,
+          "pricePaise": 119088,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-031",
+      "title": "Pixelbay Children Story 31",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-031.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-031",
+          "size": null,
+          "color": null,
+          "mrpPaise": 169100,
+          "pricePaise": 123443,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-032",
+      "title": "Urbanloom Mystery Novel 32",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-032.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-032",
+          "size": null,
+          "color": null,
+          "mrpPaise": 172800,
+          "pricePaise": 127872,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-033",
+      "title": "Harvest Exam Guide 33",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-033.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-033",
+          "size": null,
+          "color": null,
+          "mrpPaise": 176500,
+          "pricePaise": 132375,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-034",
+      "title": "Playnest Cookbook 34",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-034.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-034",
+          "size": null,
+          "color": null,
+          "mrpPaise": 180200,
+          "pricePaise": 136952,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-035",
+      "title": "Nivaan Basics Children Story 35",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-035.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-035",
+          "size": null,
+          "color": null,
+          "mrpPaise": 183900,
+          "pricePaise": 141603,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-036",
+      "title": "Aaroh Mystery Novel 36",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-036.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-036",
+          "size": null,
+          "color": null,
+          "mrpPaise": 187600,
+          "pricePaise": 146328,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-037",
+      "title": "Kite Exam Guide 37",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-037.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-037",
+          "size": null,
+          "color": null,
+          "mrpPaise": 191300,
+          "pricePaise": 151127,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-038",
+      "title": "Saffron Cookbook 38",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-038.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-038",
+          "size": null,
+          "color": null,
+          "mrpPaise": 195000,
+          "pricePaise": 156000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-039",
+      "title": "Deccan Children Story 39",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-039.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-039",
+          "size": null,
+          "color": null,
+          "mrpPaise": 198700,
+          "pricePaise": 160947,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-040",
+      "title": "Northline Mystery Novel 40",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-040.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-040",
+          "size": null,
+          "color": null,
+          "mrpPaise": 202400,
+          "pricePaise": 125488,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-041",
+      "title": "Pixelbay Exam Guide 41",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-041.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-041",
+          "size": null,
+          "color": null,
+          "mrpPaise": 206100,
+          "pricePaise": 129843,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-042",
+      "title": "Urbanloom Cookbook 42",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-042.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-042",
+          "size": null,
+          "color": null,
+          "mrpPaise": 209800,
+          "pricePaise": 134272,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-043",
+      "title": "Harvest Children Story 43",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-043.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-043",
+          "size": null,
+          "color": null,
+          "mrpPaise": 213500,
+          "pricePaise": 138775,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-044",
+      "title": "Playnest Mystery Novel 44",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-044.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-044",
+          "size": null,
+          "color": null,
+          "mrpPaise": 217200,
+          "pricePaise": 143352,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-045",
+      "title": "Nivaan Basics Exam Guide 45",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-045.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-045",
+          "size": null,
+          "color": null,
+          "mrpPaise": 220900,
+          "pricePaise": 148003,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-046",
+      "title": "Aaroh Cookbook 46",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-046.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-046",
+          "size": null,
+          "color": null,
+          "mrpPaise": 224600,
+          "pricePaise": 152728,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-047",
+      "title": "Kite Children Story 47",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-047.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-047",
+          "size": null,
+          "color": null,
+          "mrpPaise": 228300,
+          "pricePaise": 157527,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-048",
+      "title": "Saffron Mystery Novel 48",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-048.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-048",
+          "size": null,
+          "color": null,
+          "mrpPaise": 232000,
+          "pricePaise": 162400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-049",
+      "title": "Deccan Exam Guide 49",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-049.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-049",
+          "size": null,
+          "color": null,
+          "mrpPaise": 235700,
+          "pricePaise": 167347,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-050",
+      "title": "Northline Cookbook 50",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-050.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-050",
+          "size": null,
+          "color": null,
+          "mrpPaise": 239400,
+          "pricePaise": 172368,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-051",
+      "title": "Pixelbay Children Story 51",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-051.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-051",
+          "size": null,
+          "color": null,
+          "mrpPaise": 243100,
+          "pricePaise": 177463,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-052",
+      "title": "Urbanloom Mystery Novel 52",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-052.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-052",
+          "size": null,
+          "color": null,
+          "mrpPaise": 246800,
+          "pricePaise": 182632,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-053",
+      "title": "Harvest Exam Guide 53",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-053.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-053",
+          "size": null,
+          "color": null,
+          "mrpPaise": 250500,
+          "pricePaise": 187875,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-054",
+      "title": "Playnest Cookbook 54",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-054.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-054",
+          "size": null,
+          "color": null,
+          "mrpPaise": 254200,
+          "pricePaise": 193192,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-055",
+      "title": "Nivaan Basics Children Story 55",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-055.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-055",
+          "size": null,
+          "color": null,
+          "mrpPaise": 257900,
+          "pricePaise": 198583,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-056",
+      "title": "Aaroh Mystery Novel 56",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-056.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-056",
+          "size": null,
+          "color": null,
+          "mrpPaise": 261600,
+          "pricePaise": 204048,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-057",
+      "title": "Kite Exam Guide 57",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-057.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-057",
+          "size": null,
+          "color": null,
+          "mrpPaise": 265300,
+          "pricePaise": 209587,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-058",
+      "title": "Saffron Cookbook 58",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-058.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-058",
+          "size": null,
+          "color": null,
+          "mrpPaise": 269000,
+          "pricePaise": 215200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-059",
+      "title": "Deccan Children Story 59",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-059.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-059",
+          "size": null,
+          "color": null,
+          "mrpPaise": 272700,
+          "pricePaise": 220887,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-060",
+      "title": "Northline Mystery Novel 60",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-060.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-060",
+          "size": null,
+          "color": null,
+          "mrpPaise": 276400,
+          "pricePaise": 171368,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-061",
+      "title": "Pixelbay Exam Guide 61",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-061.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-061",
+          "size": null,
+          "color": null,
+          "mrpPaise": 280100,
+          "pricePaise": 176463,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-062",
+      "title": "Urbanloom Cookbook 62",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-062.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-062",
+          "size": null,
+          "color": null,
+          "mrpPaise": 283800,
+          "pricePaise": 181632,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-063",
+      "title": "Harvest Children Story 63",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-063.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-063",
+          "size": null,
+          "color": null,
+          "mrpPaise": 287500,
+          "pricePaise": 186875,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-064",
+      "title": "Playnest Mystery Novel 64",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-064.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-064",
+          "size": null,
+          "color": null,
+          "mrpPaise": 291200,
+          "pricePaise": 192192,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-065",
+      "title": "Nivaan Basics Exam Guide 65",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-065.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-065",
+          "size": null,
+          "color": null,
+          "mrpPaise": 294900,
+          "pricePaise": 197583,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-066",
+      "title": "Aaroh Cookbook 66",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-066.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-066",
+          "size": null,
+          "color": null,
+          "mrpPaise": 298600,
+          "pricePaise": 203048,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-067",
+      "title": "Kite Children Story 67",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-067.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-067",
+          "size": null,
+          "color": null,
+          "mrpPaise": 302300,
+          "pricePaise": 208587,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-068",
+      "title": "Saffron Mystery Novel 68",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-068.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-068",
+          "size": null,
+          "color": null,
+          "mrpPaise": 306000,
+          "pricePaise": 214200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-069",
+      "title": "Deccan Exam Guide 69",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-069.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-069",
+          "size": null,
+          "color": null,
+          "mrpPaise": 309700,
+          "pricePaise": 219887,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-070",
+      "title": "Northline Cookbook 70",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-070.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-070",
+          "size": null,
+          "color": null,
+          "mrpPaise": 313400,
+          "pricePaise": 225648,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-071",
+      "title": "Pixelbay Children Story 71",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-071.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-071",
+          "size": null,
+          "color": null,
+          "mrpPaise": 317100,
+          "pricePaise": 231483,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-072",
+      "title": "Urbanloom Mystery Novel 72",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-072.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-072",
+          "size": null,
+          "color": null,
+          "mrpPaise": 320800,
+          "pricePaise": 237392,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-073",
+      "title": "Harvest Exam Guide 73",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-073.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-073",
+          "size": null,
+          "color": null,
+          "mrpPaise": 324500,
+          "pricePaise": 243375,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-074",
+      "title": "Playnest Cookbook 74",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-074.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-074",
+          "size": null,
+          "color": null,
+          "mrpPaise": 328200,
+          "pricePaise": 249432,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-075",
+      "title": "Nivaan Basics Children Story 75",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-075.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-075",
+          "size": null,
+          "color": null,
+          "mrpPaise": 331900,
+          "pricePaise": 255563,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-076",
+      "title": "Aaroh Mystery Novel 76",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-076.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-076",
+          "size": null,
+          "color": null,
+          "mrpPaise": 335600,
+          "pricePaise": 261768,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-077",
+      "title": "Kite Exam Guide 77",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-077.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-077",
+          "size": null,
+          "color": null,
+          "mrpPaise": 339300,
+          "pricePaise": 268047,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-078",
+      "title": "Saffron Cookbook 78",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-078.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-078",
+          "size": null,
+          "color": null,
+          "mrpPaise": 343000,
+          "pricePaise": 274400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-079",
+      "title": "Deccan Children Story 79",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-079.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-079",
+          "size": null,
+          "color": null,
+          "mrpPaise": 346700,
+          "pricePaise": 280827,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-080",
+      "title": "Northline Mystery Novel 80",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-080.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-080",
+          "size": null,
+          "color": null,
+          "mrpPaise": 350400,
+          "pricePaise": 217248,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-081",
+      "title": "Pixelbay Exam Guide 81",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-081.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-081",
+          "size": null,
+          "color": null,
+          "mrpPaise": 354100,
+          "pricePaise": 223083,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-082",
+      "title": "Urbanloom Cookbook 82",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-082.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-082",
+          "size": null,
+          "color": null,
+          "mrpPaise": 357800,
+          "pricePaise": 228992,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-083",
+      "title": "Harvest Children Story 83",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-083.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-083",
+          "size": null,
+          "color": null,
+          "mrpPaise": 361500,
+          "pricePaise": 234975,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-084",
+      "title": "Playnest Mystery Novel 84",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-084.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-084",
+          "size": null,
+          "color": null,
+          "mrpPaise": 365200,
+          "pricePaise": 241032,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-085",
+      "title": "Nivaan Basics Exam Guide 85",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-085.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-085",
+          "size": null,
+          "color": null,
+          "mrpPaise": 368900,
+          "pricePaise": 247163,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-086",
+      "title": "Aaroh Cookbook 86",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-086.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-086",
+          "size": null,
+          "color": null,
+          "mrpPaise": 372600,
+          "pricePaise": 253368,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-087",
+      "title": "Kite Children Story 87",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-087.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-087",
+          "size": null,
+          "color": null,
+          "mrpPaise": 376300,
+          "pricePaise": 259647,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-088",
+      "title": "Saffron Mystery Novel 88",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-088.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-088",
+          "size": null,
+          "color": null,
+          "mrpPaise": 380000,
+          "pricePaise": 266000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-089",
+      "title": "Deccan Exam Guide 89",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-089.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-089",
+          "size": null,
+          "color": null,
+          "mrpPaise": 383700,
+          "pricePaise": 272427,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-090",
+      "title": "Northline Cookbook 90",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-090.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-090",
+          "size": null,
+          "color": null,
+          "mrpPaise": 387400,
+          "pricePaise": 278928,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-091",
+      "title": "Pixelbay Children Story 91",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-091.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-091",
+          "size": null,
+          "color": null,
+          "mrpPaise": 391100,
+          "pricePaise": 285503,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-092",
+      "title": "Urbanloom Mystery Novel 92",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-092.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-092",
+          "size": null,
+          "color": null,
+          "mrpPaise": 394800,
+          "pricePaise": 292152,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-093",
+      "title": "Harvest Exam Guide 93",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-093.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-093",
+          "size": null,
+          "color": null,
+          "mrpPaise": 398500,
+          "pricePaise": 298875,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-094",
+      "title": "Playnest Cookbook 94",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-094.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-094",
+          "size": null,
+          "color": null,
+          "mrpPaise": 402200,
+          "pricePaise": 305672,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-095",
+      "title": "Nivaan Basics Children Story 95",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-095.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-095",
+          "size": null,
+          "color": null,
+          "mrpPaise": 405900,
+          "pricePaise": 312543,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-096",
+      "title": "Aaroh Mystery Novel 96",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-096.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-096",
+          "size": null,
+          "color": null,
+          "mrpPaise": 409600,
+          "pricePaise": 319488,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-097",
+      "title": "Kite Exam Guide 97",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-097.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-097",
+          "size": null,
+          "color": null,
+          "mrpPaise": 413300,
+          "pricePaise": 326507,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-098",
+      "title": "Saffron Cookbook 98",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-098.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-098",
+          "size": null,
+          "color": null,
+          "mrpPaise": 417000,
+          "pricePaise": 333600,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-099",
+      "title": "Deccan Children Story 99",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-099.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-099",
+          "size": null,
+          "color": null,
+          "mrpPaise": 420700,
+          "pricePaise": 340767,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-100",
+      "title": "Northline Mystery Novel 100",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-100.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-100",
+          "size": null,
+          "color": null,
+          "mrpPaise": 424400,
+          "pricePaise": 263128,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-101",
+      "title": "Pixelbay Exam Guide 101",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-101.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-101",
+          "size": null,
+          "color": null,
+          "mrpPaise": 428100,
+          "pricePaise": 269703,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-102",
+      "title": "Urbanloom Cookbook 102",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-102.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-102",
+          "size": null,
+          "color": null,
+          "mrpPaise": 431800,
+          "pricePaise": 276352,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-103",
+      "title": "Harvest Children Story 103",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-103.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-103",
+          "size": null,
+          "color": null,
+          "mrpPaise": 435500,
+          "pricePaise": 283075,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-104",
+      "title": "Playnest Mystery Novel 104",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-104.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-104",
+          "size": null,
+          "color": null,
+          "mrpPaise": 439200,
+          "pricePaise": 289872,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-105",
+      "title": "Nivaan Basics Exam Guide 105",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-105.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-105",
+          "size": null,
+          "color": null,
+          "mrpPaise": 442900,
+          "pricePaise": 296743,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-106",
+      "title": "Aaroh Cookbook 106",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-106.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-106",
+          "size": null,
+          "color": null,
+          "mrpPaise": 446600,
+          "pricePaise": 303688,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-107",
+      "title": "Kite Children Story 107",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-107.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-107",
+          "size": null,
+          "color": null,
+          "mrpPaise": 450300,
+          "pricePaise": 310707,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-108",
+      "title": "Saffron Mystery Novel 108",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-108.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-108",
+          "size": null,
+          "color": null,
+          "mrpPaise": 454000,
+          "pricePaise": 317800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-109",
+      "title": "Deccan Exam Guide 109",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-109.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-109",
+          "size": null,
+          "color": null,
+          "mrpPaise": 457700,
+          "pricePaise": 324967,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-110",
+      "title": "Northline Cookbook 110",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-110.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-110",
+          "size": null,
+          "color": null,
+          "mrpPaise": 461400,
+          "pricePaise": 332208,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-111",
+      "title": "Pixelbay Children Story 111",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-111.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-111",
+          "size": null,
+          "color": null,
+          "mrpPaise": 465100,
+          "pricePaise": 339523,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-112",
+      "title": "Urbanloom Mystery Novel 112",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-112.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-112",
+          "size": null,
+          "color": null,
+          "mrpPaise": 468800,
+          "pricePaise": 346912,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-113",
+      "title": "Harvest Exam Guide 113",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-113.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-113",
+          "size": null,
+          "color": null,
+          "mrpPaise": 472500,
+          "pricePaise": 354375,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-114",
+      "title": "Playnest Cookbook 114",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-114.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-114",
+          "size": null,
+          "color": null,
+          "mrpPaise": 476200,
+          "pricePaise": 361912,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-115",
+      "title": "Nivaan Basics Children Story 115",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-115.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-115",
+          "size": null,
+          "color": null,
+          "mrpPaise": 479900,
+          "pricePaise": 369523,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-116",
+      "title": "Aaroh Mystery Novel 116",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-116.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-116",
+          "size": null,
+          "color": null,
+          "mrpPaise": 483600,
+          "pricePaise": 377208,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-117",
+      "title": "Kite Exam Guide 117",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-117.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-117",
+          "size": null,
+          "color": null,
+          "mrpPaise": 487300,
+          "pricePaise": 384967,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-118",
+      "title": "Saffron Cookbook 118",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-118.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-118",
+          "size": null,
+          "color": null,
+          "mrpPaise": 491000,
+          "pricePaise": 392800,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-119",
+      "title": "Deccan Children Story 119",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-119.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-119",
+          "size": null,
+          "color": null,
+          "mrpPaise": 494700,
+          "pricePaise": 400707,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-120",
+      "title": "Northline Mystery Novel 120",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-120.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-120",
+          "size": null,
+          "color": null,
+          "mrpPaise": 498400,
+          "pricePaise": 309008,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-121",
+      "title": "Pixelbay Exam Guide 121",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-121.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-121",
+          "size": null,
+          "color": null,
+          "mrpPaise": 502100,
+          "pricePaise": 316323,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-122",
+      "title": "Urbanloom Cookbook 122",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-122.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-122",
+          "size": null,
+          "color": null,
+          "mrpPaise": 505800,
+          "pricePaise": 323712,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-123",
+      "title": "Harvest Children Story 123",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-123.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-123",
+          "size": null,
+          "color": null,
+          "mrpPaise": 509500,
+          "pricePaise": 331175,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-124",
+      "title": "Playnest Mystery Novel 124",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-124.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-124",
+          "size": null,
+          "color": null,
+          "mrpPaise": 513200,
+          "pricePaise": 338712,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-125",
+      "title": "Nivaan Basics Exam Guide 125",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-125.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-125",
+          "size": null,
+          "color": null,
+          "mrpPaise": 516900,
+          "pricePaise": 346323,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-126",
+      "title": "Aaroh Cookbook 126",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-126.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-126",
+          "size": null,
+          "color": null,
+          "mrpPaise": 520600,
+          "pricePaise": 354008,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-127",
+      "title": "Kite Children Story 127",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-127.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-127",
+          "size": null,
+          "color": null,
+          "mrpPaise": 524300,
+          "pricePaise": 361767,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-128",
+      "title": "Saffron Mystery Novel 128",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-128.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-128",
+          "size": null,
+          "color": null,
+          "mrpPaise": 528000,
+          "pricePaise": 369600,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-129",
+      "title": "Deccan Exam Guide 129",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-129.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-129",
+          "size": null,
+          "color": null,
+          "mrpPaise": 531700,
+          "pricePaise": 377507,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-130",
+      "title": "Northline Cookbook 130",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-130.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-130",
+          "size": null,
+          "color": null,
+          "mrpPaise": 535400,
+          "pricePaise": 385488,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-131",
+      "title": "Pixelbay Children Story 131",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-131.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-131",
+          "size": null,
+          "color": null,
+          "mrpPaise": 539100,
+          "pricePaise": 393543,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-132",
+      "title": "Urbanloom Mystery Novel 132",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-132.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-132",
+          "size": null,
+          "color": null,
+          "mrpPaise": 542800,
+          "pricePaise": 401672,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-133",
+      "title": "Harvest Exam Guide 133",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-133.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-133",
+          "size": null,
+          "color": null,
+          "mrpPaise": 546500,
+          "pricePaise": 409875,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-134",
+      "title": "Playnest Cookbook 134",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-134.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-134",
+          "size": null,
+          "color": null,
+          "mrpPaise": 550200,
+          "pricePaise": 418152,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-135",
+      "title": "Nivaan Basics Children Story 135",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-135.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-135",
+          "size": null,
+          "color": null,
+          "mrpPaise": 553900,
+          "pricePaise": 426503,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-136",
+      "title": "Aaroh Mystery Novel 136",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-136.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-136",
+          "size": null,
+          "color": null,
+          "mrpPaise": 557600,
+          "pricePaise": 434928,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-137",
+      "title": "Kite Exam Guide 137",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-137.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-137",
+          "size": null,
+          "color": null,
+          "mrpPaise": 561300,
+          "pricePaise": 443427,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-138",
+      "title": "Saffron Cookbook 138",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-138.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-138",
+          "size": null,
+          "color": null,
+          "mrpPaise": 565000,
+          "pricePaise": 452000,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-139",
+      "title": "Deccan Children Story 139",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-139.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-139",
+          "size": null,
+          "color": null,
+          "mrpPaise": 568700,
+          "pricePaise": 460647,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-140",
+      "title": "Northline Mystery Novel 140",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-140.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-140",
+          "size": null,
+          "color": null,
+          "mrpPaise": 572400,
+          "pricePaise": 354888,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-141",
+      "title": "Pixelbay Exam Guide 141",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Pixelbay Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-141.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-141",
+          "size": null,
+          "color": null,
+          "mrpPaise": 576100,
+          "pricePaise": 362943,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-142",
+      "title": "Urbanloom Cookbook 142",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Urbanloom Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-142.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-142",
+          "size": null,
+          "color": null,
+          "mrpPaise": 579800,
+          "pricePaise": 371072,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-143",
+      "title": "Harvest Children Story 143",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Harvest Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-143.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-143",
+          "size": null,
+          "color": null,
+          "mrpPaise": 583500,
+          "pricePaise": 379275,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-144",
+      "title": "Playnest Mystery Novel 144",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Playnest Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-144.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-144",
+          "size": null,
+          "color": null,
+          "mrpPaise": 587200,
+          "pricePaise": 387552,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-145",
+      "title": "Nivaan Basics Exam Guide 145",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Nivaan Basics Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-145.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-145",
+          "size": null,
+          "color": null,
+          "mrpPaise": 590900,
+          "pricePaise": 395903,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-146",
+      "title": "Aaroh Cookbook 146",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Aaroh Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-146.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-146",
+          "size": null,
+          "color": null,
+          "mrpPaise": 594600,
+          "pricePaise": 404328,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-147",
+      "title": "Kite Children Story 147",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Kite Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-147.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-147",
+          "size": null,
+          "color": null,
+          "mrpPaise": 598300,
+          "pricePaise": 412827,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-148",
+      "title": "Saffron Mystery Novel 148",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Saffron Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-148.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-148",
+          "size": null,
+          "color": null,
+          "mrpPaise": 602000,
+          "pricePaise": 421400,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-149",
+      "title": "Deccan Exam Guide 149",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Deccan Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-149.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-149",
+          "size": null,
+          "color": null,
+          "mrpPaise": 605700,
+          "pricePaise": 430047,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-150",
+      "title": "Northline Cookbook 150",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Northline Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-150.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-150",
+          "size": null,
+          "color": null,
+          "mrpPaise": 609400,
+          "pricePaise": 438768,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-151",
+      "title": "Pixelbay Children Story 151",
+      "brand": "Pixelbay",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Pixelbay Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Pixelbay",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-151.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-151",
+          "size": null,
+          "color": null,
+          "mrpPaise": 613100,
+          "pricePaise": 447563,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-152",
+      "title": "Urbanloom Mystery Novel 152",
+      "brand": "Urbanloom",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Urbanloom Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Urbanloom",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-152.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-152",
+          "size": null,
+          "color": null,
+          "mrpPaise": 616800,
+          "pricePaise": 456432,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-153",
+      "title": "Harvest Exam Guide 153",
+      "brand": "Harvest",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Harvest Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Harvest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-153.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-153",
+          "size": null,
+          "color": null,
+          "mrpPaise": 620500,
+          "pricePaise": 465375,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-154",
+      "title": "Playnest Cookbook 154",
+      "brand": "Playnest",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Playnest Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Playnest",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-154.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-154",
+          "size": null,
+          "color": null,
+          "mrpPaise": 624200,
+          "pricePaise": 474392,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-155",
+      "title": "Nivaan Basics Children Story 155",
+      "brand": "Nivaan Basics",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Nivaan Basics Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Nivaan Basics",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-155.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-155",
+          "size": null,
+          "color": null,
+          "mrpPaise": 627900,
+          "pricePaise": 483483,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-156",
+      "title": "Aaroh Mystery Novel 156",
+      "brand": "Aaroh",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Aaroh Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Aaroh",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-156.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-156",
+          "size": null,
+          "color": null,
+          "mrpPaise": 631600,
+          "pricePaise": 492648,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-157",
+      "title": "Kite Exam Guide 157",
+      "brand": "Kite",
+      "categorySlug": "books",
+      "sellerSlug": "deccan-mart",
+      "description": "Kite Exam Guide for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Kite",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-157.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-157",
+          "size": null,
+          "color": null,
+          "mrpPaise": 635300,
+          "pricePaise": 501887,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-158",
+      "title": "Saffron Cookbook 158",
+      "brand": "Saffron",
+      "categorySlug": "books",
+      "sellerSlug": "northline-store",
+      "description": "Saffron Cookbook for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Saffron",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-158.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-158",
+          "size": null,
+          "color": null,
+          "mrpPaise": 639000,
+          "pricePaise": 511200,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-159",
+      "title": "Deccan Children Story 159",
+      "brand": "Deccan",
+      "categorySlug": "books",
+      "sellerSlug": "urbanloom-hub",
+      "description": "Deccan Children Story for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Deccan",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-159.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-159",
+          "size": null,
+          "color": null,
+          "mrpPaise": 642700,
+          "pricePaise": 520587,
+          "stock": 12
+        }
+      ]
+    },
+    {
+      "externalId": "books-160",
+      "title": "Northline Mystery Novel 160",
+      "brand": "Northline",
+      "categorySlug": "books",
+      "sellerSlug": "nivaan-retail",
+      "description": "Northline Mystery Novel for everyday use. Sold by a Nivaan marketplace seller with INR pricing and tracked delivery.",
+      "returnDays": 7,
+      "codEligible": true,
+      "specs": {
+        "Category": "books",
+        "Brand": "Northline",
+        "Warranty": "Not applicable"
+      },
+      "images": [
+        "/media/products/books-160.svg"
+      ],
+      "variants": [
+        {
+          "sku": "BOOKS-160",
+          "size": null,
+          "color": null,
+          "mrpPaise": 646400,
+          "pricePaise": 400768,
+          "stock": 12
+        }
+      ]
+    }
+  ]
+}
