@@ -14,6 +14,7 @@ import { getServerSession } from "next-auth"
 import { authOptions } from "@/src/modules/identity/services/auth-options"
 import { recordRecentlyViewed } from "@/src/modules/catalog/services/recently-viewed"
 import { PriceHistory } from "@/src/modules/catalog/ui/price-history"
+import { ProductJsonLd } from "@/src/modules/catalog/ui/product-json-ld"
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
@@ -33,6 +34,15 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
   return (
     <div className="mx-auto grid max-w-[1500px] gap-4 px-3 py-4 lg:grid-cols-[1.1fr_1fr_320px]">
+      <ProductJsonLd
+        title={product.title}
+        description={product.description}
+        image={product.image}
+        pricePaise={product.pricePaise}
+        ratingAvg={product.ratingAvg}
+        ratingCount={product.ratingCount}
+        slug={product.slug}
+      />
       <div className="rounded-[4px] bg-[var(--nv-card)] p-4">
         <ProductViewer image={product.image} title={product.title} />
       </div>

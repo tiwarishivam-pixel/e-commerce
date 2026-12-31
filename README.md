@@ -16,7 +16,13 @@ Nivaan is an original Indian marketplace. It borrows proven shopping patterns fr
 
 ## Screenshots
 
-Run `pnpm dev` and open `/`, `/search`, `/p/...`, `/assistant`, and `/login` for the demo tour. Static screenshot files are not committed; the live pages are the demo.
+![Homepage on desktop](docs/screenshots/home-desktop.png)
+
+![Product page](docs/screenshots/product.png)
+
+![Homepage on a narrow screen](docs/screenshots/home-mobile.png)
+
+![Login with demo accounts](docs/screenshots/login.png)
 
 ## Dependency audit
 

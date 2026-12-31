@@ -56,6 +56,37 @@ export default async function SearchPage({
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
+        <nav className="mt-4 flex items-center gap-3 text-sm" aria-label="Search pagination">
+          {query.page > 1 && (
+            <Link
+              href={`/search?${new URLSearchParams({
+                ...(query.q ? { q: query.q } : {}),
+                ...(query.category ? { category: query.category } : {}),
+                ...(query.sort ? { sort: query.sort } : {}),
+                page: String(query.page - 1),
+              }).toString()}`}
+              className="text-[var(--nv-blue)]"
+            >
+              Previous
+            </Link>
+          )}
+          <span>
+            Page {result.page} of {result.totalPages}
+          </span>
+          {query.page < result.totalPages && (
+            <Link
+              href={`/search?${new URLSearchParams({
+                ...(query.q ? { q: query.q } : {}),
+                ...(query.category ? { category: query.category } : {}),
+                ...(query.sort ? { sort: query.sort } : {}),
+                page: String(query.page + 1),
+              }).toString()}`}
+              className="text-[var(--nv-blue)]"
+            >
+              Next
+            </Link>
+          )}
+        </nav>
       </section>
     </div>
   )

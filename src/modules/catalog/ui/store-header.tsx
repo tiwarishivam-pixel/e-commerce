@@ -6,6 +6,7 @@ import { Logo } from "@/src/ui/logo"
 import { ThemeToggle } from "@/src/ui/providers"
 import { FormEvent, useState } from "react"
 import { useRouter } from "next/navigation"
+import { strings } from "@/src/ui/strings"
 
 const categories = [
   "Mobiles",
@@ -38,14 +39,15 @@ export function StoreHeader() {
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search for products, brands and more"
-            className="h-9 w-full rounded-l-[2px] bg-white px-3 text-sm text-[var(--nv-ink)] outline-none"
+            placeholder={strings.searchPlaceholder}
+            aria-label={strings.searchPlaceholder}
+            className="h-9 w-full rounded-l-[2px] bg-white px-3 text-sm text-[var(--nv-ink)] outline-none focus:ring-2 focus:ring-[var(--nv-yellow)]"
           />
           <button
             type="submit"
             className="h-9 bg-[var(--nv-yellow)] px-4 text-sm font-semibold text-[var(--nv-ink)]"
           >
-            Search
+            {strings.search}
           </button>
         </form>
         <nav className="hidden items-center gap-4 text-sm md:flex">

@@ -446,6 +446,7 @@ sequenceDiagram
 - `next/image` for raster; SVG served as static.
 - DB pool via Prisma adapter.
 - Load notes: catalog reads are the hot path; keep them indexed and cached. Checkout is correctness-bound, not throughput-bound, at this stage.
+- Confirmed against `prisma/schema.prisma`: product status/category, brand, seller, popularity, order user/createdAt, order status, review product/createdAt, job status/runAt, and reservation variant/expiry indexes are present.
 
 ---
 
