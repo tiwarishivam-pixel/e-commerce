@@ -13,4 +13,5 @@ export const placeOrderSchema = z.object({
   address: addressSchema,
   paymentMethod: z.enum(["UPI", "CARD", "NETBANKING", "COD"]),
   couponCode: z.string().optional(),
+  slot: z.enum(["Standard delivery", "Tomorrow morning", "Tomorrow evening"]).optional(),
 })

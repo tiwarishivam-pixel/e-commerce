@@ -14,10 +14,6 @@ export function AddToCart({ variantId }: { variantId: string }) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ variantId, quantity: 1 }),
     })
-    if (res.status === 401) {
-      router.push("/login")
-      return
-    }
     if (!res.ok) {
       setMsg("Could not add to cart")
       return

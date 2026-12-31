@@ -30,6 +30,19 @@ export async function getCart(userId: string) {
   return { lines, mrpPaise, pricePaise, discountPaise: mrpPaise - pricePaise }
 }
 
+export async function mergeGuestCart(
+  userId: string,
+  lines: Array<{ variantId: string; quantity: number }>,
+) {
+  for (const line of lines) {
+    try {
+      await addToCart(userId, line.variantId, line.quantity)
+    } catch {
+      // Skip a guest line that is out of stock rather than blocking login.
+    }
+  }
+}
+
 export async function addToCart(userId: string, variantId: string, quantity = 1) {
   const variant = await prisma.productVariant.findUnique({ where: { id: variantId } })
   if (!variant || variant.stock < quantity) throw new Error("INSUFFICIENT_STOCK")

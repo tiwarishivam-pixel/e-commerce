@@ -15,6 +15,7 @@ export function DemoLogins() {
     })
     const data = await res.json()
     await signIn("credentials", { email: data.email, password: data.password, redirect: false })
+    await fetch("/api/cart/merge", { method: "POST" })
     router.push(role === "admin" ? "/admin" : role === "seller" ? "/seller" : "/")
     router.refresh()
   }

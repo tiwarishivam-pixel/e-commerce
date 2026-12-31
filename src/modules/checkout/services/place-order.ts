@@ -45,13 +45,22 @@ export async function placeOrder(
   const totalPaise = Math.max(cart.pricePaise - discountPaise, 0) + shippingPaise
   const payment = await captureSandboxPayment(input.paymentMethod)
   const eta = new Date()
-  eta.setDate(eta.getDate() + 4)
+  eta.setDate(eta.getDate() + (input.slot === "Standard delivery" || !input.slot ? 4 : 1))
+
+  const existingAddress = await prisma.address.findFirst({
+    where: { userId, line1: input.address.line1, pincode: input.address.pincode },
+  })
+  if (!existingAddress) {
+    await prisma.address.create({
+      data: { userId, ...input.address, isDefault: true },
+    })
+  }
 
   const order = await prisma.order.create({
     data: {
       userId,
       status: "CONFIRMED",
-      addressSnapshot: input.address,
+      addressSnapshot: { ...input.address, slot: input.slot ?? "Standard delivery" },
       subtotalPaise: cart.pricePaise,
       discountPaise,
       shippingPaise,
@@ -77,6 +86,10 @@ export async function placeOrder(
         create: [
           { status: "CONFIRMED", message: "Order placed" },
           { status: "CONFIRMED", message: `Payment ${payment.status}` },
+          {
+            status: "CONFIRMED",
+            message: `Delivery slot: ${input.slot ?? "Standard delivery"}`,
+          },
         ],
       },
       payments: {

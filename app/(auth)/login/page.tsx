@@ -29,6 +29,7 @@ export default function LoginPage() {
       setError("Invalid email, password, or authenticator code")
       return
     }
+    await fetch("/api/cart/merge", { method: "POST" })
     router.push("/")
     router.refresh()
   }

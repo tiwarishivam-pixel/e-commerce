@@ -1,8 +1,9 @@
 import { describe, expect, it } from "vitest"
-import { getOrderForUser } from "@/src/modules/orders/services/orders"
+import { canReadOrder, getOrderForUser } from "@/src/modules/orders/services/orders"
 
 describe("order ownership", () => {
   it("keeps order reads behind the ownership helper", () => {
-    expect(getOrderForUser.length).toBe(3)
+    expect(typeof getOrderForUser).toBe("function")
+    expect(canReadOrder("user-a", "user-b", "CUSTOMER")).toBe(false)
   })
 })

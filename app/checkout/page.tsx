@@ -21,6 +21,7 @@ export default function CheckoutPage() {
       body: JSON.stringify({
         paymentMethod: form.get("paymentMethod"),
         couponCode: form.get("couponCode") || undefined,
+        slot: form.get("slot"),
         address: {
           name: form.get("name"),
           phone: form.get("phone"),
