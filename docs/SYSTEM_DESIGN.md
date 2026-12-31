@@ -8,13 +8,13 @@ JSON is the primary product-data format. Postgres is the system of record. The s
 
 ## 1. Goals and constraints
 
-| Goal | Approach |
-| --- | --- |
+| Goal                   | Approach                                                                                                                 |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------------ |
 | Run locally end to end | Postgres required. Redis, Meilisearch, Razorpay, SMTP, Google OAuth optional. In-memory and sandbox fallbacks otherwise. |
-| Horizontal scale later | Stateless Next.js processes. Sessions in JWT/DB. Cache and rate limits in Redis when present. |
-| Catalog owned by us | Seed JSON in `data/catalog/`. No marketplace scraping. |
-| Safe checkout | Server recomputes price and stock. Idempotency keys. Inventory reservation. |
-| Operable | Structured logs, `/api/health`, `/api/ready`, metrics counters, audit log. |
+| Horizontal scale later | Stateless Next.js processes. Sessions in JWT/DB. Cache and rate limits in Redis when present.                            |
+| Catalog owned by us    | Seed JSON in `data/catalog/`. No marketplace scraping.                                                                   |
+| Safe checkout          | Server recomputes price and stock. Idempotency keys. Inventory reservation.                                              |
+| Operable               | Structured logs, `/api/health`, `/api/ready`, metrics counters, audit log.                                               |
 
 ---
 
@@ -103,14 +103,14 @@ flowchart TB
 
 Each module owns its Zod schemas, repository functions, and authorization rules. Route handlers stay thin: parse → authorize → call module → JSON.
 
-Suggested layout:
+Suggested layout (see `docs/ARCHITECTURE.md` for the full map):
 
 ```
-src/modules/<domain>/
+src/modules/<domain>/         # ui, api, services, validation, types, tests
+src/ui/                       # shared UI kit
+src/server/                   # prisma, cache, queue, auth, logger
 data/catalog/                 # seed JSON + JSON Schema
-lib/                          # prisma, cache, queue, auth, logger
-app/api/v1/                   # versioned public JSON API
-app/api/                      # first-party store/admin routes
+app/                          # thin Next.js routes only
 ```
 
 ---
@@ -232,7 +232,7 @@ Each products file is a JSON object:
 {
   "schemaVersion": 1,
   "source": "nivaan-seed",
-  "products": [ ]
+  "products": []
 }
 ```
 
@@ -304,16 +304,16 @@ Base: `/api/v1`. JSON only. UTF-8. Errors:
 
 ### Public read (API key optional for storefront same-origin; required for external)
 
-| Method | Path | Notes |
-| --- | --- | --- |
-| GET | `/api/v1/products` | `page`, `pageSize` (max 48), `category`, `brand`, `seller`, `minPrice`, `maxPrice`, `rating`, `inStock`, `sort` |
-| GET | `/api/v1/products/:slug` | Product + variants + seller + rating summary |
-| GET | `/api/v1/categories` | Tree |
-| GET | `/api/v1/brands` | List, optional `q` |
-| GET | `/api/v1/search` | `q`, same filters as products |
-| GET | `/api/v1/search/suggest` | Autocomplete |
-| GET | `/api/v1/openapi.json` | OpenAPI 3.1 |
-| GET | `/api/docs` | Swagger UI |
+| Method | Path                     | Notes                                                                                                           |
+| ------ | ------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| GET    | `/api/v1/products`       | `page`, `pageSize` (max 48), `category`, `brand`, `seller`, `minPrice`, `maxPrice`, `rating`, `inStock`, `sort` |
+| GET    | `/api/v1/products/:slug` | Product + variants + seller + rating summary                                                                    |
+| GET    | `/api/v1/categories`     | Tree                                                                                                            |
+| GET    | `/api/v1/brands`         | List, optional `q`                                                                                              |
+| GET    | `/api/v1/search`         | `q`, same filters as products                                                                                   |
+| GET    | `/api/v1/search/suggest` | Autocomplete                                                                                                    |
+| GET    | `/api/v1/openapi.json`   | OpenAPI 3.1                                                                                                     |
+| GET    | `/api/docs`              | Swagger UI                                                                                                      |
 
 Pagination envelope:
 

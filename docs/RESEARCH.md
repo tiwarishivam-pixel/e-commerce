@@ -10,18 +10,18 @@ Sources studied: live Flipkart homepage copy, Amazon.in help flows (checkout, pa
 
 The existing app is a half-built Next.js shop called MyStore:
 
-| Area | What exists | Gap |
-| --- | --- | --- |
-| Auth | Email/password, bcrypt, JWT sessions, CUSTOMER/ADMIN | No Argon2id, verification, reset, OAuth, OTP, 2FA, lockout, rate limits |
-| Catalog | Product, category, price, stock, images[], metadata JSON | No brands, variants, MRP, sellers, specs schema, ratings |
-| Storefront | Homepage hero, category grid, featured products, listing + category filter, product detail | No search bar in header, autocomplete, facets, deals, pincode, reviews, Q&A |
-| Cart | Zustand persist, qty stepper | Client-trusted prices, no save-for-later, no MRP breakdown |
-| Checkout | Address form, coupon apply, place order | Client total trusted, no payment, no address book, no delivery slot |
-| Orders | List, detail, status stepper, estimated delivery | No tracking events, cancel, return, invoice |
-| Admin | Dashboard stats, CRUD for categories/products/discounts/orders | No users, sellers, moderation, audit log, banners |
-| Security | Middleware role check on some pages | Public discount dump, IDOR risk on product APIs, no Zod, no CSP, no CSRF on mutations |
-| Data | Postgres + Prisma, seed only creates admin | No catalog, no `.env.example` |
-| Bugs | Product detail uses `params.slug` without awaiting (Next 16); GET `/api/orders/[id]` is admin-only | Store pages and APIs disagree |
+| Area       | What exists                                                                                        | Gap                                                                                   |
+| ---------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Auth       | Email/password, bcrypt, JWT sessions, CUSTOMER/ADMIN                                               | No Argon2id, verification, reset, OAuth, OTP, 2FA, lockout, rate limits               |
+| Catalog    | Product, category, price, stock, images[], metadata JSON                                           | No brands, variants, MRP, sellers, specs schema, ratings                              |
+| Storefront | Homepage hero, category grid, featured products, listing + category filter, product detail         | No search bar in header, autocomplete, facets, deals, pincode, reviews, Q&A           |
+| Cart       | Zustand persist, qty stepper                                                                       | Client-trusted prices, no save-for-later, no MRP breakdown                            |
+| Checkout   | Address form, coupon apply, place order                                                            | Client total trusted, no payment, no address book, no delivery slot                   |
+| Orders     | List, detail, status stepper, estimated delivery                                                   | No tracking events, cancel, return, invoice                                           |
+| Admin      | Dashboard stats, CRUD for categories/products/discounts/orders                                     | No users, sellers, moderation, audit log, banners                                     |
+| Security   | Middleware role check on some pages                                                                | Public discount dump, IDOR risk on product APIs, no Zod, no CSP, no CSRF on mutations |
+| Data       | Postgres + Prisma, seed only creates admin                                                         | No catalog, no `.env.example`                                                         |
+| Bugs       | Product detail uses `params.slug` without awaiting (Next 16); GET `/api/orders/[id]` is admin-only | Store pages and APIs disagree                                                         |
 
 The rebuild keeps Next.js, Prisma, Postgres, Zustand, and Tailwind/shadcn, and replaces the thin domain model with a marketplace.
 
@@ -49,6 +49,7 @@ Nivaan copies the trust and clarity patterns. It skips ad-stuffed search, pre-se
 ## 3. Homepage
 
 ### Amazon.in patterns
+
 - Dark utility header: logo, delivery location, large search, account, orders, cart.
 - Search supports typed query, suggestions, and category scope.
 - Service/category tiles, then hero, then personalised and deal carousels.
@@ -57,6 +58,7 @@ Nivaan copies the trust and clarity patterns. It skips ad-stuffed search, pre-se
 - Dense but scannable; skeletons hold layout while rows load.
 
 ### Flipkart patterns
+
 - Solid colour header, search, category strip directly under search.
 - White cards on a cool tinted ground so each product reads as a shelf item.
 - Sale furniture (countdowns, bank-offer strips, % badges) sits on the same grid as a normal day.
@@ -64,6 +66,7 @@ Nivaan copies the trust and clarity patterns. It skips ad-stuffed search, pre-se
 - Mobile: bottom navigation (home, categories, account, cart) with cart near the thumb.
 
 ### Nivaan homepage structure
+
 1. Sticky header: Nivaan mark, pincode chip (“Deliver to 560001”), search with autocomplete, account, wishlist, cart.
 2. Horizontal category strip (Mobiles, Electronics, Fashion, Home, Appliances, Beauty, Grocery, Books, Toys, Sports, …).
 3. Hero carousel of original campaign art (generated, not scraped).
@@ -82,6 +85,7 @@ Mobile-first: header compresses to logo + search + cart; bottom nav appears unde
 ## 4. Search, listing, filters
 
 ### What works
+
 - Autocomplete after a few characters: query completions, category shortcuts, brand shortcuts.
 - Typo tolerance (“wireles hedphones” still finds headphones).
 - Result count at the top (“1–24 of 312 results”).
@@ -92,6 +96,7 @@ Mobile-first: header compresses to logo + search + cart; bottom nav appears unde
 - Recently searched and recently viewed.
 
 ### Nivaan search
+
 - Default engine: Postgres `tsvector` + `pg_trgm` similarity.
 - Pluggable `SearchProvider` so Meilisearch/OpenSearch can replace it later without changing UI.
 - Suggestions endpoint returns products, categories, brands.
@@ -126,6 +131,7 @@ Flipkart’s sticky mobile CTA pair is adopted. Amazon’s Buy Box information o
 ## 6. Cart, checkout, payments
 
 ### Cart
+
 - Line items with image, variant, seller, MRP vs price, qty, delivery date for saved pincode.
 - Save for later, move to wishlist, remove.
 - Coupon field, price breakdown: MRP total, discount on MRP, coupon, shipping, Plus benefit, payable.
@@ -133,6 +139,7 @@ Flipkart’s sticky mobile CTA pair is adopted. Amazon’s Buy Box information o
 - Ratings on cart lines help last-moment comparison (Flipkart finding).
 
 ### Checkout steps
+
 1. Sign in (email, phone OTP sandbox, or OAuth sandbox).
 2. Address book: saved addresses, add/edit, pincode serviceability.
 3. Delivery: standard / Plus faster slot where eligible; named date restated.
@@ -142,6 +149,7 @@ Flipkart’s sticky mobile CTA pair is adopted. Amazon’s Buy Box information o
 Guest pincode check is allowed; checkout requires an account.
 
 ### Payments
+
 - Provider interface with `sandbox` default (always works, no keys).
 - Razorpay/Stripe adapters documented in `.env.example`, unused until keys exist.
 - Webhooks verified by HMAC; processing is idempotent on provider event id.
@@ -168,27 +176,104 @@ Marketplace, not a single-store shop.
 
 ---
 
-## 9. Visual direction for Nivaan
+## 9. Visual system: Flipkart × Amazon blend
 
-Original brand. Not Amazon navy+orange, not Flipkart blue+yellow.
+Nivaan keeps its own name and logo. It does not use Amazon or Flipkart logos, wordmarks, smile/bag marks, “Prime”, “Assured”, or copied photography. The **look and feel** is a close blend of the two current Indian marketplace systems, because that is what shoppers already know how to scan.
 
-| Token | Light | Dark | Role |
-| --- | --- | --- | --- |
-| Header / ink | `#14213D` | `#0B1220` | Trust frame, never competes with product photos |
-| Accent | `#E07A3D` (copper) | `#F0A36B` | Primary commerce actions |
-| Accent 2 | `#1F7A4D` | `#3DDC97` | Savings, in-stock, success |
-| Ground | `#F4F1EA` (warm paper) | `#12151C` | Page background |
-| Card | `#FFFFFF` | `#1B2130` | Product shelves |
-| Deal | `#B42318` | `#F97066` | Countdown / limited deal only |
-| Plus | `#6D4AFF` | `#A78BFA` | Membership, used sparingly |
+Sources: measured Flipkart web tokens (Oct 2026: blue header, Inter, green rating chips, `#F1F3F6` page), Amazon.in / Amazon web tokens (navy utility chrome, yellow Add to Cart, orange Buy Now, dense grids, Buy Box), and published PDP/cart/checkout teardowns.
 
-Typography: **Fraunces** for the wordmark only; **Source Sans 3** for UI (readable at dense sizes, good Latin; Noto Sans Devanagari loaded for Hindi-ready strings). Prices use tabular figures.
+### 9.1 What each platform contributes
 
-Layout: 1280px content max, 8px spacing scale, white cards on warm ground, 12px card radius. Dark mode keeps the same hierarchy: dark ground, elevated cards, copper CTAs.
+| Surface      | Take from Flipkart                                           | Take from Amazon                                           | Nivaan blend                                                                                 |
+| ------------ | ------------------------------------------------------------ | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Header       | Solid marketplace blue, white type, yellow spark on the mark | Wide search as the hero control; location + account + cart | Blue header (`#2874F0`), Nivaan wordmark, pincode chip, full-width search with yellow submit |
+| Category nav | Inline category strip under search                           | Secondary dense link row                                   | Horizontal scroll strip, 14px labels, blue underline on active                               |
+| Page ground  | Cool grey `#F1F3F6`, white cards                             | White canvas, hairline borders                             | Grey page, white cards, 8–12px gutters                                                       |
+| Deal cards   | Countdown cells, % badges, sale furniture on the same grid   | Deal rail + “Deal of the Day”                              | Horizontal deal rail, timer, claimed-bar, MRP/price/%                                        |
+| Price        | Selling price bold, MRP struck, **% off in green**           | Large bold price, deal red for limited-time                | Flipkart price grammar (green savings) + Amazon size/weight                                  |
+| Ratings      | Green chip `4.3 ★`                                           | Gold stars + count link                                    | Green chip on cards; stars + histogram on PDP                                                |
+| CTAs         | Paired Add to Cart / Buy Now, sticky on mobile               | Yellow Add to Cart, orange Buy Now, dark text              | Yellow `#FFD814` Add to Cart, orange `#FB641B` Buy Now                                       |
+| Product page | Offers list, pincode, seller, sticky mobile CTA              | Gallery left, Buy Box right, FBT, histogram                | Three-zone desktop PDP; stacked mobile with sticky CTA bar                                   |
+| Cart         | Clear price breakdown, ratings on lines                      | Persistent summary rail                                    | Two-column cart, save for later, MRP vs payable                                              |
+| Checkout     | Express, pincode promise restated                            | Stepper: address → delivery → payment → review             | Numbered steps, same promise restated, no new fees at the end                                |
+| Footer       | Dark `#172337` link directory                                | Multi-column help/sell/account                             | Dark footer, four columns, payment marks as text                                             |
+| Mobile       | Bottom nav, thumb cart                                       | Search on its own row, 2-up grid, sticky PDP actions       | Bottom nav + sticky PDP/cart bars                                                            |
 
-Motion: skeletons matching final layout, cart drawer confirmation, no decorative animation.
+### 9.2 Colour tokens
 
-Accessibility: 4.5:1 text contrast, visible focus, labelled icon buttons, 44px tap targets on mobile, skip link.
+Light theme (default):
+
+| Token             | Hex       | Role                                        |
+| ----------------- | --------- | ------------------------------------------- |
+| `--nv-blue`       | `#2874F0` | Header, links, focus, active tab            |
+| `--nv-blue-dark`  | `#1C5FD4` | Header hover / pressed                      |
+| `--nv-yellow`     | `#FFE14A` | Logo spark, search submit, small highlights |
+| `--nv-cart`       | `#FFD814` | Add to Cart fill                            |
+| `--nv-cart-hover` | `#F7CA00` | Add to Cart hover                           |
+| `--nv-buy`        | `#FB641B` | Buy Now / Place order                       |
+| `--nv-buy-hover`  | `#E85A16` | Buy Now hover                               |
+| `--nv-green`      | `#388E3C` | Rating chip, discount %                     |
+| `--nv-offer`      | `#26A541` | Offer lines                                 |
+| `--nv-deal`       | `#C45500` | Limited-deal label                          |
+| `--nv-ink`        | `#212121` | Primary text and prices                     |
+| `--nv-muted`      | `#878787` | MRP, meta                                   |
+| `--nv-page`       | `#F1F3F6` | Page background                             |
+| `--nv-card`       | `#FFFFFF` | Cards, header search field                  |
+| `--nv-line`       | `#E0E0E0` | Borders                                     |
+| `--nv-footer`     | `#172337` | Footer                                      |
+| `--nv-star`       | `#FBBC05` | Star fill on PDP                            |
+| `--nv-plus`       | `#7B2FF7` | Nivaan Plus badge only                      |
+
+Dark theme: page `#0F1419`, card `#1A1F27`, ink `#F1F3F6`, muted `#A8B0BA`, line `#2C3440`, header stays blue (`#1F5FCB`) so the brand frame remains recognisable, CTAs keep yellow/orange with dark text, rating chip stays green.
+
+CTA text is always near-black (`#212121`) on yellow/orange. White text on those fills fails contrast.
+
+### 9.3 Typography
+
+Amazon Ember and Flipkart’s older brand cuts are proprietary. Nivaan uses freely licensed Google fonts:
+
+| Use                         | Font                        | Why                                                                                                                                                                      |
+| --------------------------- | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| UI, titles, buttons, prices | **Inter** (400/500/600/700) | Flipkart already ships Inter. It is the closest free match to Amazon Ember’s compact e-commerce UI: high x-height, readable at 12–14px, good tabular figures for prices. |
+| Fallback                    | Roboto, system-ui           | Flipkart’s measured fallback; Android-native.                                                                                                                            |
+| Hindi-ready strings         | **Noto Sans Devanagari**    | Same size as Latin, OFL licensed.                                                                                                                                        |
+| Wordmark                    | Inter 700, tracking tight   | No decorative display face. Marketplace chrome should feel utilitarian.                                                                                                  |
+
+Type scale: 12 meta, 14 body, 16 card title / section, 20 PDP title, 28 PDP price. Prices always weight 700. Product titles clamp to two lines.
+
+### 9.4 Spacing, density, shape
+
+- Base spacing 4 / 8 / 12 / 16 / 24 / 40.
+- Content max width **1500px** (Amazon-like dense grids), page padding 8px mobile / 16px desktop.
+- Listing cards: 2–4px radius, 8px padding, 2-up mobile, 4–6-up desktop.
+- Home rails: 8–16px radius cards.
+- Buttons: 4px radius on listing, 2–4px on Flipkart-like forms; height 40px desktop, 44–48px mobile.
+- Search field: 36–40px height, white on blue header, yellow submit square.
+- Density over whitespace: more products above the fold, not boutique spacing.
+
+### 9.5 Component recipes
+
+**Header:** 56px blue bar. Left: Nivaan mark (blue field already; yellow spark + wordmark). Centre: search with category scope optional. Right: Become a seller, Account, Wishlist, Cart with yellow count badge. Second row on desktop: category links.
+
+**Product card:** image, 2-line title, green rating chip + count, `₹price` bold, `₹MRP` struck muted, `% off` green, delivery line, optional Add to Cart.
+
+**PDP:** left gallery; centre title, rating, price block, offers, variants, specs; right Buy Box (price, pincode, stock, Add to Cart, Buy Now, seller, returns). Mobile: gallery → info → sticky bottom Add to Cart + Buy Now.
+
+**Cart:** line items left, price details right (MRP, discount, coupon, delivery, total). Yellow “Place order” / proceed.
+
+**Checkout:** horizontal stepper. Sticky summary on desktop.
+
+**Footer:** `#172337`, white/grey links, four columns, bottom legal row.
+
+**Mobile:** header compresses; search full width under the blue bar; bottom nav Home / Categories / Account / Cart; PDP and cart use sticky action bars.
+
+### 9.6 Logo
+
+Original mark: a rounded square with a stylised **N** and a small yellow spark. Wordmark “Nivaan”. No smile arrow, no shopping bag, no copied lettering.
+
+### 9.7 Motion and a11y
+
+Skeletons match final layout. Cart confirmation is a drawer/toast, not a full interstitial. Focus rings use `--nv-blue`. Tap targets ≥ 44px on mobile. Contrast: dark text on yellow/orange; white text on blue header.
 
 ---
 

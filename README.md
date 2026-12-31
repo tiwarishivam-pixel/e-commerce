@@ -1,59 +1,74 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Nivaan
 
-## Getting Started
+Nivaan is an original Indian marketplace. It borrows proven shopping patterns from Amazon and Flipkart (search-first header, MRP/discount grammar, Buy Box, pincode delivery, UPI/COD) without using their names, logos, or assets.
 
-First, run the development server:
+## Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Customer, seller, and admin roles
+- Secure auth: Argon2id, email verification, reset, OTP sandbox, optional 2FA
+- JSON-first catalog with a versioned `/api/v1` API
+- Search, product pages, cart, checkout, orders (built round by round)
+- Sandbox payments and mailbox so the app runs with no paid keys
+
+## Stack
+
+Next.js App Router, TypeScript, Tailwind, Prisma, PostgreSQL, NextAuth, Zod, Vitest.
+
+## Module structure
+
+```
+app/                    Thin Next.js routes
+src/modules/<domain>/   UI, API handlers, services, validation, types, tests
+src/ui/                 Shared UI kit
+src/server/             DB, cache, queue, logger, security
+data/catalog/           Seed JSON + JSON Schema
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Read `docs/ARCHITECTURE.md` and `CONTRIBUTING.md` before adding a module.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Setup
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+pnpm install
+cp .env.example .env
+# Postgres must be running; DATABASE_URL is in .env.example
+pnpm db:reset
+pnpm dev
+```
 
-## Learn More
+Optional full stack: `docker compose up -d` for Postgres and Redis.
 
-To learn more about Next.js, take a look at the following resources:
+## Demo accounts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Role | Email | Password |
+| --- | --- | --- |
+| Admin | admin@nivaan.local | Market#2026 |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Seller and shopper accounts are added when the catalog seed lands.
 
-## Deploy on Vercel
+## Environment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+See `.env.example`. Real Razorpay, Stripe, SMTP, Google OAuth, and Meilisearch keys are optional. Sandbox defaults need no keys.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Catalog API
 
-1. Admin Panel (build this first)
+- `GET /api/v1/products`
+- `GET /api/v1/products/:slug`
+- `GET /api/v1/categories`
+- `GET /api/v1/brands`
+- `GET /api/v1/search`
+- Docs: `/api/docs`
 
-Dashboard with stats
-Categories CRUD
-Products CRUD
-Discounts CRUD
-Orders management
+JSON is the primary catalog format. Seed files live in `data/catalog/` and load through the import pipeline.
 
-2. Store Frontend
+## Scripts
 
-Homepage
-Product listing & filtering
-Product detail page
-Cart (Zustand)
-Checkout + discount codes
-Order history
-
-3. API Routes (built alongside admin & store)
-
-http://localhost:3000/products — product listing with filters
-http://localhost:3000/products/[slug] — product detail
-http://localhost:3000/cart — cart page
+| Command | Purpose |
+| --- | --- |
+| `pnpm dev` | Dev server |
+| `pnpm lint` | ESLint |
+| `pnpm format` | Prettier |
+| `pnpm typecheck` | TypeScript |
+| `pnpm test` | Vitest |
+| `pnpm build` | Production build |
+| `pnpm db:reset` | Migrate and seed |

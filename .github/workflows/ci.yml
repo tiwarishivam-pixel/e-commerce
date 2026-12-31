@@ -1,0 +1,48 @@
+name: CI
+
+on:
+  push:
+    branches: [main, "cursor/**"]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: nivaan
+          POSTGRES_PASSWORD: nivaan
+          POSTGRES_DB: nivaan
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U nivaan -d nivaan"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://nivaan:nivaan@localhost:5432/nivaan?schema=public
+      NEXTAUTH_URL: http://localhost:3000
+      NEXTAUTH_SECRET: ci-nivaan-secret-change-me-32chars
+      AUTH_SECRET: ci-nivaan-secret-change-me-32chars
+      APP_URL: http://localhost:3000
+      PAYMENT_PROVIDER: sandbox
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm lint
+      - run: pnpm format:check
+      - run: pnpm typecheck
+      - run: pnpm db:generate
+      - run: pnpm exec prisma migrate deploy
+      - run: pnpm test
+      - run: pnpm build
