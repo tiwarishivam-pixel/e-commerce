@@ -5,15 +5,22 @@ import { RatingChip } from "@/src/ui/rating-chip"
 import { AddToCart } from "@/src/modules/catalog/ui/add-to-cart"
 import { WishlistButton } from "@/src/modules/catalog/ui/wishlist-button"
 import { ReviewForm } from "@/src/modules/reviews/ui/review-form"
+import { QuestionForm } from "@/src/modules/reviews/ui/question-form"
 import { listProductReviews, listQuestions } from "@/src/modules/reviews/services/reviews"
 import { ProductViewer } from "@/src/modules/catalog/ui/product-viewer"
 import { getAiProvider } from "@/src/modules/ai/provider"
 import { listProducts } from "@/src/modules/catalog/services/list-products"
+import { getServerSession } from "next-auth"
+import { authOptions } from "@/src/modules/identity/services/auth-options"
+import { recordRecentlyViewed } from "@/src/modules/catalog/services/recently-viewed"
+import { PriceHistory } from "@/src/modules/catalog/ui/price-history"
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
   const product = await getProductBySlug(slug)
   if (!product) notFound()
+  const session = await getServerSession(authOptions)
+  if (session) await recordRecentlyViewed(session.user.id, product.id)
   const summary = await getAiProvider().summarizeReviews([product.description])
   const related = await listProducts({
     category: product.categorySlug,
@@ -58,10 +65,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           <p className="text-[var(--nv-deal)]">Cons: {summary.cons.join(", ")}</p>
         </div>
         <p className="mt-3 text-sm">Fit advisor: if you are between sizes, pick the larger size.</p>
-        <p className="text-sm">Eco score: {eco}/100 · Best time to buy: this week’s deal window.</p>
-        <div className="mt-3 h-16 rounded-[4px] bg-[var(--nv-page)] px-3 py-2 text-xs text-[var(--nv-muted)]">
-          Price history: listed MRP, current selling price, and a 30-day demo trend.
-        </div>
+        <p className="text-sm">Eco score: {eco}/100</p>
+        <PriceHistory pricePaise={product.pricePaise} mrpPaise={product.mrpPaise} />
         <p className="mt-4 text-sm leading-6">{product.description}</p>
         <div className="mt-4">
           <p className="mb-2 text-sm font-semibold">Frequently bought together</p>
@@ -97,6 +102,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             Q: {question.body}
           </p>
         ))}
+        <QuestionForm productId={product.id} />
       </div>
       <aside className="h-fit rounded-[4px] border border-[var(--nv-line)] bg-[var(--nv-card)] p-4">
         <Price mrpPaise={product.mrpPaise} pricePaise={product.pricePaise} />

@@ -216,46 +216,46 @@ Each feature must work in demo mode with no paid keys. LLM calls go through `src
 
 ### 6.1 AI shopping assistant
 
-- Chat that searches the catalog, compares products, and adds to cart.
+- [x] Chat that searches the catalog, compares products, and adds to cart.
 - Files: `src/modules/ai/*`, `app/assistant`, `app/api/ai/chat`
 
 ### 6.2 Search upgrades
 
-- Natural-language search, voice search (Web Speech API), visual search by photo upload (mock vision labels → catalog query).
-- Command-K palette.
+- [x] Natural-language search, voice search (Web Speech API), visual search by photo upload (mock vision labels → catalog query).
+- [x] Command-K palette.
 
 ### 6.3 Product intelligence
 
-- AI review summary with pros/cons.
-- Smart size/fit advisor.
-- Price history chart, price-drop alert, best-time-to-buy hint.
-- Frequently bought together and smart bundles.
-- Side-by-side compare with AI verdict.
-- 360 viewer and AR-style try-on preview.
-- Eco score.
+- [x] AI review summary with pros/cons.
+- [x] Smart size/fit advisor.
+- [x] Price history chart, price-drop alert, best-time-to-buy hint.
+- [x] Frequently bought together and smart bundles.
+- [x] Side-by-side compare with AI verdict.
+- [x] 360 viewer and AR-style try-on preview.
+- [x] Eco score.
 
 ### 6.4 Commerce extras
 
-- Personalised home feed and “because you viewed”.
-- Live shopping / video commerce page.
-- Group buy / share-to-unlock deals.
-- Wishlist sharing and gift registry.
-- One-tap reorder and subscriptions.
-- Real-time order tracking map (mock courier path).
-- Delivery-slot picker.
-- Instant UPI-style checkout.
-- Gamified rewards and streaks.
+- [x] Personalised home feed and “because you viewed”.
+- [x] Live shopping / video commerce page.
+- [x] Group buy / share-to-unlock deals.
+- [x] Wishlist sharing and gift registry.
+- [x] One-tap reorder and subscriptions.
+- [x] Real-time order tracking map (mock courier path).
+- [x] Delivery-slot picker.
+- [x] Instant UPI-style checkout.
+- [x] Gamified rewards and streaks.
 
 ### 6.5 Seller and admin intelligence
 
-- Seller: generate listing from a photo, pricing suggestion, demand forecast.
-- Admin: real-time analytics and live sales map.
+- [x] Seller: generate listing from a photo, pricing suggestion, demand forecast.
+- [x] Admin: real-time analytics and live sales map.
 
 ### 6.6 Modern finish
 
-- Micro-interactions, skeletons, optimistic cart UI, PWA manifest + offline catalog shell.
-- One-click demo logins for customer, seller, admin.
-- Guided tour of highlights.
+- [x] Micro-interactions, skeletons, optimistic cart UI, PWA manifest + offline catalog shell.
+- [x] One-click demo logins for customer, seller, admin.
+- [x] Guided tour of highlights.
 - README feature list with screenshots.
 
 **Round 6 exit:** a client can log in with one click and tour the next-gen features without any API keys.

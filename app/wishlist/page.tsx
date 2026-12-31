@@ -22,6 +22,9 @@ export default async function WishlistPage() {
           >
             <p className="font-medium">{item.variant.product.title}</p>
             <p className="text-sm">{formatInr(item.variant.pricePaise)}</p>
+            {item.variant.pricePaise < item.variant.mrpPaise && (
+              <p className="text-xs text-[var(--nv-green)]">Price drop alert: below MRP</p>
+            )}
           </Link>
         ))}
         {items.length === 0 && (

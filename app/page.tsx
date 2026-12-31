@@ -2,13 +2,19 @@ import Link from "next/link"
 import { listProducts } from "@/src/modules/catalog/services/list-products"
 import { listCategories } from "@/src/modules/catalog/services/get-product"
 import { ProductCard } from "@/src/modules/catalog/ui/product-card"
+import { getServerSession } from "next-auth"
+import { authOptions } from "@/src/modules/identity/services/auth-options"
+import { fallbackFeed, listRecentlyViewed } from "@/src/modules/catalog/services/recently-viewed"
 
 export default async function HomePage() {
-  const [deals, newest, categories] = await Promise.all([
+  const session = await getServerSession(authOptions)
+  const [deals, newest, categories, viewed] = await Promise.all([
     listProducts({ page: 1, pageSize: 12, sort: "discount" }),
     listProducts({ page: 1, pageSize: 12, sort: "newest" }),
     listCategories(),
+    session ? listRecentlyViewed(session.user.id) : Promise.resolve([]),
   ])
+  const becauseYouViewed = viewed.length ? viewed : await fallbackFeed()
 
   return (
     <div className="mx-auto max-w-[1500px] space-y-4 px-3 py-4">
@@ -32,7 +38,7 @@ export default async function HomePage() {
           {categories.map((cat) => (
             <Link
               key={cat.id}
-              href={`/search?category=${cat.slug}`}
+              href={`/c/${cat.slug}`}
               className="rounded-[8px] bg-[var(--nv-page)] px-3 py-4 text-center text-sm font-medium"
             >
               {cat.name}
@@ -59,12 +65,14 @@ export default async function HomePage() {
       </section>
 
       <section className="rounded-[8px] bg-[var(--nv-card)] p-4">
-        <h2 className="mb-3 text-lg font-semibold">Because you may like</h2>
+        <h2 className="mb-3 text-lg font-semibold">Because you viewed</h2>
         <p className="mb-3 text-sm text-[var(--nv-muted)]">
-          Personalised demo feed from popular catalog items.
+          {viewed.length
+            ? "Based on products you opened recently."
+            : "Open a product to personalise this rail."}
         </p>
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4 lg:grid-cols-6">
-          {newest.data.slice(0, 6).map((product) => (
+          {becauseYouViewed.map((product) => (
             <ProductCard key={`feed-${product.id}`} product={product} />
           ))}
         </div>

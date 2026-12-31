@@ -13,6 +13,16 @@ export function OrderActions({ orderId, canCancel }: { orderId: string; canCance
       >
         Download invoice
       </a>
+      <Button
+        type="button"
+        variant="cart"
+        onClick={async () => {
+          await fetch(`/api/orders/${orderId}/reorder`, { method: "POST" })
+          router.push("/cart")
+        }}
+      >
+        Reorder
+      </Button>
       {canCancel && (
         <Button
           type="button"

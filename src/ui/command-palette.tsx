@@ -12,6 +12,8 @@ const links = [
   { href: "/cart", label: "Cart" },
   { href: "/orders", label: "Orders" },
   { href: "/rewards", label: "Rewards" },
+  { href: "/subscriptions", label: "Subscriptions" },
+  { href: "/visual-search", label: "Visual search" },
 ]
 
 export function CommandPalette() {

@@ -81,7 +81,7 @@ export function StoreHeader() {
           {categories.map((name) => (
             <Link
               key={name}
-              href={`/search?category=${name.toLowerCase()}`}
+              href={`/c/${name.toLowerCase()}`}
               className="whitespace-nowrap hover:underline"
             >
               {name}
