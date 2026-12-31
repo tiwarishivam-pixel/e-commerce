@@ -4,6 +4,8 @@ import { Price } from "@/src/ui/price"
 import { RatingChip } from "@/src/ui/rating-chip"
 import { AddToCart } from "@/src/modules/catalog/ui/add-to-cart"
 import { WishlistButton } from "@/src/modules/catalog/ui/wishlist-button"
+import { ReviewForm } from "@/src/modules/reviews/ui/review-form"
+import { listProductReviews, listQuestions } from "@/src/modules/reviews/services/reviews"
 import { getAiProvider } from "@/src/modules/ai/provider"
 import { listProducts } from "@/src/modules/catalog/services/list-products"
 
@@ -18,6 +20,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     pageSize: 3,
   })
   const eco = 62 + (product.title.length % 30)
+  const reviews = await listProductReviews(product.id)
+  const questions = await listQuestions(product.id)
 
   return (
     <div className="mx-auto grid max-w-[1500px] gap-4 px-3 py-4 lg:grid-cols-[1.1fr_1fr_320px]">
@@ -83,6 +87,22 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             </div>
           ))}
         </dl>
+        <h2 className="mt-6 text-base font-semibold">Ratings and reviews</h2>
+        {reviews.map((review) => (
+          <article key={review.id} className="border-b border-[var(--nv-line)] py-2 text-sm">
+            <p className="font-medium">
+              {review.rating} ★ {review.title}
+            </p>
+            <p>{review.body}</p>
+          </article>
+        ))}
+        <ReviewForm productId={product.id} />
+        <h2 className="mt-6 text-base font-semibold">Questions</h2>
+        {questions.map((question) => (
+          <p key={question.id} className="text-sm">
+            Q: {question.body}
+          </p>
+        ))}
       </div>
       <aside className="h-fit rounded-[4px] border border-[var(--nv-line)] bg-[var(--nv-card)] p-4">
         <Price mrpPaise={product.mrpPaise} pricePaise={product.pricePaise} />

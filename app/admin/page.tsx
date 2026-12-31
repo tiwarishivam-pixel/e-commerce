@@ -7,26 +7,39 @@ import { formatInr } from "@/src/server/money"
 export default async function AdminPage() {
   const session = await getServerSession(authOptions)
   if (!session || session.user.role !== "ADMIN") redirect("/login")
-  const [products, orders, users, revenue] = await Promise.all([
+  const [products, orders, users, sellers, reviews, revenue, recentOrders] = await Promise.all([
     prisma.product.count(),
     prisma.order.count(),
     prisma.user.count(),
+    prisma.seller.count(),
+    prisma.review.count(),
     prisma.order.aggregate({ _sum: { totalPaise: true } }),
+    prisma.order.findMany({ take: 8, orderBy: { createdAt: "desc" } }),
   ])
   return (
     <div className="mx-auto max-w-[1200px] px-3 py-6">
       <h1 className="mb-4 text-2xl font-semibold">Admin analytics</h1>
-      <div className="grid gap-3 md:grid-cols-4">
+      <div className="grid gap-3 md:grid-cols-3 lg:grid-cols-6">
         {[
           ["Products", products],
           ["Orders", orders],
           ["Users", users],
+          ["Sellers", sellers],
+          ["Reviews", reviews],
           ["GMV", formatInr(revenue._sum.totalPaise ?? 0)],
         ].map(([label, value]) => (
           <div key={String(label)} className="rounded-[8px] bg-[var(--nv-card)] p-4">
             <p className="text-sm text-[var(--nv-muted)]">{label}</p>
             <p className="text-2xl font-bold">{value}</p>
           </div>
+        ))}
+      </div>
+      <div className="mt-4 rounded-[8px] bg-[var(--nv-card)] p-4">
+        <h2 className="mb-2 font-semibold">Recent orders</h2>
+        {recentOrders.map((order) => (
+          <p key={order.id} className="border-b border-[var(--nv-line)] py-2 text-sm">
+            {order.id.slice(-8).toUpperCase()} · {order.status} · {formatInr(order.totalPaise)}
+          </p>
         ))}
       </div>
       <div className="mt-4 rounded-[8px] bg-[var(--nv-card)] p-4">

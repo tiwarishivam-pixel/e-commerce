@@ -4,6 +4,7 @@ import { authOptions } from "@/src/modules/identity/services/auth-options"
 import { getOrderForUser } from "@/src/modules/orders/services/orders"
 import { formatInr } from "@/src/server/money"
 import { OrderActions } from "@/src/modules/orders/ui/order-actions"
+import { ReturnForm } from "@/src/modules/orders/ui/return-form"
 
 export default async function OrderDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const session = await getServerSession(authOptions)
@@ -32,6 +33,7 @@ export default async function OrderDetailPage({ params }: { params: Promise<{ id
         orderId={order.id}
         canCancel={["PENDING_PAYMENT", "CONFIRMED", "PACKED"].includes(order.status)}
       />
+      {order.status === "DELIVERED" && <ReturnForm orderId={order.id} />}
     </div>
   )
 }

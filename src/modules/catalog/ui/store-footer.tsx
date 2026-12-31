@@ -12,6 +12,9 @@ export function StoreFooter() {
           <Link href="/plus" className="block py-1">
             Nivaan Plus
           </Link>
+          <Link href="/notifications" className="block py-1">
+            Notifications
+          </Link>
         </div>
         <div>
           <p className="mb-3 font-semibold text-white">Sell</p>

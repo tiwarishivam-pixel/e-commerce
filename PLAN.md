@@ -266,25 +266,25 @@ Each feature must work in demo mode with no paid keys. LLM calls go through `src
 
 ### 4.1 Seller onboarding and dashboard
 
-- Approach: apply, inventory, orders, payouts view, JSON import.
+- [x] Approach: apply, inventory, orders, payouts view, JSON import.
 - Files: `app/(seller)/**`, `src/modules/sellers/*`
 - Tests: seller cannot edit another seller's SKU
 
 ### 4.2 Admin
 
-- Approach: analytics, moderation, users, sellers, orders, coupons, banners, reviews, audit log, catalog sync.
+- [x] Approach: analytics, moderation, users, sellers, orders, coupons, banners, reviews, audit log, catalog sync.
 - Files: `app/(admin)/**`
 - Tests: customer blocked from admin APIs
 
 ### 4.3 Reviews, Q&A, returns
 
-- Approach: verified purchase reviews with images, helpful votes, Q&A, return/replace/refund.
+- [x] Approach: verified purchase reviews with images, helpful votes, Q&A, return/replace/refund.
 - Files: `src/modules/reviews/*`, `src/modules/returns/*`
 - Tests: review only after delivery
 
 ### 4.4 Notifications, Plus, gift cards
 
-- Approach: in-app + mailbox; Plus benefits; gift card redeem sandbox.
+- [x] Approach: in-app + mailbox; Plus benefits; gift card redeem sandbox.
 - Files: `src/modules/notifications/*`, `src/modules/loyalty/*`
 - Tests: points ledger balances
 
